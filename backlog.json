@@ -1,0 +1,14 @@
+[
+    {
+        "id": 1,
+        "type": "Feature Request",
+        "title": "Add a calendar feature",
+        "description": "Allow users to view project deadlines in a calendar"
+    },
+    {
+        "id": 2,
+        "type": "Bug",
+        "title": "Login button not working",
+        "description": "Users are unable to login successfully when clicking the login button, preventing them from accessing their accounts."
+    }
+]
