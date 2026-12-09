@@ -1,0 +1,7 @@
+{
+    "US01": [
+        "The user must enter a valid email address.",
+        "The password must meet the required security rules.",
+        "The system must display a confirmation message."
+    ]
+}
