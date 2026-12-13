@@ -1,0 +1,123 @@
+
+Test Case 1  		<error>
+   Project :  Nonexistent project
+
+
+Test Case 2  		<error>
+   Project :  Invalid project ID
+
+
+Test Case 3  		<error>
+   Project :  Inactive project
+
+
+Test Case 4  		<error>
+   Task Name :  Invalid name length
+
+
+Test Case 5  		<error>
+   Task Name :  Duplicate name
+
+
+Test Case 6  		<error>
+   Task Name :  Incorrect name type
+
+
+Test Case 7  		<error>
+   Description :  Invalid description length
+
+
+Test Case 8  		<error>
+   Description :  Incorrect description type
+
+
+Test Case 9  		<single>
+   Priority :  Medium
+
+
+Test Case 10 		<single>
+   Priority :  Low
+
+
+Test Case 11 		<error>
+   Priority :  Invalid priority
+
+
+Test Case 12 		<single>
+   Deadline :  Equal to project start
+
+
+Test Case 13 		<single>
+   Deadline :  Equal to project end
+
+
+Test Case 14 		<error>
+   Deadline :  Outside project dates
+
+
+Test Case 15 		<error>
+   Deadline :  Invalid date format
+
+
+Test Case 16 		<error>
+   Estimated Hours :  Outside permitted range
+
+
+Test Case 17 		<error>
+   Estimated Hours :  Incorrect hours type
+
+
+Test Case 18 		<error>
+   Estimated Hours :  Non-finite hours
+
+
+Test Case 19 		<single>
+   Required Skills :  Empty skills
+
+
+Test Case 20 		<error>
+   Required Skills :  Incorrect skills type
+
+
+Test Case 21 		<error>
+   Required Skills :  Invalid skill
+
+
+Test Case 22 		<single>
+   Dependencies :  One valid dependency
+
+
+Test Case 23 		<single>
+   Dependencies :  Multiple valid dependencies
+
+
+Test Case 24 		<error>
+   Dependencies :  Nonexistent dependency
+
+
+Test Case 25 		<error>
+   Dependencies :  Duplicate dependency
+
+
+Test Case 26 		<error>
+   Dependencies :  Invalid dependency ID
+
+
+Test Case 27 		<error>
+   Dependencies :  Incorrect dependencies type
+
+
+Test Case 28 		<error>
+   Dependencies :  Dependency from another project
+
+
+Test Case 29 		(Key = 1.1.1.1.1.1.1.1.)
+   Project         :  Existing active project
+   Task Name       :  Valid name
+   Description     :  Valid description
+   Priority        :  High
+   Deadline        :  Within project dates
+   Estimated Hours :  Valid hours
+   Required Skills :  Valid skills
+   Dependencies    :  No dependencies
+

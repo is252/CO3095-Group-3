@@ -1,0 +1,17 @@
+# Python environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# PyCharm settings
+.idea/
+
+# Coverage reports
+.coverage
+htmlcov/
+
+# Testing tools
+TSLgenerator-win8.exe
+pynguin-report/

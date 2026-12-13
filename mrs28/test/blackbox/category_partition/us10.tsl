@@ -1,0 +1,119 @@
+
+Test Case 1  		<single>
+   Keyword :  Non-matching keyword
+
+
+Test Case 2  		<single>
+   Keyword :  Empty keyword
+
+
+Test Case 3  		<single>
+   Keyword :  Uppercase Keyword
+
+
+Test Case 4  		<error>
+   Keyword :  Incorrect Keyword Type
+
+
+Test Case 5  		<single>
+   Priority :  High priority
+
+
+Test Case 6  		<single>
+   Priority :  Medium priority
+
+
+Test Case 7  		<error>
+   Priority :  Invalid priority
+
+
+Test Case 8  		<single>
+   Status :  To Do
+
+
+Test Case 9  		<single>
+   Status :  In Progress
+
+
+Test Case 10 		<single>
+   Status :  Completed
+
+
+Test Case 11 		<error>
+   Status :  Invalid status
+
+
+Test Case 12 		<single>
+   Assigned Member :  Valid member ID
+
+
+Test Case 13 		<error>
+   Assigned Member :  Zero member ID
+
+
+Test Case 14 		<error>
+   Assigned Member :  Negative member ID
+
+
+Test Case 15 		<error>
+   Assigned Member :  Incorrect member type
+
+
+Test Case 16 		<single>
+   Deadline :  Valid deadline
+
+
+Test Case 17 		<error>
+   Deadline :  Invalid deadline format
+
+
+Test Case 18 		<single>
+   Sorting :  Sort by name
+
+
+Test Case 19 		<single>
+   Sorting :  Sort by priority
+
+
+Test Case 20 		<single>
+   Sorting :  Sort by status
+
+
+Test Case 21 		<single>
+   Sorting :  Sort by deadline
+
+
+Test Case 22 		<single>
+   Sorting :  Sort by estimated hours
+
+
+Test Case 23 		<error>
+   Sorting :  Invalid sorting field
+
+
+Test Case 24 		<single>
+   Direction :  Descending
+
+
+Test Case 25 		<error>
+   Direction :  Incorrect direction type
+
+
+Test Case 26 		<single>
+   Task List :  Empty task list
+
+
+Test Case 27 		<single>
+   Task List :  One task
+
+
+Test Case 28 		(Key = 1.1.1.1.1.1.1.1.)
+   Keyword         :  No Keyword
+   Priority        :  No priority filter
+   Status          :  No status filter
+   Assigned Member :  No member ID
+   Deadline        :  No deadline filter
+   Sorting         :  No sorting
+   Direction       :  Ascending
+   Task List       :  Multiple tasks
+
