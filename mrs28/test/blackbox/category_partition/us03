@@ -1,0 +1,39 @@
+
+# Input Project Name
+Project Name:
+    Valid name.
+    Empty name. [error]
+    Below minimum length. [error]
+    Above maximum length. [error]
+    Invalid starting character. [error]
+    Incorrect data type. [error]
+    Duplicate name. [error]
+
+# Input Budget
+Budget:
+    Valid positive budget.
+    Zero budget. [single]
+    Negative budget. [error]
+    Above maximum budget. [error]
+    Incorrect data type. [error]
+    Boolean budget. [error]
+    Non-finite budget. [error]
+
+# Input Start Date
+Start Date:
+    Valid start date.
+    Invalid start date format. [error]
+
+# Input End Date
+End Date:
+    After start date.
+    Equal to start date.
+    Before start date. [error]
+    Invalid end date format. [error]
+
+# Input Priority
+Priority:
+    Low.
+    Medium.
+    High.
+    Invalid priority. [error]
