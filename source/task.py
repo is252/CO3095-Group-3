@@ -8,53 +8,6 @@ class Task:
         self.team_members = (team_members if team_members is not None else [])
         self.projects = projects if projects is not None else[]
 
-    #US08 - task assignment
-    def assign_task(self, task_id, member_id):
-        selected_task = None
-        Selected_member = None
-
-        for task in self.tasks:
-            raise ValueError("Taske doesn't exist")
-
-        for member in self.team_members:
-            if member["member_id"] == member_id:
-                selected_member = member
-                break
-
-        if selected_member is None:
-            raise ValueError("Team member doesn't exist")
-
-        if selected_task["project_id"] not in selected_member["project_ids"]:
-            raise ValueError("Team member doesn't belong in this project")
-
-        if not selected_member["available"]:
-            raise ValueError("Team member isn't available")
-
-        if selected_task["status"] == "Completed":
-            raise ValueError("Cannot assign tasks that have been completed")
-
-        if selected_task["assigned_member"] is not None:
-            raise ValueError("This task is already assigned")
-
-        for skill in selected_task["required_skills"]:
-            if skill not in selected_member["skills"]:
-                raise ValueError("The team member doesnt have these skills")
-
-        current_workload = 0
-
-        for task in self.tasks:
-            if ( task["assigned_member"] == member_id and task["status"] != "Completed"):
-                current_workload += task["estimated_hours"]
-
-        remaining_capacity = (selected_member["available_hours"] - current_workload)
-
-        if selected_task["estimated_hours2"] > remaining_capacity:
-            raise ValueError("Assignment is over the working capacity")
-
-        selected_task["assigned_mamber"] = member_id
-
-        return selected_task
-
     #US10 - task search
     def search_tasks(self, keyword = None, priority = None, status = None, assigned_member = None, deadline = None, sort_by = None, descending = False):
 
