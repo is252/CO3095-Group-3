@@ -10,50 +10,137 @@ class Task:
 
     #US08 - task assignment
     def assign_task(self, task_id, member_id):
+        #validating the task ID
+        if isinstance(task_id, bool) or not isinstance(task_id, int):
+            raise ValueError("Invalid task ID")
+
+        if task_id <= 0:
+            raise ValueError("Invalid task ID")
+
+        #validating the team member ID
+        if isinstance(member_id, bool) or not isinstance(member_id, int):
+            raise ValueError("Invalid task ID")
+
+        if member_id <= 0:
+            raise ValueError("Invalid member ID")
+
+        #finding the task
         selected_task = None
-        Selected_member = None
-
         for task in self.tasks:
-            raise ValueError("Taske doesn't exist")
+            if task["task_id"] == task_id:
+                selected_task = task
+                break
 
+        if selected_task is None:
+            raise ValueError("Task doesn't exist")
+
+        #finding the team meber
+        selected_member = None
         for member in self.team_members:
             if member["member_id"] == member_id:
                 selected_member = member
                 break
-
         if selected_member is None:
             raise ValueError("Team member doesn't exist")
 
+        #checking project membership
         if selected_task["project_id"] not in selected_member["project_ids"]:
-            raise ValueError("Team member doesn't belong in this project")
+            raise ValueError("Team member doesn't belong to this project")
 
+        #checing member availability
         if not selected_member["available"]:
             raise ValueError("Team member isn't available")
 
+        #checking status
         if selected_task["status"] == "Completed":
             raise ValueError("Cannot assign tasks that have been completed")
 
+        #checking if the task is already assigned
         if selected_task["assigned_member"] is not None:
             raise ValueError("This task is already assigned")
 
+        #checking the rquired skills
         for skill in selected_task["required_skills"]:
             if skill not in selected_member["skills"]:
-                raise ValueError("The team member doesnt have these skills")
+                raise ValueError("Team member doesn't have the skills needed")
 
-        current_workload = 0
-
+        #calculating the current workload
+        current_workload= 0
         for task in self.tasks:
-            if ( task["assigned_member"] == member_id and task["status"] != "Completed"):
-                current_workload += task["estimated_hours"]
+            if task["assigned_member"] == member_id:
+                if task ["status"] != "Completed":
+                    current_workload += task["estimated_hours"]
 
-        remaining_capacity = (selected_member["available_hours"] - current_workload)
+        #calcutlating the workload after the assignment
+        new_workload = current_workload + selected_task["estimated_hours"]
 
-        if selected_task["estimated_hours2"] > remaining_capacity:
-            raise ValueError("Assignment is over the working capacity")
+        #checking the workload capcity
+        if new_workload > selected_member["available_hours"]:
+            raise ValueError("Team members workload capacity has been exceeded")
 
-        selected_task["assigned_mamber"] = member_id
+        #assigning the task
+        selected_task["assigned_member"] = member_id
 
         return selected_task
+
+    #US09: task status management
+    def update_task_status(self, task_id, new_status):
+        #validating the task ID
+        if isinstance(task_id, bool) or not isinstance(task_id, int):
+            raise ValueError("Ivalid task ID")
+
+        if task_id <= 0:
+            raise ValueError("Invalid task ID")
+
+        #validating new statuses
+        if new_status not in ["To Do", "In Progress", "Completed"]:
+            raise ValueError("Invalid task status")
+
+        #finding the task
+        selected_task = None
+        for task in self.tasks:
+            if task["task_id"] == task_id:
+                selected_task = task
+                break
+        if selected_task is None:
+            raise ValueError("Task doesn't exist")
+
+        #get the current status
+        current_status = selected_task["status"]
+
+        #checking valid status transitions
+        valid_transition = {
+            "To Do": ["In Progress"],
+            "In Progress": ["Completed"],
+            "Completed": []
+        }
+        if new_status not in valid_transition[current_status]:
+            raise ValueError("Invalid status transition")
+
+        #checking the task dependencies
+        for dependency_id in selected_task["dependencies"]:
+            dependency_task = None
+            for task in self.tasks:
+                if task["task_id"] == dependency_id:
+                    dependency_task = task
+                    break
+
+            if dependency_task is None:
+                raise ValueError("Task doesn't exist")
+
+            if dependency_task["status"] != "Completed":
+                raise ValueError("Task dependencies aren't finished")
+
+        #checking the completion requirements
+        if new_status == "Completed":
+            if selected_task["assigned_member"] is None:
+                raise ValueError("Task doesn't have an assigned member")
+
+        #updating the task status
+        selected_task["status"] = new_status
+
+        return selected_task
+
 
     #US10 - task search
     def search_tasks(self, keyword = None, priority = None, status = None, assigned_member = None, deadline = None, sort_by = None, descending = False):
