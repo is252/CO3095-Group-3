@@ -1,12 +1,15 @@
 # US01 - User Registration
 
+import hashlib
+import secrets
+from user_storage import load_users, save_users
 def register_user(username, email, password, confirm_password):
 
     if not username.strip():
         return "Username cannot be empty"
 
-    if len(username) < 5:
-        return "Username must contain at least 5 characters"
+    if len(username) < 3:
+        return "Username must contain at least 3 characters"
 
     if not username.isalnum():
         return "Username must contain only letters and numbers"
@@ -35,12 +38,37 @@ def register_user(username, email, password, confirm_password):
     if password != confirm_password:
         return "Passwords do not match"
 
-    return "Registration details are valid"
 
-if __name__ == "__main__":
-    print(register_user(
-        "TestUser",
-        "test@example.com",
-        "Password123",
-        "Password123"
-    ))
+    users = load_users()
+
+    # Check for duplicate accounts
+    for user in users:
+        if user["username"].lower() == username.lower():
+            return "Username already exists"
+
+        if user["email"].lower() == email.lower():
+            return "Email already registered"
+
+    # Securely hash the password
+    salt = secrets.token_hex(16)
+
+    password_hash = hashlib.pbkdf2_hmac(
+        "sha256",
+        password.encode("utf-8"),
+        bytes.fromhex(salt),
+        600000
+    ).hex()
+
+    # Create the new user account
+    new_user = {
+        "username": username,
+        "email": email,
+        "salt": salt,
+        "password_hash": password_hash
+    }
+
+
+    users.append(new_user)
+    save_users(users)
+
+    return "Registration successful"
