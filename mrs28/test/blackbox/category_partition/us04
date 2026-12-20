@@ -1,0 +1,51 @@
+#US04: Project Management
+
+# Project update
+Project Update:
+    Valid project update.
+    No changes provided. [single]
+    Invalid project ID type. [error]
+    Nonexistent project ID. [error]
+    Archived project. [error]
+
+# Project name
+Project Name:
+    Valid project name.
+    Empty project name. [error]
+    Duplicate project name. [error]
+
+# Project budget
+Project Budget:
+    Valid budget.
+    Negative budget. [error]
+    Invalid budget type. [error]
+
+# Project dates
+Project Dates:
+    Valid project dates.
+    Invalid start date. [error]
+    End date before start date. [error]
+
+# Project priority
+Project Priority:
+    Valid priority.
+    Invalid priority. [error]
+
+# Task deadlines
+Task Deadlines:
+    No associated tasks.
+    Task deadline outside updated dates. [error]
+
+# Project archiving
+Project Archiving:
+    Not archiving.
+    Active project with completed tasks. [single]
+    Active project with unfinished tasks. [error]
+    Already archived project. [error]
+
+# Project deletion
+Project Deletion:
+    Not deleting.
+    Archived project with no tasks. [single]
+    Active project. [error]
+    Archived project with associated tasks. [error]
