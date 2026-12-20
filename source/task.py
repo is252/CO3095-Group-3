@@ -8,6 +8,82 @@ class Task:
         self.team_members = (team_members if team_members is not None else [])
         self.projects = projects if projects is not None else[]
 
+    #US08 - task assignment
+    def assign_task(self, task_id, member_id):
+        #validating the task ID
+        if isinstance(task_id, bool) or not isinstance(task_id, int):
+            raise ValueError("Invalid task ID")
+
+        if task_id <= 0:
+            raise ValueError("Invalid task ID")
+
+        #validating the team member ID
+        if isinstance(member_id, bool) or not isinstance(member_id, int):
+            raise ValueError("Invalid task ID")
+
+        if member_id <= 0:
+            raise ValueError("Invalid member ID")
+
+        #finding the task
+        selected_task = None
+        for task in self.tasks:
+            if task["task_id"] == task_id:
+                selected_task = task
+                break
+
+        if selected_task is None:
+            raise ValueError("Task doesn't exist")
+
+        #finding the team meber
+        selected_member = None
+        for member in self.team_members:
+            if member["member_id"] == member_id:
+                selected_member = member
+                break
+        if selected_member is None:
+            raise ValueError("Team member doesn't exist")
+
+        #checking project membership
+        if selected_task["project_id"] not in selected_member["project_ids"]:
+            raise ValueError("Team member doesn't belong to this project")
+
+        #checing member availability
+        if not selected_member["available"]:
+            raise ValueError("Team member isn't available")
+
+        #checking status
+        if selected_task["status"] == "Completed":
+            raise ValueError("Cannot assign tasks that have been completed")
+
+        #checking if the task is already assigned
+        if selected_task["assigned_member"] is not None:
+            raise ValueError("This task is already assigned")
+
+        #checking the rquired skills
+        for skill in selected_task["required_skills"]:
+            if skill not in selected_member["skills"]:
+                raise ValueError("Team member doesn't have the skills needed")
+
+        #calculating the current workload
+        current_workload= 0
+        for task in self.tasks:
+            if task["assigned_member"] == member_id:
+                if task ["status"] != "Completed":
+                    current_workload += task["estimated_hours"]
+
+        #calcutlating the workload after the assignment
+        new_workload = current_workload + selected_task["estimated_hours"]
+
+        #checking the workload capcity
+        if new_workload > selected_member["available_hours"]:
+            raise ValueError("Team members workload capacity has been exceeded")
+
+        #assigning the task
+        selected_task["assigned_member"] = member_id
+
+        return selected_task
+
+
     #US10 - task search
     def search_tasks(self, keyword = None, priority = None, status = None, assigned_member = None, deadline = None, sort_by = None, descending = False):
 
