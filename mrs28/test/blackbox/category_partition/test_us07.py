@@ -1,5 +1,4 @@
 import unittest
-from tracemalloc import take_snapshot
 from unittest import result
 
 from source.task import Task
@@ -76,7 +75,7 @@ class TestUS07CategoryPartition(unittest.TestCase):
             task.create_task(1, "AB", "Implement authentication", "High", "2026-12-20", 8, ["Python"], [])
 
     #Test case 5: duplicate the name
-    def testInactiveTask(self):
+    def testDuplicateName(self):
         task = Task(projects = self.projects, tasks = self.existing_tasks.copy())
         with self.assertRaises(ValueError):
             task.create_task(1, "Design Login", "Implement authentication", "High", "2026-12-20", 8, ["Python"], [])
@@ -97,13 +96,12 @@ class TestUS07CategoryPartition(unittest.TestCase):
     def testIncorrectDescriptionType(self):
         task = Task(projects = self.projects)
         with self.assertRaises(ValueError):
-            task.create_task(1, "Develop Login", 123, "", "High", 8, ["Python"], [])
-
+            task.create_task(1, "Develop Login", 123, "High", "2026-12-20", 8, ["Python"], [])
     #Test case 9: medium priority
     def testMediumPriority(self):
         task = Task(projects = self.projects)
-        result = task.create_task(1, "Develop Login", "Implement authentication", "High", "2026-12-20", 8, ["Python"], [])
-        self.assertEqual(result.priority, "High")
+        result = task.create_task(1, "Develop Login", "Implement authentication", "Medium", "2026-12-20", 8, ["Python"], [])
+        self.assertEqual(result["priority"], "Medium")
 
     #Test case 10: low priority
     def testLowPriority(self):
@@ -145,7 +143,7 @@ class TestUS07CategoryPartition(unittest.TestCase):
     def testHoursOutsideRange(self):
         task = Task(projects = self.projects)
         with self.assertRaises(ValueError):
-            task.create_task(1, "Develop Login", "Implement authentication", "High", "2026-12-20", 8, ["Python"], [])
+            task.create_task(1, "Develop Login", "Implement authentication", "High", "2026-12-20", 1001, ["Python"], [])
 
     #Test case 17: wrong hours type
     def testIncorrectHoursType(self):
@@ -178,7 +176,56 @@ class TestUS07CategoryPartition(unittest.TestCase):
             task.create_task(1, "Develop Login", "Implement authentication", "High", "2026-12-20", 8, [""], [])
 
     #Test case 22: one valid dependency
-    def testOne
+    def testOneValidDependency(self):
+        task = Task(projects = self.projects, tasks = self.existing_tasks.copy())
+        result = task.create_task(1, "Develop Login", "Implement authentication", "High", "2026-12-20", 8, ["Python"], [1])
+        self.assertEqual(result["dependencies"], [1])
+
+    #catpart-us07-23: multiple valid dependencies
+    def testMultipleValidDependencies(self):
+        task = Task(projects = self.projects, tasks = self.existing_tasks.copy())
+        result = task.create_task(1, "Develop Login", "Implement authentication", "High", "2026-12-20", 8, ["Python"], [1, 2])
+        self.assertEqual(result["dependencies"], [1, 2])
+
+    #catpart-us07-24: a nonexistent dependency
+    def testNonexistentDependency(self):
+        task = Task(projects = self.projects, tasks = self.existing_tasks.copy())
+        with self.assertRaises(ValueError):
+            task.create_task(1, "Develop Login", "Implement authentication", "High", "2026-12-20", 8, ["Python"], [99])
+
+    #catpart-us07-25: a duplicate dependency
+    def testDuplicateDependency(self):
+        task = Task(projects = self.projects, tasks = self.existing_tasks.copy())
+        with self.assertRaises(ValueError):
+            task.create_task(1, "Develop Login", "Implement authentication", "High", "2026-12-20", 8, ["Python"], [1, 1])
+
+    #catpart-us07-26: an invalid dependency ID
+    def testInvalidDependencyID(self):
+        task = Task(projects = self.projects, tasks = self.existing_tasks.copy())
+        with self.assertRaises(ValueError):
+            task.create_task(1, "Develop Login", "Implement authentication", "High", "2026-12-20", 8, ["Python"], [-1])
+
+    #catpart-us07-27: an incorrect dependency type
+    def testIncorrectDependenciesType(self):
+        task = Task(projects = self.projects, tasks = self.existing_tasks.copy())
+        with self.assertRaises(ValueError):
+            task.create_task(1, "Develop Login", "Implement authentication", "High", "2026-12-20", 8, ["Python"], "1")
+
+    #catpart-us07-28: a valid task creation
+    def testValidTaskCreation(self):
+        task = Task(projects = self.projects)
+        result = task.create_task(1, "Develop Login", "Implement authentication", "High", "2026-12-20", 8, ["Python"], [])
+        self.assertEqual(result["task_id"], 1)
+        self.assertEqual(result["project_id"], 1)
+        self.assertEqual(result["name"], "Develop Login")
+        self.assertEqual(result["description"], "Implement authentication")
+        self.assertEqual(result["priority"], "High")
+        self.assertEqual(result["deadline"], "2026-12-20")
+        self.assertEqual(result["estimated_hours"], 8)
+        self.assertEqual(result["dependencies"], [])
+        self.assertEqual(result["status"], "To Do")
+        self.assertIsNone(result["assigned_member"])
+        self.assertEqual(len(task.tasks), 1)
 
 if __name__ == "__main__":
     unittest.main()

@@ -1,0 +1,55 @@
+#US08: Task Assignment
+
+# Task ID
+Task ID:
+    Valid task ID.
+    Negative task ID. [error]
+    Invalid task ID type. [error]
+    Boolean task ID. [error]
+    Nonexistent task ID. [error]
+
+# Member ID
+Member ID:
+    Valid member ID.
+    Negative member ID. [error]
+    Invalid member ID type. [error]
+    Boolean member ID. [error]
+    Nonexistent member ID. [error]
+
+# Project membership
+Project Membership:
+    Member belongs to the project.
+    Member does not belong to the project. [error]
+
+# Member availability
+Member Availability:
+    Available member.
+    Unavailable member. [error]
+
+# Task status
+Task Status:
+    To Do.
+    In Progress. [single]
+    Completed. [error]
+
+# Assignment status
+Assignment Status:
+    Unassigned task.
+    Already assigned task. [error]
+
+# Required skills
+Required Skills:
+    Member has the required skills.
+    No required skills. [single]
+    Member is missing required skills. [error]
+
+# Workload capacity
+Workload Capacity:
+    Workload below capacity.
+    Workload exceeds capacity. [error]
+
+# Existing workload
+Existing Workload:
+    No existing workload.
+    Existing unfinished workload. [single]
+    Existing completed workload. [single]

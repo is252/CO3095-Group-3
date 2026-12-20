@@ -1,9 +1,6 @@
 from datetime import date
 import math
 
-from pynguin.refinement.llm_client import set_api_key
-
-
 class Project:
 
     def __init__(self, tasks = None):
@@ -12,7 +9,7 @@ class Project:
         self.history = []
         self.tasks = tasks if tasks is not None else[]
 
-    # US03 - Project Creation
+    #US03: Project Creation
     def create_project(self, name, budget,
                        start_date, end_date, priority):
 

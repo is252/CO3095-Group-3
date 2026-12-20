@@ -1,0 +1,84 @@
+
+Test Case 1  		<error>
+   Task ID :  Negative task ID
+
+
+Test Case 2  		<error>
+   Task ID :  Invalid task ID type
+
+
+Test Case 3  		<error>
+   Task ID :  Boolean task ID
+
+
+Test Case 4  		<error>
+   Task ID :  Nonexistent task ID
+
+
+Test Case 5  		<error>
+   Member ID :  Negative member ID
+
+
+Test Case 6  		<error>
+   Member ID :  Invalid member ID type
+
+
+Test Case 7  		<error>
+   Member ID :  Boolean member ID
+
+
+Test Case 8  		<error>
+   Member ID :  Nonexistent member ID
+
+
+Test Case 9  		<error>
+   Project Membership :  Member does not belong to the project
+
+
+Test Case 10 		<error>
+   Member Availability :  Unavailable member
+
+
+Test Case 11 		<single>
+   Task Status :  In Progress
+
+
+Test Case 12 		<error>
+   Task Status :  Completed
+
+
+Test Case 13 		<error>
+   Assignment Status :  Already assigned task
+
+
+Test Case 14 		<single>
+   Required Skills :  No required skills
+
+
+Test Case 15 		<error>
+   Required Skills :  Member is missing required skills
+
+
+Test Case 16 		<error>
+   Workload Capacity :  Workload exceeds capacity
+
+
+Test Case 17 		<single>
+   Existing Workload :  Existing unfinished workload
+
+
+Test Case 18 		<single>
+   Existing Workload :  Existing completed workload
+
+
+Test Case 19 		(Key = 1.1.1.1.1.1.1.1.1.)
+   Task ID             :  Valid task ID
+   Member ID           :  Valid member ID
+   Project Membership  :  Member belongs to the project
+   Member Availability :  Available member
+   Task Status         :  To Do
+   Assignment Status   :  Unassigned task
+   Required Skills     :  Member has the required skills
+   Workload Capacity   :  Workload below capacity
+   Existing Workload   :  No existing workload
+
