@@ -83,6 +83,64 @@ class Task:
 
         return selected_task
 
+    #US09: task status management
+    def update_task_status(self, task_id, new_status):
+        #validating the task ID
+        if isinstance(task_id, bool) or not isinstance(task_id, int):
+            raise ValueError("Ivalid task ID")
+
+        if task_id <= 0:
+            raise ValueError("Invalid task ID")
+
+        #validating new statuses
+        if new_status not in ["To Do", "In Progress", "Completed"]:
+            raise ValueError("Invalid task status")
+
+        #finding the task
+        selected_task = None
+        for task in self.tasks:
+            if task["task_id"] == task_id:
+                selected_task = task
+                break
+        if selected_task is None:
+            raise ValueError("Task doesn't exist")
+
+        #get the current status
+        current_status = selected_task["status"]
+
+        #checking valid status transitions
+        valid_transition = {
+            "To Do": ["In Progress"],
+            "In Progress": ["Completed"],
+            "Completed": []
+        }
+        if new_status not in valid_transition[current_status]:
+            raise ValueError("Invalid status transition")
+
+        #checking the task dependencies
+        for dependency_id in selected_task["dependencies"]:
+            dependency_task = None
+            for task in self.tasks:
+                if task["task_id"] == dependency_id:
+                    dependency_task = task
+                    break
+
+            if dependency_task is None:
+                raise ValueError("Task doesn't exist")
+
+            if dependency_task["status"] != "Completed":
+                raise ValueError("Task dependencies aren't finished")
+
+        #checking the completion requirements
+        if new_status == "Completed":
+            if selected_task["assigned_member"] is None:
+                raise ValueError("Task doesn't have an assigned member")
+
+        #updating the task status
+        selected_task["status"] = new_status
+
+        return selected_task
+
 
     #US10 - task search
     def search_tasks(self, keyword = None, priority = None, status = None, assigned_member = None, deadline = None, sort_by = None, descending = False):

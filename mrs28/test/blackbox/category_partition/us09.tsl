@@ -1,0 +1,80 @@
+
+Test Case 1  		<error>
+   Task ID :  Negative task ID
+
+
+Test Case 2  		<error>
+   Task ID :  Invalid task ID type
+
+
+Test Case 3  		<error>
+   Task ID :  Boolean task ID
+
+
+Test Case 4  		<error>
+   Task ID :  Nonexistent task ID
+
+
+Test Case 5  		<error>
+   New Status :  Invalid status
+
+
+Test Case 6  		<error>
+   New Status :  Invalid status type
+
+
+Test Case 7  		<single>
+   Status Transition :  In Progress to Completed
+
+
+Test Case 8  		<error>
+   Status Transition :  To Do to Completed
+
+
+Test Case 9  		<error>
+   Status Transition :  In Progress to To Do
+
+
+Test Case 10 		<error>
+   Status Transition :  Completed to In Progress
+
+
+Test Case 11 		<error>
+   Status Transition :  Completed to To Do
+
+
+Test Case 12 		<error>
+   Status Transition :  Same status transition
+
+
+Test Case 13 		<single>
+   Task Dependencies :  One completed dependency
+
+
+Test Case 14 		<single>
+   Task Dependencies :  Multiple completed dependencies
+
+
+Test Case 15 		<error>
+   Task Dependencies :  Unfinished dependency
+
+
+Test Case 16 		<error>
+   Task Dependencies :  Nonexistent dependency
+
+
+Test Case 17 		<single>
+   Assigned Member :  Unassigned task moving to In Progress
+
+
+Test Case 18 		<error>
+   Assigned Member :  Unassigned task moving to Completed
+
+
+Test Case 19 		(Key = 1.1.1.1.1.)
+   Task ID           :  Valid task ID
+   New Status        :  Valid status
+   Status Transition :  To Do to In Progress
+   Task Dependencies :  No dependencies
+   Assigned Member   :  Assigned member
+

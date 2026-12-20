@@ -1,0 +1,39 @@
+#US09: Task Status Management
+
+# Task ID
+Task ID:
+    Valid task ID.
+    Negative task ID. [error]
+    Invalid task ID type. [error]
+    Boolean task ID. [error]
+    Nonexistent task ID. [error]
+
+# New status
+New Status:
+    Valid status.
+    Invalid status. [error]
+    Invalid status type. [error]
+
+# Status transition
+Status Transition:
+    To Do to In Progress.
+    In Progress to Completed. [single]
+    To Do to Completed. [error]
+    In Progress to To Do. [error]
+    Completed to In Progress. [error]
+    Completed to To Do. [error]
+    Same status transition. [error]
+
+# Task dependencies
+Task Dependencies:
+    No dependencies.
+    One completed dependency. [single]
+    Multiple completed dependencies. [single]
+    Unfinished dependency. [error]
+    Nonexistent dependency. [error]
+
+# Assigned member
+Assigned Member:
+    Assigned member.
+    Unassigned task moving to In Progress. [single]
+    Unassigned task moving to Completed. [error]
