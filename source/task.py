@@ -347,7 +347,7 @@ class Task:
             if task["task_id"] >= task_id:
                 task_id = task["task_id"] + 1
         #making a new task
-        new_task = {"task_id": task_id, "project_id": project_id, "name": name, "priority": priority, "deadline": deadline, "estimated_hours": estimated_hours, "required_skills": [skill.strip() for skill in required_skills], "dependencies": checked_dependencies, "status": "To Do", "assigned_member": None}
+        new_task = {"task_id": task_id, "project_id": project_id, "name": name, "priority": priority, "deadline": deadline, "estimated_hours": estimated_hours, "required_skills": [skill.strip() for skill in required_skills], "dependencies": checked_dependencies, "status": "To Do", "assigned_member": None, "subtasks": []}
         #adding the new task to the task list
         self.tasks.append(new_task)
 
@@ -370,3 +370,110 @@ class Task:
                 print("task added to the overdue list")
 
         return overdue_tasks
+
+    #US24: subtask creation
+    def create_subtask(self, parent_task_id, name, description):
+        #validating the task ID
+        if type(parent_task_id) is not int or parent_task_id <= 0:
+            raise ValueError("this is an invalid task ID")
+
+        #finding the parent task
+        parent_task = None
+        for task in self.tasks:
+            if task["task_id"] == parent_task_id:
+                parent_task = task
+                break
+
+        #checking the parent task exists
+        if parent_task is None:
+            raise ValueError("the parent task doesn't exist")
+        name = name.strip()
+        if len(name) < 3 or len(name) > 100:
+            raise ValueError("the subtask has to be between 3 to 100 characters")
+
+        #validating thr subtask description
+        if not isinstance(description, str):
+            raise ValueError("the description has to be between 1 to 500 characters")
+
+        #creating a subtask list if there isnt one
+        if "subtasks" not in parent_task:
+            parent_task["subtasks"] = []
+
+        #checking for a duplicate name
+        for subtask in parent_task["subtasks"]:
+            if subtask["name"].casefold() == name.casefold():
+                raise ValueError("this name already exists")
+
+        #making a subtask ID
+        subtask_id = 1
+        for subtask in parent_task["subtasks"]:
+            if subtask["subtask_id"] >= subtask_id:
+                subtask_id = subtask["subtask_id"] + 1
+
+        #makig the new subtask
+        new_subtask = {"subtask_id": subtask_id, "parent_task_id": parent_task_id, "name": name, "description": description, "status": "To Do"}
+
+        #adding the subtask to the parent task
+        parent_task["subtasks"].append(new_subtask)
+
+        return new_subtask
+
+    #US24: updating the subtask
+    def update_subtask(self, parent_task_id, subtask_id, name = None, description = None, status = None):
+        #validating the parent task ID
+        if type(parent_task_id) is not int or parent_task_id <= 0:
+            raise ValueError("this is an invalid task ID")
+        #validating the subtask ID
+        if type(subtask_id) is not int or subtask_id <= 0:
+            raise ValueError("the subtask ID is invalid")
+
+        #finding the parent task
+        parent_task = None
+        for task in self.tasks:
+            if task["task_id"] == parent_task_id:
+                parent_task = task
+                break
+        if parent_task is None:
+            raise ValueError("the parent task doesn't exist")
+
+        #finding the subtask thats been chosen
+        selected_subtask = None
+        for subtask in parent_task.get("subtasks", []):
+            if subtask["subtask_id"] == subtask_id:
+                selected_subtask = subtask
+                break
+        if selected_subtask is None:
+            raise ValueError("this subtask doesnt exist")
+
+        #keeping the existing details if there aren't any changes
+        if name is None:
+            name = selected_subtask["name"]
+        if description is None:
+            description = selected_subtask["description"]
+        if status is None:
+            status = selected_subtask["status"]
+
+        #validating the subtask name
+        if not isinstance(status, str):
+            raise ValueError("the name has to be in a text format")
+        name = name.strip()
+        if len(name) < 3 or len(name) > 100:
+            raise ValueError("the name has to be between 3 to 100 characters")
+
+        #checking for the same names
+        if not isinstance(description, str):
+            raise ValueError("the description has to be in a text format")
+        description = description.strip()
+        if len(description) == 0 or len(description) > 500:
+            raise ValueError("the description has to be between 1 to 500 characters")
+
+        #validating the subtask status
+        if status not in ("To Do", "In Progress", "Completed"):
+            raise ValueError("this is an invalid status")
+
+        #updating the subtask details
+        selected_subtask["name"] = name
+        selected_subtask["description"] = description
+        selected_subtask["status"] = status
+
+        return selected_subtask
