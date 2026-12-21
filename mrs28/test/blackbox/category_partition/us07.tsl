@@ -44,11 +44,11 @@ Test Case 11 		<error>
 
 
 Test Case 12 		<single>
-   Deadline :  Equal to project start
+   Deadline :  Equal to project start in DD/MM/YYYY format
 
 
 Test Case 13 		<single>
-   Deadline :  Equal to project end
+   Deadline :  Equal to project end in DD/MM/YYYY format
 
 
 Test Case 14 		<error>
@@ -116,7 +116,7 @@ Test Case 29 		(Key = 1.1.1.1.1.1.1.1.)
    Task Name       :  Valid name
    Description     :  Valid description
    Priority        :  High
-   Deadline        :  Within project dates
+   Deadline        :  Within project dates in DD/MM/YYYY format
    Estimated Hours :  Valid hours
    Required Skills :  Valid skills
    Dependencies    :  No dependencies

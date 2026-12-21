@@ -24,9 +24,9 @@ Priority:
     Invalid priority. [error]
 
 Deadline:
-    Within project dates.
-    Equal to project start. [single]
-    Equal to project end. [single]
+    Within project dates in DD/MM/YYYY format.
+    Equal to project start in DD/MM/YYYY format. [single]
+    Equal to project end in DD/MM/YYYY format. [single]
     Outside project dates. [error]
     Invalid date format. [error]
 

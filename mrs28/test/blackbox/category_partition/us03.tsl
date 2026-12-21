@@ -52,7 +52,7 @@ Test Case 13 		<error>
 
 
 Test Case 14 		<error>
-   End Date :  Before start date
+   End Date :  Before start date in DD/MM/YYYY format
 
 
 Test Case 15 		<error>
@@ -66,47 +66,47 @@ Test Case 16 		<error>
 Test Case 17 		(Key = 1.1.1.1.1.)
    Project Name :  Valid name
    Budget       :  Valid positive budget
-   Start Date   :  Valid start date
-   End Date     :  After start date
+   Start Date   :  Valid start date in DD/MM/YYYY format
+   End Date     :  After start date in DD/MM/YYYY format
    Priority     :  Low
 
 
 Test Case 18 		(Key = 1.1.1.1.2.)
    Project Name :  Valid name
    Budget       :  Valid positive budget
-   Start Date   :  Valid start date
-   End Date     :  After start date
+   Start Date   :  Valid start date in DD/MM/YYYY format
+   End Date     :  After start date in DD/MM/YYYY format
    Priority     :  Medium
 
 
 Test Case 19 		(Key = 1.1.1.1.3.)
    Project Name :  Valid name
    Budget       :  Valid positive budget
-   Start Date   :  Valid start date
-   End Date     :  After start date
+   Start Date   :  Valid start date in DD/MM/YYYY format
+   End Date     :  After start date in DD/MM/YYYY format
    Priority     :  High
 
 
 Test Case 20 		(Key = 1.1.1.2.1.)
    Project Name :  Valid name
    Budget       :  Valid positive budget
-   Start Date   :  Valid start date
-   End Date     :  Equal to start date
+   Start Date   :  Valid start date in DD/MM/YYYY format
+   End Date     :  Equal to start date in DD/MM/YYYY format
    Priority     :  Low
 
 
 Test Case 21 		(Key = 1.1.1.2.2.)
    Project Name :  Valid name
    Budget       :  Valid positive budget
-   Start Date   :  Valid start date
-   End Date     :  Equal to start date
+   Start Date   :  Valid start date in DD/MM/YYYY format
+   End Date     :  Equal to start date in DD/MM/YYYY format
    Priority     :  Medium
 
 
 Test Case 22 		(Key = 1.1.1.2.3.)
    Project Name :  Valid name
    Budget       :  Valid positive budget
-   Start Date   :  Valid start date
-   End Date     :  Equal to start date
+   Start Date   :  Valid start date in DD/MM/YYYY format
+   End Date     :  Equal to start date in DD/MM/YYYY format
    Priority     :  High
 

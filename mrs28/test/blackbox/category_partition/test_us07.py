@@ -225,6 +225,7 @@ class TestUS07CategoryPartition(unittest.TestCase):
         self.assertEqual(result["dependencies"], [])
         self.assertEqual(result["status"], "To Do")
         self.assertIsNone(result["assigned_member"])
+        self.assertEqual(result["subtasks"], [])
         self.assertEqual(len(task.tasks), 1)
 
 if __name__ == "__main__":

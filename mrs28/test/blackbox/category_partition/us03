@@ -21,14 +21,14 @@ Budget:
 
 # Input Start Date
 Start Date:
-    Valid start date.
+    Valid start date in DD/MM/YYYY format.
     Invalid start date format. [error]
 
 # Input End Date
 End Date:
-    After start date.
-    Equal to start date.
-    Before start date. [error]
+    After start date in DD/MM/YYYY format.
+    Equal to start date in DD/MM/YYYY format.
+    Before start date in DD/MM/YYYY format. [error]
     Invalid end date format. [error]
 
 # Input Priority

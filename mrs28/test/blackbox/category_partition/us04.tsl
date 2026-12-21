@@ -32,7 +32,7 @@ Test Case 8  		<error>
 
 
 Test Case 9  		<error>
-   Project Dates :  Invalid start date
+   Project Dates :  Invalid start date format
 
 
 Test Case 10 		<error>
@@ -48,36 +48,49 @@ Test Case 12 		<error>
 
 
 Test Case 13 		<single>
-   Project Archiving :  Active project with completed tasks
+   Milestone Target Dates :  Milestone target date within updated dates
 
 
 Test Case 14 		<error>
+   Milestone Target Dates :  Milestone target date outside updated dates
+
+
+Test Case 15 		<single>
+   Project Archiving :  Active project with completed tasks
+
+
+Test Case 16 		<error>
    Project Archiving :  Active project with unfinished tasks
 
 
-Test Case 15 		<error>
+Test Case 17 		<error>
    Project Archiving :  Already archived project
 
 
-Test Case 16 		<single>
-   Project Deletion :  Archived project with no tasks
+Test Case 18 		<single>
+   Project Deletion :  Archived project with no tasks or milestones
 
 
-Test Case 17 		<error>
+Test Case 19 		<error>
    Project Deletion :  Active project
 
 
-Test Case 18 		<error>
+Test Case 20 		<error>
    Project Deletion :  Archived project with associated tasks
 
 
-Test Case 19 		(Key = 1.1.1.1.1.1.1.1.)
-   Project Update    :  Valid project update
-   Project Name      :  Valid project name
-   Project Budget    :  Valid budget
-   Project Dates     :  Valid project dates
-   Project Priority  :  Valid priority
-   Task Deadlines    :  No associated tasks
-   Project Archiving :  Not archiving
-   Project Deletion  :  Not deleting
+Test Case 21 		<error>
+   Project Deletion :  Archived project with associated milestones
+
+
+Test Case 22 		(Key = 1.1.1.1.1.1.1.1.1.)
+   Project Update         :  Valid project update
+   Project Name           :  Valid project name
+   Project Budget         :  Valid budget
+   Project Dates          :  Valid project dates in DD/MM/YYYY format
+   Project Priority       :  Valid priority
+   Task Deadlines         :  No associated tasks
+   Milestone Target Dates :  No associated milestones
+   Project Archiving      :  Not archiving
+   Project Deletion       :  Not deleting
 

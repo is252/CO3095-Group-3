@@ -23,92 +23,107 @@ Test Case 6  		<single>
    Priority :  Medium priority
 
 
-Test Case 7  		<error>
+Test Case 7  		<single>
+   Priority :  Low priority
+
+
+Test Case 8  		<error>
    Priority :  Invalid priority
 
 
-Test Case 8  		<single>
+Test Case 9  		<single>
    Status :  To Do
 
 
-Test Case 9  		<single>
+Test Case 10 		<single>
    Status :  In Progress
 
 
-Test Case 10 		<single>
+Test Case 11 		<single>
    Status :  Completed
 
 
-Test Case 11 		<error>
+Test Case 12 		<error>
    Status :  Invalid status
 
 
-Test Case 12 		<single>
+Test Case 13 		<single>
    Assigned Member :  Valid member ID
 
 
-Test Case 13 		<error>
+Test Case 14 		<error>
    Assigned Member :  Zero member ID
 
 
-Test Case 14 		<error>
+Test Case 15 		<error>
    Assigned Member :  Negative member ID
 
 
-Test Case 15 		<error>
+Test Case 16 		<error>
    Assigned Member :  Incorrect member type
 
 
-Test Case 16 		<single>
-   Deadline :  Valid deadline
+Test Case 17 		<single>
+   Deadline :  Valid deadline in DD/MM/YYYY format
 
 
-Test Case 17 		<error>
+Test Case 18 		<error>
    Deadline :  Invalid deadline format
 
 
-Test Case 18 		<single>
+Test Case 19 		<single>
    Sorting :  Sort by name
 
 
-Test Case 19 		<single>
+Test Case 20 		<single>
    Sorting :  Sort by priority
 
 
-Test Case 20 		<single>
+Test Case 21 		<single>
    Sorting :  Sort by status
 
 
-Test Case 21 		<single>
-   Sorting :  Sort by deadline
-
-
 Test Case 22 		<single>
+   Sorting :  Sort by deadline in chronological order
+
+
+Test Case 23 		<single>
    Sorting :  Sort by estimated hours
 
 
-Test Case 23 		<error>
+Test Case 24 		<error>
    Sorting :  Invalid sorting field
 
 
-Test Case 24 		<single>
+Test Case 25 		<single>
    Direction :  Descending
 
 
-Test Case 25 		<error>
+Test Case 26 		<error>
    Direction :  Incorrect direction type
 
 
-Test Case 26 		<single>
+Test Case 27 		<single>
    Task List :  Empty task list
 
 
-Test Case 27 		<single>
+Test Case 28 		<single>
    Task List :  One task
 
 
-Test Case 28 		(Key = 1.1.1.1.1.1.1.1.)
+Test Case 29 		(Key = 1.1.1.1.1.1.1.1.)
    Keyword         :  No Keyword
+   Priority        :  No priority filter
+   Status          :  No status filter
+   Assigned Member :  No member ID
+   Deadline        :  No deadline filter
+   Sorting         :  No sorting
+   Direction       :  Ascending
+   Task List       :  Multiple tasks
+
+
+Test Case 30 		(Key = 2.1.1.1.1.1.1.1.)
+   Keyword         :  Matching keyword
    Priority        :  No priority filter
    Status          :  No status filter
    Assigned Member :  No member ID

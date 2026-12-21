@@ -1,4 +1,4 @@
-#US04: Project Management
+# US04: Project Management
 
 # Project update
 Project Update:
@@ -22,8 +22,8 @@ Project Budget:
 
 # Project dates
 Project Dates:
-    Valid project dates.
-    Invalid start date. [error]
+    Valid project dates in DD/MM/YYYY format.
+    Invalid start date format. [error]
     End date before start date. [error]
 
 # Project priority
@@ -36,6 +36,12 @@ Task Deadlines:
     No associated tasks.
     Task deadline outside updated dates. [error]
 
+# Milestone target dates
+Milestone Target Dates:
+    No associated milestones.
+    Milestone target date within updated dates. [single]
+    Milestone target date outside updated dates. [error]
+
 # Project archiving
 Project Archiving:
     Not archiving.
@@ -46,6 +52,7 @@ Project Archiving:
 # Project deletion
 Project Deletion:
     Not deleting.
-    Archived project with no tasks. [single]
+    Archived project with no tasks or milestones. [single]
     Active project. [error]
     Archived project with associated tasks. [error]
+    Archived project with associated milestones. [error]
