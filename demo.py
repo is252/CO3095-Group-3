@@ -10,7 +10,7 @@ team_members = []
 milestones = []
 
 #creating the objects
-project_manager = Project(tasks=tasks)
+project_manager = Project(tasks=tasks, milestones = milestones)
 
 task_manager = Task(
     tasks=tasks,

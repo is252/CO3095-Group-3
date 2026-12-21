@@ -2,12 +2,12 @@ from datetime import date, datetime
 import math
 
 class Project:
-
-    def __init__(self, tasks = None):
+    def __init__(self, tasks = None, milestones = None):
         self.projects = []
         self.bookmarks = []
         self.history = []
-        self.tasks = tasks if tasks is not None else[]
+        self.tasks = tasks if tasks is not None else []
+        self.milestones = milestones if milestones is not None else []
 
     #US03: Project Creation
     def create_project(self, name, budget,
@@ -106,6 +106,7 @@ class Project:
                 selected_project = project
                 break
 
+        #checking that the project exists
         if selected_project is None:
             raise ValueError("Project doesn't exist")
 
@@ -113,7 +114,7 @@ class Project:
         if selected_project["status"] != "Active":
             raise ValueError("Only active projects can be updated")
 
-        #retaining existing values if there are no new values provided
+        #keeping the details if there aren't any new changes
         if name is None:
             name = selected_project["name"]
 
@@ -159,23 +160,25 @@ class Project:
             raise ValueError("Budget has to be finite")
 
         #validating the dates
-        date_format = "%%d/%m/%Y"
+        date_format = "%d/%m/%Y"
 
         try:
             start = datetime.strptime(start_date, date_format).date()
             end = datetime.strptime(end_date, date_format).date()
-
             if start.strftime(date_format) != start_date:
-                raise ValueError()
+                raise ValueError("this is an invalid date format")
             if end.strftime(date_format) != end_date:
-                raise ValueError()
-
+                raise ValueError("this is an invalid date format")
         except (ValueError, TypeError):
             raise ValueError("the dates have to be in a dd/mm/yyyy format")
 
         #checking that the end date isn't before the start date
-        if end_date < start_date:
+        if end < start:
             raise ValueError("The end date can't be before the start date")
+
+        #validating the project priority
+        if priority not in ("Low", "Medium", "High"):
+            raise ValueError("the priority has to be low, medium or high")
 
         #checking that the project dates are using the current task deadlines
         for task in self.tasks:
@@ -183,6 +186,13 @@ class Project:
                 task_deadline = datetime.strptime(task["deadline"], date_format).date()
                 if task_deadline < start or task_deadline > end:
                     raise ValueError("the project dates have to have a deadline")
+
+        #ceckong that the updated project dates have the milestone dates
+        for milestone in self.milestones:
+            if milestone["project_id"] == project_id:
+                milestone_date = datetime.strptime(milestone["target_date"], date_format).date()
+                if milestone_date < start or milestone_date > end:
+                    raise ValueError("the project dates have to incldude the target dates")
 
         #updating the project details
         selected_project["name"] = name
@@ -234,7 +244,7 @@ class Project:
             if project["project_id"] == project_id:
                 selected_project = project
                 break
-
+        #checking that the project exists
         if selected_project is None:
             raise ValueError("Project doesn't exist")
 
@@ -246,6 +256,11 @@ class Project:
         for task in self.tasks:
             if task["project_id"] == project_id:
                 raise ValueError("Project has associated tasks")
+
+        #checking if the project has milestones
+        for milestone in self.milestones:
+            if milestone["project_id"] == project_id:
+                raise ValueError("the projet has asscoiated milestones")
 
         #deleting a project
         self.projects.remove(selected_project)
