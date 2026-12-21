@@ -11,7 +11,7 @@ class TestUS10BVA(unittest.TestCase):
             "priority": "High",
             "status": "To Do",
             "assigned_member": 1,
-            "deadline": "2026-12-20",
+            "deadline": "20/12/2026",
             "estimated_hours": 8,
             "required_skills": ["Python"],
             "dependencies": []
@@ -24,7 +24,7 @@ class TestUS10BVA(unittest.TestCase):
             "priority": "Medium",
             "status": "Completed",
             "assigned_member": 2,
-            "deadline": "2026-12-25",
+            "deadline": "25/12/2026",
             "estimated_hours": 5,
             "required_skills": ["Testing"],
             "dependencies": []

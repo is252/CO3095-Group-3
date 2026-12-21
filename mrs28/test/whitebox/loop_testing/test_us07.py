@@ -11,8 +11,8 @@ class TestUS07(unittest.TestCase):
             {
                 "project_id": i,
                 "name": f"Project {i}",
-                "start_date": "2026-12-07",
-                "end_date": "2026-12-29",
+                "start_date": "07/12/2026",
+                "end_date": "29/12/2026",
                 "status": "Active"
             }
             for i in range(1, count + 1)
@@ -34,7 +34,7 @@ class TestUS07(unittest.TestCase):
             "name": "New Task",
             "description": "Implement functionality",
             "priority": "High",
-            "deadline": "2026-12-20",
+            "deadline": "20/12/2026",
             "estimated_hours": 8,
             "required_skills": ["Python"],
             "dependencies": []

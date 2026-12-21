@@ -12,26 +12,26 @@ class TestUS04(unittest.TestCase):
     #LT-us04-02: update projects that don't have any tasks
     def testUpdateOneProject(self):
         project = Project()
-        project.create_project("Software Project", 5000, "2026-12-07", "2026-12-29", "High")
+        project.create_project("Software Project", 5000, "07/12/2026", "29/12/2026", "High")
         project.update_project(1, name = "Updated Project")
         self.assertEqual(project.projects[0]["name"], "Updated Project")
 
     #LT-us04-03: find the second projects and check its task deadline
     def testUpdateTwoProjects(self):
-        tasks = [{"task_id": 1, "project_id": 2, "deadline": "2026-12-20", "status": "To Do"}]
+        tasks = [{"task_id": 1, "project_id": 2, "deadline": "20/12/2026", "status": "To Do"}]
         project = Project(tasks = tasks)
-        project.create_project("Software Project", 5000, "2026-12-07", "2026-12-29", "High")
-        project.create_project("Website Project", 3000, "2026-12-07", "2026-12-29", "Medium")
+        project.create_project("Software Project", 5000, "07/12/2026", "29/12/2026", "High")
+        project.create_project("Website Project", 3000, "07/12/2026", "29/12/2026", "Medium")
         project.update_project(2, name = "Updated Website")
         self.assertEqual(project.projects[1]["name"], "Updated Website")
         self.assertEqual(project.projects[0]["name"], "Software Project")
 
     #LT-us04-04: finding the 5th project and check 2 task deadlines
     def testUpdateMultipleProjects(self):
-        tasks = [{"task_id": 1, "project_id": 5, "deadline": "2026-12-20", "status": "To Do"}, {"task_id": 2, "project_id": 5, "deadline": "2026-12-22", "status": "To Do"}]
+        tasks = [{"task_id": 1, "project_id": 5, "deadline": "20/12/2026", "status": "To Do"}, {"task_id": 2, "project_id": 5, "deadline": "22/12/2026", "status": "To Do"}]
         project = Project(tasks = tasks)
         for i in range(1, 6):
-            project.create_project("Project " + str(i), 5000, "2026-12-07", "2026-12-29", "High")
+            project.create_project("Project " + str(i), 5000, "07/12/2026", "29/12/2026", "High")
         project.update_project(5, name = "Updated Project")
         self.assertEqual(project.projects[4]["name"], "Updated Project")
 
@@ -39,11 +39,11 @@ class TestUS04(unittest.TestCase):
     def testUpdateMultipleTasks(self):
         tasks = []
         for i in range(1, 6):
-            tasks.append({"task_id": i, "project_id": 1, "deadline": "2026-12-20", "status": "To Do"})
+            tasks.append({"task_id": i, "project_id": 1, "deadline": "20/12/2026", "status": "To Do"})
         project = Project(tasks = tasks)
-        project.create_project("Software Project", 5000, "2026-12-07", "2026-12-29", "High")
-        project.update_project(1, end_date = "2026-12-25")
-        self.assertEqual(project.projects[0]["end_date"], "2026-12-25")
+        project.create_project("Software Project", 5000, "07/12/2026", "29/12/2026", "High")
+        project.update_project(1, end_date = "25/12/2026")
+        self.assertEqual(project.projects[0]["end_date"], "25/12/2026")
 
     #L4 and L5: finding a project and checkig its unfinished tasks
     #LT-us04-06: try to archive a project when the list is empty
@@ -55,7 +55,7 @@ class TestUS04(unittest.TestCase):
     #LT-us04-07: archive the only project when it has no tasks
     def testArchiveOneProject(self):
         project = Project()
-        project.create_project("Software Project", 5000, "2026-12-07", "2026-12-29", "High")
+        project.create_project("Software Project", 5000, "07/12/2026", "29/12/2026", "High")
         project.archive_project(1)
         self.assertEqual(project.projects[0]["status"], "Archived")
 
@@ -63,8 +63,8 @@ class TestUS04(unittest.TestCase):
     def testArchiveTwoProjects(self):
         tasks = [{"task_id": 1, "project_id": 2, "status": "Completed"}]
         project = Project(tasks = tasks)
-        project.create_project("Software Project", 5000, "2026-12-07", "2026-12-29", "High")
-        project.create_project("Website Project", 3000, "2026-12-07", "2026-12-29", "Medium")
+        project.create_project("Software Project", 5000, "07/12/2026", "29/12/2026", "High")
+        project.create_project("Website Project", 3000, "07/12/2026", "29/12/2026", "Medium")
         project.archive_project(2)
         self.assertEqual(project.projects[1]["status"], "Archived")
         self.assertEqual(project.projects[0]["status"], "Active")
@@ -74,7 +74,7 @@ class TestUS04(unittest.TestCase):
         tasks = [{"task_id": 1, "project_id": 5, "status": "Completed"}, {"task_id": 2, "project_id": 5, "status": "Completed"}]
         project = Project(tasks = tasks)
         for i in range(1, 6):
-            project.create_project("Project " + str(i), 5000, "2026-12-07", "2026-12-29", "High")
+            project.create_project("Project " + str(i), 5000, "07/12/2026", "29/12/2026", "High")
         project.archive_project(5)
         self.assertEqual(project.projects[4]["status"], "Archived")
 
@@ -85,7 +85,7 @@ class TestUS04(unittest.TestCase):
             tasks.append({"task_id": i, "project_id": 1, "status": "Completed"})
         tasks.append({"task_id": 5, "project_id": 1, "status": "In Progress"})
         project = Project(tasks = tasks)
-        project.create_project("Software Project", 5000, "2026-12-07", "2026-12-29", "High")
+        project.create_project("Software Project", 5000, "07/12/2026", "29/12/2026", "High")
         with self.assertRaises(ValueError):
             project.archive_project(1)
         self.assertEqual(project.projects[0]["status"], "Active")
@@ -100,7 +100,7 @@ class TestUS04(unittest.TestCase):
     #LT-us04-12: deleting the only archived project with no tasks
     def testDeleteOneProject(self):
         project = Project()
-        project.create_project("Software Project", 5000, "2026-12-07", "2026-12-29", "High")
+        project.create_project("Software Project", 5000, "07/12/2026", "29/12/2026", "High")
         project.projects[0]["status"] = "Archived"
         result = project.delete_project(1)
         self.assertEqual(result["project_id"], 1)
@@ -110,8 +110,8 @@ class TestUS04(unittest.TestCase):
     def testDeleteTwoProjects(self):
         tasks = [{"task_id": 1, "project_id": 1, "status": "Completed"}]
         project = Project(tasks = tasks)
-        project.create_project("Software Project", 5000, "2026-12-07", "2026-12-29", "High")
-        project.create_project("Website Project", 3000, "2026-12-07", "2026-12-29", "Medium")
+        project.create_project("Software Project", 5000, "07/12/2026", "29/12/2026", "High")
+        project.create_project("Website Project", 3000, "07/12/2026", "29/12/2026", "Medium")
         project.projects[1]["status"] = "Archived"
         result = project.delete_project(2)
         self.assertEqual(result["project_id"], 2)
@@ -123,7 +123,7 @@ class TestUS04(unittest.TestCase):
         tasks = [{"task_id": 1, "project_id": 1, "status": "Completed"}, {"task_id": 2, "project_id": 2, "status": "Completed"}]
         project = Project(tasks = tasks)
         for i in range(1, 6):
-            project.create_project("Project " + str(i), 5000, "2026-12-07", "2026-12-29", "High")
+            project.create_project("Project " + str(i), 5000, "07/12/2026", "29/12/2026", "High")
         project.projects[4]["status"] = "Archived"
         result = project.delete_project(5)
         self.assertEqual(result["project_id"], 5)
@@ -135,8 +135,8 @@ class TestUS04(unittest.TestCase):
         for i in range(1, 6):
             tasks.append({"task_id": i, "project_id": 1, "status": "Completed"})
             project = Project(tasks = tasks)
-            project.create_project("Software Project", 5000, "2026-12-07", "2026-12-29", "High")
-            project.create_project("Website Project", 3000, "2026-12-07", "2026-12-29", "Medium")
+            project.create_project("Software Project", 5000, "07/12/2026", "29/12/2026", "High")
+            project.create_project("Website Project", 3000, "07/12/2026", "29/12/2026", "Medium")
             project.projects[1]["status"] = "Archived"
             result = project.delete_project(2)
             self.assertEqual(result["project_id"], 2)
@@ -149,8 +149,8 @@ class TestUS04(unittest.TestCase):
             tasks.append({"task_id": i, "project_id": 1, "status": "Completed"})
         tasks.append({"task_id": 5, "project_id": 2, "status": "Completed"})
         project = Project(tasks = tasks)
-        project.create_project("Software Project", 5000, "2026-12-07", "2026-12-29", "High")
-        project.create_project("Website Project", 3000, "2026-12-07", "2026-12-29", "Medium")
+        project.create_project("Software Project", 5000, "07/12/2026", "29/12/2026", "High")
+        project.create_project("Website Project", 3000, "07/12/2026", "29/12/2026", "Medium")
         project.projects[1]["status"] = "Archived"
         with self.assertRaises(ValueError):
             project.delete_project(2)

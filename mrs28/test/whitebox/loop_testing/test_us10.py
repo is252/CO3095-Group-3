@@ -12,7 +12,7 @@ class TestUS10(unittest.TestCase):
                 "priority": "High",
                 "status": "To Do",
                 "assigned_member": 1,
-                "deadline": "2026-12-20",
+                "deadline": "20/12/2026",
                 "estimated_hours": 8
             }
             for i in range(1, count + 1)

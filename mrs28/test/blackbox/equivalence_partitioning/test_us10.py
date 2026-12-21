@@ -12,7 +12,7 @@ class TestUS10(unittest.TestCase):
             "priority": "High",
             "status": "To Do",
             "assigned_member": 1,
-            "deadline": "2026-12-20",
+            "deadline": "20/12/2026",
             "estimated_hours": 8,
             "required_skills": ["Python"],
             "dependencies": []
@@ -25,7 +25,7 @@ class TestUS10(unittest.TestCase):
             "priority": "Medium",
             "status": "Completed",
             "assigned_member": 2,
-            "deadline": "2026-12-25",
+            "deadline": "25/12/2026",
             "estimated_hours": 5,
             "required_skills": ["Testing"],
             "dependencies": []
@@ -106,7 +106,7 @@ class TestUS10(unittest.TestCase):
     #EP10-12
     def testValidDeadline(self):
         task = Task(tasks = self.tasks)
-        result = task.search_tasks(deadline = "2026-12-25")
+        result = task.search_tasks(deadline = "25/12/2026")
         self.assertEqual(len(result), 1)
         self.assertEqual(result[0]["task_id"], 2)
 
@@ -114,7 +114,7 @@ class TestUS10(unittest.TestCase):
     def testInvalidDeadline(self):
         task = Task(tasks = self.tasks)
         with self.assertRaises(ValueError):
-            task.search_tasks(deadline = "25/12/2026")
+            task.search_tasks(deadline = "2026-12-25")
 
     #EP10-14
     def testMultipleFilters(self):

@@ -347,7 +347,7 @@ class Task:
             if task["task_id"] >= task_id:
                 task_id = task["task_id"] + 1
         #making a new task
-        new_task = {"task_id": task_id, "project_id": project_id, "name": name, "priority": priority, "deadline": deadline, "estimated_hours": estimated_hours, "required_skills": [skill.strip() for skill in required_skills], "dependencies": checked_dependencies, "status": "To Do", "assigned_member": None, "subtasks": []}
+        new_task = {"task_id": task_id, "project_id": project_id, "name": name, "description": description, "priority": priority, "deadline": deadline, "estimated_hours": estimated_hours, "required_skills": [skill.strip() for skill in required_skills], "dependencies": checked_dependencies, "status": "To Do", "assigned_member": None, "subtasks": []}
         #adding the new task to the task list
         self.tasks.append(new_task)
 

@@ -9,22 +9,22 @@ class TestUS07(unittest.TestCase):
         {
             "project_id": 1,
             "name": "Software Project",
-            "start_date": "2026-12-07",
-            "end_date": "2026-12-29",
+            "start_date": "07/12/2026",
+            "end_date": "29/12/2026",
             "status": "Active"
         },
         {
             "project_id": 2,
             "name": "Second Project",
-            "start_date": "2026-12-07",
-            "end_date": "2026-12-29",
+            "start_date": "07/12/2026",
+            "end_date": "29/12/2026",
             "status": "Active"
         },
         {
             "project_id": 3,
             "name": "Archived Project",
-            "start_date": "2026-12-07",
-            "end_date": "2026-12-29",
+            "start_date": "07/12/2026",
+            "end_date": "29/12/2026",
             "status": "Archived"
         }
     ]
@@ -35,7 +35,7 @@ class TestUS07(unittest.TestCase):
         "name": "Develop Login",
         "description": "Implement authentication",
         "priority": "High",
-        "deadline": "2026-12-20",
+        "deadline": "20/12/2026",
         "estimated_hours": 8,
         "required_skills":["Python"],
         "dependencies":[]
@@ -148,13 +148,13 @@ class TestUS07(unittest.TestCase):
     def testDeadlineBeforeProject(self):
         task = Task(projects = self.projects)
         with self.assertRaises(ValueError):
-            self.createTask(task, deadline = "2026-12-06")
+            self.createTask(task, deadline = "06/12/2026")
 
     #CT07-18: condition 17 true
     def testDeadlineAfterProject(self):
         task = Task(projects = self.projects)
         with self.assertRaises(ValueError):
-            self.createTask(task, deadline = "2026-12-30")
+            self.createTask(task, deadline = "30/12/2026")
 
     #CT07-19: condition 18 true
     def testBooleanHours(self):
