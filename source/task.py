@@ -1,4 +1,4 @@
-from datetime import date
+from datetime import date, datetime
 import math
 
 
@@ -142,166 +142,160 @@ class Task:
         return selected_task
 
 
-    #US10 - task search
+    #US10: task search
     def search_tasks(self, keyword = None, priority = None, status = None, assigned_member = None, deadline = None, sort_by = None, descending = False):
-
+        #setting the search options
         Valid_priorities = ("Low", "Medium", "High")
-
         Valid_statuses = ("To Do", "In Progress", "Completed")
-
         Valid_sort_fields = ("name", "priority", "status", "deadline", "estimated_hours")
 
+        #validating the krywords
         if keyword is not None:
             if not isinstance(keyword, str):
                 raise ValueError("Keyword has to be in text format")
-
             keyword = keyword.strip().casefold()
 
+        #validating the priority
         if priority is not None:
             if priority not in Valid_priorities:
                 raise ValueError("Invalid priority")
 
+        #validating the status
         if status is not None:
             if status not in Valid_statuses:
                 raise ValueError("Invalid status")
 
+        #validating the assigned member
         if assigned_member is not None:
             if type(assigned_member) is not int or assigned_member <= 0:
                 raise ValueError("Invalid member ID")
 
+        #validating the deadline
+        date_format = "%d/%m/%Y"
         if deadline is not None:
             try:
-                parsed_date = date.fromisoformat(deadline)
-
-                if parsed_date.isoformat() != deadline:
-                    raise ValueError("Invalid date format")
-
+                parsed_date = datetime.strptime(deadline, date_format).date()
+                if parsed_date.strftime(date_format) != deadline:
+                    raise ValueError("this is an invalid format")
             except (ValueError, TypeError):
-                raise ValueError("Invalid deadline format")
+                raise ValueError("this deadline format doesn't work")
 
+        #validating the sorting field
         if sort_by is not None:
             if sort_by not in Valid_sort_fields:
                 raise ValueError("Invalid sorting field")
 
+        #validating the sorting order
         if not isinstance(descending, bool):
             raise ValueError("the descending has to be boolean")
-
+        #making a list to keep the search results in
         results = []
-
+        #searching through the tasks
         for task in self.tasks:
-
+            #checking the keyword
             if keyword is not None:
                 name = task["name"].casefold()
                 description = task.get("description", "").casefold()
-
                 if keyword not in name and keyword not in description:
                     continue
-
+            #checking the priority
             if priority is not None:
                 if task["priority"] != priority:
                     continue
-
+            #checking the status
             if status is not None:
                 if task["status"] != status:
                     continue
-
+            #checking the assigned member
             if assigned_member is not None:
                 if task["assigned_member"] != assigned_member:
                     continue
-
+            #chexking the deadline
             if deadline is not None:
                 if task["deadline"] != deadline:
                     continue
-
+            #adding the tasks to the results
             results.append(task)
-
+        #sorting the results by its priotiry
         if sort_by == "priority":
-            priority_order = {
-                "Low": 1,
-                "Medium": 2,
-                "High": 3
-            }
-
+            priority_order = {"Low": 1, "Medium": 2, "High": 3}
             results.sort(key = lambda task: priority_order[task["priority"]], reverse = descending)
-
+        #sorting the results by name
         elif sort_by == "name":
             results.sort( key = lambda task: task["name"].casefold(), reverse = descending)
-
+        #sorting the results by the deadline
+        elif sort_by == "deadline":
+            results.sort(key = lambda task: datetime.strptime(task["deadline"], date_format), reverse = descending)
+        #sorting the results by other fields
         elif sort_by is not None:
             results.sort(key = lambda task: task[sort_by], reverse = descending)
 
         return results
-    def create_task(self, project_id, name, description,
-                    priority, deadline, estimated_hours,
-                    required_skills, dependencies):
 
+    #US07: task creation
+    def create_task(self, project_id, name, description, priority, deadline, estimated_hours, required_skills, dependencies):
+        #validating the project ID
         if type(project_id) is not int or project_id <= 0:
             raise ValueError("Invalid project ID.")
-
+        #findfing the project thats been chosen
         selected_project = None
 
         for project in self.projects:
             if project["project_id"] == project_id:
                 selected_project = project
                 break
-
+        #checking the project actually exists
         if selected_project is None:
             raise ValueError("Project does not exist.")
-
+        #checking if the project is active
         if selected_project["status"] != "Active":
             raise ValueError("Project is not active.")
-
+        #validating the tasks name
         if not isinstance(name, str):
             raise ValueError("Task name must be text.")
 
         name = name.strip()
 
         if len(name) < 3 or len(name) > 100:
-            raise ValueError(
-                "Task name must contain 3 to 100 characters."
-            )
-
+            raise ValueError("Task name must contain 3 to 100 characters.")
+        #validating the task description
         if not isinstance(description, str):
             raise ValueError("Description must be text.")
 
         description = description.strip()
 
         if len(description) == 0 or len(description) > 500:
-            raise ValueError(
-                "Description must contain 1 to 500 characters."
-            )
-
+            raise ValueError("Description must contain 1 to 500 characters.")
+        #checking for tasks with the same name
         for task in self.tasks:
-            if (task["project_id"] == project_id
-                    and task["name"].casefold() == name.casefold()):
+            if (task["project_id"] == project_id and task["name"].casefold() == name.casefold()):
                 raise ValueError("Task name already exists.")
-
+        #validating the task priority
         if priority not in ("Low", "Medium", "High"):
             raise ValueError("Invalid task priority.")
 
+        #validating the deadline
+        date_format = "%d/%m/%Y"
         try:
-            task_deadline = date.fromisoformat(deadline)
-
-            if task_deadline.isoformat() != deadline:
-                raise ValueError("Invalid date format.")
+            task_deadline = datetime.strptime(deadline, date_format).date()
+            if task_deadline.strftime(date_format) != deadline:
+                raise ValueError("Invalid deadline format.")
 
         except (ValueError, TypeError):
-            raise ValueError("Deadline must use YYYY-MM-DD format.")
+            raise ValueError("the deadline has to be in a dd/mm/yyyy format")
 
-        project_start = date.fromisoformat(
-            selected_project["start_date"]
-        )
+        #getting the project start and end dates
+        project_start= datetime.strptime(selected_project["start_date"], date_format).date()
+        project_end = datetime.strptime(selected_project["end_date"], date_format).date()
 
-        project_end = date.fromisoformat(
-            selected_project["end_date"]
-        )
-
+        #checking that the deadline is in the project timeframe
         if task_deadline < project_start:
-            raise ValueError("Deadline is before project start.")
+            raise ValueError("the deadline if before th estart date")
 
         if task_deadline > project_end:
-            raise ValueError("Deadline is after project end.")
+            raise ValueError("the deadline is after the end date")
 
+        #validating the extimated hours
         if isinstance(estimated_hours, bool):
             raise ValueError("Estimated hours must be numeric.")
 
@@ -313,29 +307,29 @@ class Task:
 
         if not math.isfinite(estimated_hours):
             raise ValueError("Estimated hours must be finite.")
-
+        #validating the required skills
         if not isinstance(required_skills, list):
             raise ValueError("Required skills must be a list.")
 
         for skill in required_skills:
             if not isinstance(skill, str) or not skill.strip():
                 raise ValueError("Invalid required skill.")
-
+        #validating the dependencies
         if not isinstance(dependencies, list):
             raise ValueError("Dependencies must be a list.")
 
         checked_dependencies = []
 
         for dependency_id in dependencies:
-
+            #making sure that the dependency ID is valid
             if type(dependency_id) is not int or dependency_id <= 0:
                 raise ValueError("Invalid dependency ID.")
-
+            #checking if there are mutlple of the same dependencies
             if dependency_id in checked_dependencies:
                 raise ValueError("Duplicate dependency.")
 
             dependency_found = False
-
+            #checking that the dependency actually exists in the project
             for task in self.tasks:
                 if (task["task_id"] == dependency_id
                         and task["project_id"] == project_id):
@@ -346,29 +340,33 @@ class Task:
                 raise ValueError("Dependency does not exist in this project.")
 
             checked_dependencies.append(dependency_id)
-
+        #making a unique task ID
         task_id = 1
 
         for task in self.tasks:
             if task["task_id"] >= task_id:
                 task_id = task["task_id"] + 1
-
-        new_task = {
-            "task_id": task_id,
-            "project_id": project_id,
-            "name": name,
-            "description": description,
-            "priority": priority,
-            "deadline": deadline,
-            "estimated_hours": estimated_hours,
-            "required_skills": [
-                 skill.strip() for skill in required_skills
-            ],
-            "dependencies": checked_dependencies,
-            "status": "To Do",
-            "assigned_member": None
-        }
-
+        #making a new task
+        new_task = {"task_id": task_id, "project_id": project_id, "name": name, "priority": priority, "deadline": deadline, "estimated_hours": estimated_hours, "required_skills": [skill.strip() for skill in required_skills], "dependencies": checked_dependencies, "status": "To Do", "assigned_member": None}
+        #adding the new task to the task list
         self.tasks.append(new_task)
 
         return new_task
+
+    #US12: overdue task detection
+    def detect_overdue_tasks(self):
+        #getting the current date
+        current_date = date.today()
+        date_format = "%d/%m/%Y"
+        overdue_tasks = []
+
+        #checking each of the tasks
+        for task in self.tasks:
+            task_deadline = datetime.strptime(task["deadline"], date_format).date()
+
+            #checking if the task is overdue and not finished
+            if task_deadline < current_date and task["status"] != "Completed":
+                overdue_tasks.append(task)
+                print("task added to the overdue list")
+
+        return overdue_tasks

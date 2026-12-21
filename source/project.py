@@ -1,4 +1,4 @@
-from datetime import date
+from datetime import date, datetime
 import math
 
 class Project:
@@ -49,26 +49,21 @@ class Project:
         if not math.isfinite(budget):
             raise ValueError("Budget must be finite.")
 
-        # Validate dates
+        #validating the project dates
+        date_format = "%d/%m/%Y"
         try:
-            start = date.fromisoformat(start_date)
-            end = date.fromisoformat(end_date)
+            start = datetime.strptime(start_date, date_format).date()
+            end = datetime.strptime(end_date, date_format).date()
 
-            if start.isoformat() != start_date:
-                raise ValueError("Invalid start date.")
-
-            if end.isoformat() != end_date:
-                raise ValueError("Invalid end date.")
-
+            if start.strftime(date_format) != start_date:
+                raise ValueError()
+            if end.strftime(date_format) != end_date:
+                raise ValueError()
         except (ValueError, TypeError):
-            raise ValueError(
-                "Dates must use YYYY-MM-DD format."
-            )
-
+            raise ValueError("dates have to be in a dd/mm/yyyy format")
+        #checking that the end date isn't before the start date
         if end < start:
-            raise ValueError(
-                "End date cannot be earlier than start date."
-            )
+            raise ValueError("the end date can't be before the start date")
 
         # Validate priority
         if priority not in ("Low", "Medium", "High"):
@@ -164,31 +159,30 @@ class Project:
             raise ValueError("Budget has to be finite")
 
         #validating the dates
+        date_format = "%%d/%m/%Y"
+
         try:
-            start = date.fromisoformat(start_date)
-            end = date.fromisoformat(end_date)
+            start = datetime.strptime(start_date, date_format).date()
+            end = datetime.strptime(end_date, date_format).date()
 
-            if start.isoformat() != start_date:
-                raise ValueError("Invalid start date")
-            if end.isoformat() != end_date:
-                raise ValueError("Invalid end date")
+            if start.strftime(date_format) != start_date:
+                raise ValueError()
+            if end.strftime(date_format) != end_date:
+                raise ValueError()
+
         except (ValueError, TypeError):
-            raise ValueError("dates have to be in the YYYY-MM-DD format")
+            raise ValueError("the dates have to be in a dd/mm/yyyy format")
 
-        if end < start:
-            raise ValueError("End date can't be earlier than the start date")
+        #checking that the end date isn't before the start date
+        if end_date < start_date:
+            raise ValueError("The end date can't be before the start date")
 
-        #validating the priority
-        if priority not in ("Low", "Medium", "High"):
-            raise ValueError("Priority has to be low, medium or high")
-
-        #checking the existing task deadlines
+        #checking that the project dates are using the current task deadlines
         for task in self.tasks:
             if task["project_id"] == project_id:
-                deadline = date.fromisoformat(task["deadline"])
-
-                if deadline < start or deadline > end:
-                    raise ValueError("Project dates have to include task deadlines")
+                task_deadline = datetime.strptime(task["deadline"], date_format).date()
+                if task_deadline < start or task_deadline > end:
+                    raise ValueError("the project dates have to have a deadline")
 
         #updating the project details
         selected_project["name"] = name

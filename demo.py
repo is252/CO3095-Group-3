@@ -1,12 +1,18 @@
-
 from source.project import Project
 from source.task import Task
 from pprint import pprint
 
 
-project_manager = Project()
+#creating shared lists
+tasks = []
+team_members = []
+
+#creating the project and task objects
+project_manager = Project(tasks=tasks)
 
 task_manager = Task(
+    tasks=tasks,
+    team_members=team_members,
     projects=project_manager.projects
 )
 
@@ -15,27 +21,47 @@ def main():
 
     while True:
 
-        print("\n====================================")
-        print("SOFTWARE PROJECT MANAGEMENT TOOL")
+        #displaying the main menu
+        print("\nSOFTWARE PROJECT MANAGEMENT TOOL")
         print("====================================")
+
+        print("\nPROJECT MANAGEMENT")
         print("1. Create Project")
-        print("2. Create Task")
-        print("3. Search Tasks")
-        print("4. View All Projects")
-        print("5. View All Tasks")
-        print("0. Exit")
+        print("2. Update Project")
+        print("3. Archive Project")
+        print("4. Delete Project")
+        print("5. View All Projects")
+
+        print("\nTASK MANAGEMENT")
+        print("6. Create Task")
+        print("7. Assign Task")
+        print("8. Update Task Status")
+        print("9. Search Tasks")
+        print("10. View All Tasks")
+        print("11. Detect Overdue Tasks")
+
+        print("\n0. Exit")
 
         choice = input("Enter your choice: ").strip()
 
         try:
 
+            #US03 - project creation
             if choice == "1":
 
+                print("\nCREATE PROJECT")
+
                 name = input("Project name: ")
+
                 budget = float(input("Project budget: "))
-                start_date = input("Start date (YYYY-MM-DD): ")
-                end_date = input("End date (YYYY-MM-DD): ")
-                priority = input("Priority (Low/Medium/High): ").title()
+
+                start_date = input("Start date (DD/MM/YYYY): ")
+
+                end_date = input("End date (DD/MM/YYYY): ")
+
+                priority = input(
+                    "Priority (Low/Medium/High): "
+                ).strip().title()
 
                 project = project_manager.create_project(
                     name,
@@ -46,48 +72,173 @@ def main():
                 )
 
                 print("\nProject created successfully.")
+
                 pprint(project)
 
+            #US04 - updating a project
             elif choice == "2":
 
+                print("\nUPDATE PROJECT")
+
                 if not project_manager.projects:
-                    print("Create a project first.")
+                    print("No projects available.")
                     continue
 
-                print("\nAvailable projects:")
-
+                #displaying the available projects
                 for project in project_manager.projects:
                     print(
                         project["project_id"],
                         project["name"]
                     )
 
-                project_id = int(input("Project ID: "))
+                project_id = int(input("Enter project ID: "))
+
+                print("Leave a field blank to keep its current value.")
+
+                name = input("New project name: ").strip() or None
+
+                budget = input("New project budget: ").strip()
+
+                if budget != "":
+                    budget = float(budget)
+                else:
+                    budget = None
+
+                start_date = input(
+                    "New start date (DD/MM/YYYY): "
+                ).strip() or None
+
+                end_date = input(
+                    "New end date (DD/MM/YYYY): "
+                ).strip() or None
+
+                priority = input(
+                    "New priority (Low/Medium/High): "
+                ).strip().title() or None
+
+                project_manager.update_project(
+                    project_id,
+                    name,
+                    budget,
+                    start_date,
+                    end_date,
+                    priority
+                )
+
+                print("\nProject updated successfully.")
+
+            #US04 - archiving a project
+            elif choice == "3":
+
+                print("\nARCHIVE PROJECT")
+
+                if not project_manager.projects:
+                    print("No projects available.")
+                    continue
+
+                #displaying the available projects
+                for project in project_manager.projects:
+                    print(
+                        project["project_id"],
+                        project["name"],
+                        project["status"]
+                    )
+
+                project_id = int(input("Enter project ID: "))
+
+                project_manager.archive_project(project_id)
+
+                print("\nProject archived successfully.")
+
+            #US04 - deleting a project
+            elif choice == "4":
+
+                print("\nDELETE PROJECT")
+
+                if not project_manager.projects:
+                    print("No projects available.")
+                    continue
+
+                #displaying the available projects
+                for project in project_manager.projects:
+                    print(
+                        project["project_id"],
+                        project["name"],
+                        project["status"]
+                    )
+
+                project_id = int(input("Enter project ID: "))
+
+                project_manager.delete_project(project_id)
+
+                print("\nProject deleted successfully.")
+
+            #viewing all projects
+            elif choice == "5":
+
+                print("\nALL PROJECTS")
+
+                if not project_manager.projects:
+                    print("No projects found.")
+
+                else:
+                    for project in project_manager.projects:
+                        pprint(project)
+                        print()
+
+            #US07 - task creation
+            elif choice == "6":
+
+                print("\nCREATE TASK")
+
+                if not project_manager.projects:
+                    print("Create a project before creating a task.")
+                    continue
+
+                #displaying the available projects
+                for project in project_manager.projects:
+                    print(
+                        project["project_id"],
+                        project["name"]
+                    )
+
+                project_id = int(input("Enter project ID: "))
+
                 name = input("Task name: ")
+
                 description = input("Task description: ")
-                priority = input("Priority (Low/Medium/High): ").title()
-                deadline = input("Deadline (YYYY-MM-DD): ")
-                estimated_hours = float(input("Estimated hours: "))
 
+                priority = input(
+                    "Priority (Low/Medium/High): "
+                ).strip().title()
+
+                deadline = input("Deadline (DD/MM/YYYY): ")
+
+                estimated_hours = float(
+                    input("Estimated hours: ")
+                )
+
+                #getting the required skills
                 skills_input = input(
-                    "Required skills (comma separated): "
-                )
+                    "Required skills (separated by commas): "
+                ).strip()
 
-                required_skills = [
-                    skill.strip()
-                    for skill in skills_input.split(",")
-                    if skill.strip()
-                ]
+                required_skills = []
 
+                if skills_input != "":
+                    for skill in skills_input.split(","):
+                        required_skills.append(skill.strip())
+
+                #getting the task dependencies
                 dependencies_input = input(
-                    "Dependency task IDs (comma separated or blank): "
-                )
+                    "Dependency IDs (separated by commas or blank): "
+                ).strip()
 
-                dependencies = [
-                    int(value.strip())
-                    for value in dependencies_input.split(",")
-                    if value.strip()
-                ]
+                dependencies = []
+
+                if dependencies_input != "":
+                    for dependency in dependencies_input.split(","):
+                        dependencies.append(int(dependency.strip()))
 
                 task = task_manager.create_task(
                     project_id,
@@ -101,44 +252,132 @@ def main():
                 )
 
                 print("\nTask created successfully.")
+
                 pprint(task)
 
-            elif choice == "3":
+            #US08 - task assignment
+            elif choice == "7":
 
-                keyword = input("Keyword (optional): ").strip() or None
+                print("\nASSIGN TASK")
+
+                if not task_manager.tasks:
+                    print("No tasks available.")
+                    continue
+
+                if not team_members:
+                    print("No team members available.")
+                    continue
+
+                #displaying the available tasks
+                print("\nAvailable tasks:")
+
+                for task in task_manager.tasks:
+                    print(
+                        task["task_id"],
+                        task["name"],
+                        task["status"]
+                    )
+
+                #displaying the available team members
+                print("\nAvailable team members:")
+
+                for member in team_members:
+                    pprint(member)
+
+                task_id = int(input("Enter task ID: "))
+
+                member_id = int(input("Enter team member ID: "))
+
+                task = task_manager.assign_task(
+                    task_id,
+                    member_id
+                )
+
+                print("\nTask assigned successfully.")
+
+                pprint(task)
+
+            #US09 - task status management
+            elif choice == "8":
+
+                print("\nUPDATE TASK STATUS")
+
+                if not task_manager.tasks:
+                    print("No tasks available.")
+                    continue
+
+                #displaying the available tasks
+                for task in task_manager.tasks:
+                    print(
+                        task["task_id"],
+                        task["name"],
+                        task["status"]
+                    )
+
+                task_id = int(input("Enter task ID: "))
+
+                print("\nAvailable statuses:")
+                print("To Do")
+                print("In Progress")
+                print("Completed")
+
+                new_status = input("Enter new status: ").strip()
+
+                task = task_manager.update_task_status(
+                    task_id,
+                    new_status
+                )
+
+                print("\nTask status updated successfully.")
+
+                pprint(task)
+
+            #US10 - task search
+            elif choice == "9":
+
+                print("\nSEARCH TASKS")
+
+                print("Leave a field blank to skip that filter.")
+
+                keyword = input(
+                    "Search keyword: "
+                ).strip() or None
 
                 priority = input(
-                    "Priority (optional): "
+                    "Priority (Low/Medium/High): "
                 ).strip().title() or None
 
                 status = input(
-                    "Status (optional): "
+                    "Status (To Do/In Progress/Completed): "
                 ).strip() or None
 
-                member_input = input(
-                    "Assigned member ID (optional): "
+                assigned_member = input(
+                    "Assigned member ID: "
                 ).strip()
 
-                assigned_member = (
-                    int(member_input) if member_input else None
-                )
+                if assigned_member != "":
+                    assigned_member = int(assigned_member)
+                else:
+                    assigned_member = None
 
                 deadline = input(
-                    "Deadline (optional): "
+                    "Deadline (DD/MM/YYYY): "
                 ).strip() or None
 
-                print(
-                    "Sort fields: name, priority, status, "
-                    "deadline, estimated_hours"
-                )
+                print("\nAvailable sorting fields:")
+                print("name")
+                print("priority")
+                print("status")
+                print("deadline")
+                print("estimated_hours")
 
                 sort_by = input(
-                    "Sort by (optional): "
+                    "Sort by (or blank): "
                 ).strip() or None
 
                 descending = input(
                     "Descending order? (y/n): "
-                ).lower() == "y"
+                ).strip().lower() == "y"
 
                 results = task_manager.search_tasks(
                     keyword=keyword,
@@ -150,39 +389,60 @@ def main():
                     descending=descending
                 )
 
-                print(f"\n{len(results)} task(s) found.")
+                #displaying the search results
+                if not results:
+                    print("\nNo matching tasks found.")
 
-                for task in results:
-                    pprint(task)
+                else:
+                    print("\nMatching tasks:", len(results))
 
-            elif choice == "4":
+                    for task in results:
+                        pprint(task)
+                        print()
 
-                if not project_manager.projects:
-                    print("No projects found.")
+            #viewing all tasks
+            elif choice == "10":
 
-                for project in project_manager.projects:
-                    pprint(project)
-
-            elif choice == "5":
+                print("\nALL TASKS")
 
                 if not task_manager.tasks:
                     print("No tasks found.")
 
-                for task in task_manager.tasks:
-                    pprint(task)
+                else:
+                    for task in task_manager.tasks:
+                        pprint(task)
+                        print()
 
+            #US12 - overdue task detection
+            elif choice == "11":
+
+                print("\nOverdue Tasks")
+
+                overdue_tasks = task_manager.detect_overdue_tasks()
+
+                if not overdue_tasks:
+                    print("No overdue tasks found.")
+                else:
+                    print("Number of overdue tasks:", len(overdue_tasks))
+                    for task in overdue_tasks:
+                        print(task)
+                        print()
+
+            #exiting the application
             elif choice == "0":
 
-                print("Exiting application.")
+                print("\nExiting the application.")
                 break
 
+            #handling invalid menu choices
             else:
 
-                print("Invalid menu option.")
+                print("\nInvalid choice. Please try again.")
 
+        #handling invalid user inputs
         except (ValueError, TypeError) as error:
 
-            print(f"Error: {error}")
+            print("\nError:", error)
 
 
 if __name__ == "__main__":
