@@ -1,11 +1,13 @@
 
 from source.project import Project
 from source.task import Task
+from source.milestone import Milestone
 from pprint import pprint
 
 #creating shared lists
 tasks = []
 team_members = []
+milestones = []
 
 #creating the objects
 project_manager = Project(tasks=tasks)
@@ -14,6 +16,11 @@ task_manager = Task(
     tasks=tasks,
     team_members=team_members,
     projects=project_manager.projects
+)
+
+milestone_manager = Milestone(
+    projects=project_manager.projects,
+    milestones=milestones
 )
 
 
@@ -41,6 +48,11 @@ def main():
         print("12. Create Subtask")
         print("13. Update Subtask")
 
+        print("\nMILESTONE MANAGEMENT")
+        print("14. Create Milestone")
+        print("15. Update Milestone Status")
+        print("16. View All Milestones")
+
         print("\n0. Exit")
 
         choice = input("Enter your choice: ").strip()
@@ -53,9 +65,11 @@ def main():
                 print("\nCREATE PROJECT")
 
                 name = input("Project name: ")
+
                 budget = float(input("Project budget: "))
 
                 start_date = input("Start date (DD/MM/YYYY): ")
+
                 end_date = input("End date (DD/MM/YYYY): ")
 
                 priority = input(
@@ -194,6 +208,7 @@ def main():
                 project_id = int(input("Enter project ID: "))
 
                 name = input("Task name: ")
+
                 description = input("Task description: ")
 
                 priority = input(
@@ -272,6 +287,7 @@ def main():
                     pprint(member)
 
                 task_id = int(input("Enter task ID: "))
+
                 member_id = int(input("Enter team member ID: "))
 
                 task = task_manager.assign_task(
@@ -352,9 +368,7 @@ def main():
                 print("deadline")
                 print("estimated_hours")
 
-                sort_by = input(
-                    "Sort by: "
-                ).strip() or None
+                sort_by = input("Sort by: ").strip() or None
 
                 descending_input = input(
                     "Descending order? (y/n): "
@@ -498,6 +512,94 @@ def main():
 
                 print("\nSubtask updated successfully.")
                 pprint(subtask)
+
+            #US29 - milestone creation
+            elif choice == "14":
+
+                print("\nCREATE MILESTONE")
+
+                if not project_manager.projects:
+                    print("No projects available.")
+                    continue
+
+                #displaying the available projects
+                for project in project_manager.projects:
+
+                    print(
+                        project["project_id"],
+                        project["name"],
+                        project["start_date"],
+                        project["end_date"]
+                    )
+
+                project_id = int(input("Enter project ID: "))
+
+                name = input("Milestone name: ")
+
+                description = input("Milestone description: ")
+
+                target_date = input("Target date (DD/MM/YYYY): ")
+
+                milestone = milestone_manager.create_milestone(
+                    project_id,
+                    name,
+                    description,
+                    target_date
+                )
+
+                print("\nMilestone created successfully.")
+                pprint(milestone)
+
+            #US29 - milestone status management
+            elif choice == "15":
+
+                print("\nUPDATE MILESTONE STATUS")
+
+                if not milestone_manager.milestones:
+                    print("No milestones available.")
+                    continue
+
+                #displaying the available milestones
+                for milestone in milestone_manager.milestones:
+
+                    print(
+                        milestone["milestone_id"],
+                        milestone["name"],
+                        milestone["status"]
+                    )
+
+                milestone_id = int(
+                    input("Enter milestone ID: ")
+                )
+
+                print("\nAvailable statuses:")
+                print("To Do")
+                print("In Progress")
+                print("Completed")
+
+                new_status = input("Enter new status: ").strip()
+
+                milestone = milestone_manager.update_milestone_status(
+                    milestone_id,
+                    new_status
+                )
+
+                print("\nMilestone status updated successfully.")
+                pprint(milestone)
+
+            #displaying all milestones
+            elif choice == "16":
+
+                print("\nALL MILESTONES")
+
+                if not milestone_manager.milestones:
+                    print("No milestones available.")
+
+                else:
+
+                    for milestone in milestone_manager.milestones:
+                        pprint(milestone)
+                        print()
 
             #exiting the application
             elif choice == "0":
