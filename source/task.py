@@ -285,3 +285,82 @@ class Task:
         self.tasks.append(new_task)
 
         return new_task
+
+
+    #USER STORY 13 - TaskDependencyManagement
+
+    # US13 - Find a task by ID
+    def _find_task(self, task_id):
+        if type(task_id) is not int or task_id <= 0:
+            raise ValueError("Invalid task ID.")
+
+        for task in self.tasks:
+            if task["task_id"] == task_id:
+                return task
+
+        raise ValueError("Task does not exist.")
+
+    # US13 - Check for circular dependencies
+    def _would_create_cycle(self, task_id, dependency_id):
+        stack = [dependency_id]
+        visited = set()
+
+        while stack:
+            current_id = stack.pop()
+
+            if current_id == task_id:
+                return True
+
+            if current_id in visited:
+                continue
+
+            visited.add(current_id)
+
+            current_task = self._find_task(current_id)
+            stack.extend(current_task["dependencies"])
+
+        return False
+
+    # US13 - Add a dependency
+    def add_dependency(self, task_id, dependency_id):
+        task = self._find_task(task_id)
+        dependency = self._find_task(dependency_id)
+
+        if task_id == dependency_id:
+            raise ValueError("A task cannot depend on itself.")
+
+        if task["project_id"] != dependency["project_id"]:
+            raise ValueError("Dependencies must belong to the same project.")
+
+        if dependency_id in task["dependencies"]:
+            raise ValueError("Dependency already exists.")
+
+        if self._would_create_cycle(task_id, dependency_id):
+            raise ValueError("Circular dependency detected.")
+
+        task["dependencies"].append(dependency_id)
+
+        return task
+
+
+
+
+    # US13 - Remove a dependency
+    def remove_dependency(self, task_id, dependency_id):
+        task = self._find_task(task_id)
+
+        if type(dependency_id) is not int or dependency_id <= 0:
+            raise ValueError("Invalid dependency ID.")
+
+        if dependency_id not in task["dependencies"]:
+            raise ValueError("Dependency does not exist.")
+
+        task["dependencies"].remove(dependency_id)
+
+        return task
+
+    # US13 - View a task's dependencies
+    def get_dependencies(self, task_id):
+        task = self._find_task(task_id)
+
+        return task["dependencies"].copy()
