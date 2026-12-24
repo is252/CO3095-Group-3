@@ -4,8 +4,9 @@ import math
 
 class TeamMember:
 
-    def __init__(self, team_members=None):
+    def __init__(self, team_members=None, user_loader=None):
         self.team_members = team_members if team_members is not None else []
+        self.user_loader = user_loader
 
     # US05 - Team Member Registration
     def register_team_member(self, username, role, skills, available_hours):
@@ -15,6 +16,42 @@ class TeamMember:
             raise ValueError("Username must be non-empty text.")
 
         username = username.strip()
+
+        # Checks that the username belongs to a registered user
+        if self.user_loader is None:
+            raise ValueError("User account storage is not configured.")
+
+        try:
+            users = self.user_loader()
+        except (OSError, ValueError) as error:
+            raise ValueError("Unable to load registered users.") from error
+
+        if not isinstance(users, list):
+            raise ValueError("Invalid registered user data.")
+
+        matching_users = []
+
+        for user in users:
+            if not isinstance(user, dict):
+                raise ValueError("Invalid registered user data.")
+
+            registered_username = user.get("username")
+
+            if not isinstance(registered_username, str) or not registered_username.strip():
+                raise ValueError("Invalid registered user data.")
+
+            if registered_username.lower() == username.lower():
+                matching_users.append(registered_username)
+
+        if not matching_users:
+            raise ValueError("User account does not exist.")
+
+        if len(matching_users) > 1:
+            raise ValueError("Duplicate registered user accounts.")
+
+        username = matching_users[0]
+
+
 
         # Check for duplicate members
         for member in self.team_members:
