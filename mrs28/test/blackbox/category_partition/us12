@@ -1,0 +1,17 @@
+#us12:overdue task detection
+#Task List
+Task List:
+    Single task.
+    Empty task list. [single]
+    Multiple tasks with mixed deadlines and statuses. [single]
+#task deadline
+Task Deadline:
+    Before current date.
+    Equal to current date.
+    After current date.
+    Invalid deadline format. [error]
+#task status
+Task Status:
+    To Do.
+    In Progress.
+    Completed.

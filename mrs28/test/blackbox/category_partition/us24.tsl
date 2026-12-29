@@ -1,0 +1,66 @@
+
+Test Case 1  		<error>
+   Parent Task :  Invalid parent task ID type
+
+
+Test Case 2  		<error>
+   Parent Task :  Nonexistent parent task
+
+
+Test Case 3  		<single>
+   Subtask Creation :  Valid subtask creation
+
+
+Test Case 4  		<single>
+   Subtask Creation :  Parent task without a subtask list
+
+
+Test Case 5  		<error>
+   Subtask Creation :  Duplicate subtask name
+
+
+Test Case 6  		<error>
+   Subtask Creation :  Subtask name below minimum length
+
+
+Test Case 7  		<error>
+   Subtask Creation :  Invalid description type
+
+
+Test Case 8  		<single>
+   Subtask Update :  No changes provided
+
+
+Test Case 9  		<error>
+   Subtask Update :  Negative subtask ID
+
+
+Test Case 10 		<error>
+   Subtask Update :  Nonexistent subtask ID
+
+
+Test Case 11 		<error>
+   Subtask Update :  Invalid updated name length
+
+
+Test Case 12 		<error>
+   Subtask Update :  Empty updated description
+
+
+Test Case 13 		<error>
+   Subtask Status :  Invalid status
+
+
+Test Case 14 		(Key = 1.1.1.1.)
+   Parent Task      :  Valid parent task
+   Subtask Creation :  Not creating a subtask
+   Subtask Update   :  Valid subtask update
+   Subtask Status   :  In Progress
+
+
+Test Case 15 		(Key = 1.1.1.2.)
+   Parent Task      :  Valid parent task
+   Subtask Creation :  Not creating a subtask
+   Subtask Update   :  Valid subtask update
+   Subtask Status   :  Completed
+

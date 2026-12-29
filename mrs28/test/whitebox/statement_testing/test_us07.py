@@ -109,7 +109,7 @@ class TestUS07(unittest.TestCase):
     def testInvalidDeadlineFormat(self):
         task = Task(projects = self.projects)
         with self.assertRaises(ValueError):
-            task.create_task(1, "Write Tests", "Test the application", "High", "20261225", 5, ["Python"], [])
+            task.create_task(1, "Write Tests", "Test the application", "High", "9/12/2026", 5, ["Python"], [])
 
     #ST07-12: checkng that the deadline is not before the project starts
     def testDeadlineBeforeProject(self):
@@ -157,7 +157,7 @@ class TestUS07(unittest.TestCase):
     def testInvalidSkills(self):
         task = Task(projects = self.projects)
         with self.assertRaises(ValueError):
-            task.create_task(1, "Write Tests", "Test the application", "High", "25/12/2026", 5, "", [])
+            task.create_task(1, "Write Tests", "Test the application", "High", "25/12/2026", 5, [""], [])
 
     #ST07-20: checking that dependencies have to be provided as a list
     def testInvalidDependenciesType(self):

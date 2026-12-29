@@ -1,0 +1,36 @@
+#us29: milestone management
+#project
+Project:
+    Valid active project.
+    Invalid project ID. [error]
+    Nonexistent project. [error]
+    Archived project. [error]
+#milestone name
+Milestone Name:
+    Valid milestone name.
+    Milestone name below minimum length. [error]
+    Duplicate milestone name. [error]
+#milestone description
+Milestone Description:
+    Valid description.
+    Empty description. [error]
+#target date
+Target Date:
+    Valid target date within the project timeframe.
+    Invalid target date format. [error]
+    Target date before the project start. [error]
+    Target date after the project end. [error]
+#milestine creation
+Milestone Creation:
+    Not creating a milestone.
+    Valid milestone creation. [single]
+#milestone status update
+Milestone Update:
+    Existing milestone.
+    Invalid milestone ID. [error]
+    Nonexistent milestone ID. [error]
+#milestone status
+Milestone Update:
+    In Progress.
+    Completed.
+    Invalid status. [error]

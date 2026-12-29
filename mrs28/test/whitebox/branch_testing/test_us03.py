@@ -61,12 +61,12 @@ class TestUS03(unittest.TestCase):
     #BT03-11: excercise the invalid start date formay branch
     def testInvalidStartDate(self):
         with self.assertRaises(ValueError):
-            Project().create_project("Software Project", 5000, "20261207", "29/12/2026", "High")
+            Project().create_project("Software Project", 5000, "7/12/2026", "29/12/2026", "High")
 
     #BT03-12: excercising the invalid end date format branch
     def testInvalidEndDate(self):
         with self.assertRaises(ValueError):
-            Project().create_project("Software Project", 5000, "07/12/2026", "20261229", "High")
+            Project().create_project("Software Project", 5000, "07/12/2026", "9/12/2026", "High")
 
     #BT03-13: take the branch where the end is before the start
     def testEndBeforeStart(self):

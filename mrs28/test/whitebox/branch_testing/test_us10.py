@@ -78,7 +78,7 @@ class TestUS10(unittest.TestCase):
     def testInvalidDeadline(self):
         task = Task(tasks = self.tasks)
         with self.assertRaises(ValueError):
-            task.search_tasks(deadline = "20261220")
+            task.search_tasks(deadline = "9/12/2026")
 
     #BT10-08: exercise the branch that rejects unknown sort fields
     def testInvalidSortField(self):
@@ -169,6 +169,15 @@ class TestUS10(unittest.TestCase):
     def testDescendingSort(self):
         task = Task(tasks = self.tasks)
         result = task.search_tasks(sort_by = "estimated_hours", descending = True)
+        self.assertEqual(result[0]["task_id"], 1)
+        self.assertEqual(result[1]["task_id"], 2)
+        self.assertEqual(result[2]["task_id"], 3)
+
+    #bt10-us10-21: exercising the sorting branch for task deadline
+    def testSortByDeadline(self):
+        tasks = [self.tasks[2], self.tasks[0], self.tasks[1]]
+        task = Task(tasks = tasks)
+        result = task.search_tasks(sort_by = "deadline")
         self.assertEqual(result[0]["task_id"], 1)
         self.assertEqual(result[1]["task_id"], 2)
         self.assertEqual(result[2]["task_id"], 3)

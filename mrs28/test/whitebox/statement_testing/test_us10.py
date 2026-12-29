@@ -39,7 +39,7 @@ class TestUS10(unittest.TestCase):
             task.search_tasks(keyword = 123)
 
     #ST10-02: executing the invalid priority error
-    def tesInvalidPriority(self):
+    def testInvalidPriority(self):
         task = Task(tasks = self.tasks)
         with self.assertRaises(ValueError):
             task.search_tasks(priority = "Urgent")
@@ -60,7 +60,7 @@ class TestUS10(unittest.TestCase):
     def testInvalidDeadline(self):
         task = Task(tasks = self.tasks)
         with self.assertRaises(ValueError):
-            task.search_tasks(deadline = "20261220")
+            task.search_tasks(deadline = "9/12/2026")
 
     #ST10-06: checkgin that an unsupported sorting field is rejected
     def testInvalidSortField(self):
@@ -129,6 +129,13 @@ class TestUS10(unittest.TestCase):
         result = task.search_tasks(sort_by = "estimated_hours")
         self.assertEqual(result[0]["task_id"], 2)
         self.assertEqual(result[1]["task_id"], 1)
+
+    #st-us10-16: running a statement that sort the tasks by htier deadline
+    def testSortByDeadline(self):
+        task = Task(tasks = self.tasks)
+        result = task.search_tasks(sort_by = "deadline")
+        self.assertEqual(result[0]["task_id"], 1)
+        self.assertEqual(result[1]["task_id"], 2)
 
 if __name__ == "__main__":
     unittest.main()

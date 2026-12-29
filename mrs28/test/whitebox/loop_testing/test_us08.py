@@ -25,7 +25,7 @@ class TestUS08(unittest.TestCase):
         task = Task(tasks = tasks, team_members = members)
         result = task.assign_task(2, 1)
         self.assertEqual(result["assigned_member"], 1)
-        self.assertIsNone(tasks[0]["assigned_member"])
+        self.assertEqual(tasks[0]["assigned_member"], None)
 
     #LT-us08-04: 5 iterations of L1
     def testMultipleTasks(self):
@@ -128,7 +128,7 @@ class TestUS08(unittest.TestCase):
         task = Task(tasks = tasks, team_members = members)
         with self.assertRaises(ValueError):
             task.assign_task(1, 1)
-        self.assertIsNone(tasks[0]["assigned_member"])
+        self.assertEqual(tasks[0]["assigned_member"], None)
 
 if __name__ == '__main__':
     unittest.main()

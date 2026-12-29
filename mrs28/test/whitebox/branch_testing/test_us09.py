@@ -14,7 +14,7 @@ class TestUS09(unittest.TestCase):
     def testInvalidStatus(self):
         task = Task()
         with self.assertRaises(ValueError):
-            task.update_task_status("1", "Pending")
+            task.update_task_status(1, "Pending")
 
     #BT-us09-03: searching the task list without dinsing the right ID
     def testTaskNotFound(self):
@@ -80,7 +80,7 @@ class TestUS09(unittest.TestCase):
 
     #BT-us09-11: checking that all the dependencies are finished before updating
     def testMultipleDependencies(self):
-        tasks = [{"task_id": 1, "status": "To Do", "dependencies": [2], "assigned_member": 1}, {"task_id": 2, "status": "Completed", "dependencies": [], "assigned_member": 1}, {"task_id": 3, "status": "Completed", "dependencies": [], "assigned_member": 1}]
+        tasks = [{"task_id": 1, "status": "To Do", "dependencies": [2, 3], "assigned_member": 1}, {"task_id": 2, "status": "Completed", "dependencies": [], "assigned_member": 1}, {"task_id": 3, "status": "Completed", "dependencies": [], "assigned_member": 1}]
         task = Task(tasks = tasks)
         result = task.update_task_status(1, "In Progress")
         self.assertEqual(result["status"], "In Progress")
@@ -91,7 +91,7 @@ class TestUS09(unittest.TestCase):
         task = Task(tasks = tasks)
         result = task.update_task_status(1, "In Progress")
         self.assertEqual(result["status"], "In Progress")
-        self.assertIsNone(result["assigned_member"])
+        self.assertEqual(result["assigned_member"], None)
 
 if __name__ == "__main__":
     unittest.main()

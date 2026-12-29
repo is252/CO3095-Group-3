@@ -1,7 +1,4 @@
 import unittest
-
-from networkx.algorithms.bipartite.projection import projected_graph
-
 from source.project import Project
 
 class testUS04(unittest.TestCase):
@@ -52,8 +49,8 @@ class testUS04(unittest.TestCase):
     def testNameBelowMaximum(self):
         project = Project()
         project.create_project("Software Project", 5000, "07/12/2026", "29/12/2026", "High")
-        project.update_project(1, name = "ABCD")
-        self.assertEqual(project.projects[0]["name"], "ABCD")
+        project.update_project(1, name = "A" * 99)
+        self.assertEqual(project.projects[0]["name"], "A" * 99)
 
     #BVA-us04-08: project name at the maximum length
     def testNameAtMaximum(self):

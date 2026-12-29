@@ -108,9 +108,9 @@ class TestUS04(unittest.TestCase):
         project = Project()
         project.create_project("Software Project", 5000, "07/12/2026", "29/12/2026", "High")
         with self.assertRaises(ValueError):
-            project.update_project(1, start_date = "20261207")
+            project.update_project(1, start_date = "7/12/2026")
         with self.assertRaises(ValueError):
-            project.update_project(1, end_date = "20261229")
+            project.update_project(1, end_date = "29/1/2027")
         self.assertEqual(project.projects[0]["start_date"], "07/12/2026")
         self.assertEqual(project.projects[0]["end_date"], "29/12/2026")
 

@@ -1,134 +1,51 @@
 
 Test Case 1  		<single>
-   Keyword :  Non-matching keyword
+   Search Filters :  Matching keyword with high priority and To Do status
 
 
 Test Case 2  		<single>
-   Keyword :  Empty keyword
+   Search Filters :  Matching keyword with medium priority and Completed status
 
 
 Test Case 3  		<single>
-   Keyword :  Uppercase Keyword
+   Search Filters :  Keyword and priority combination with no matching tasks
 
 
-Test Case 4  		<error>
-   Keyword :  Incorrect Keyword Type
+Test Case 4  		<single>
+   Search Filters :  Valid member with priority and status filters
 
 
 Test Case 5  		<single>
-   Priority :  High priority
+   Search Filters :  Valid deadline with priority and status filters
 
 
 Test Case 6  		<single>
-   Priority :  Medium priority
+   Sorting :  Matching keyword sorted by estimated hours ascending
 
 
 Test Case 7  		<single>
-   Priority :  Low priority
+   Sorting :  Matching keyword sorted by estimated hours descending
 
 
 Test Case 8  		<error>
-   Priority :  Invalid priority
+   Invalid Filters :  Invalid priority
 
 
-Test Case 9  		<single>
-   Status :  To Do
+Test Case 9  		<error>
+   Invalid Filters :  Invalid status
 
 
-Test Case 10 		<single>
-   Status :  In Progress
+Test Case 10 		<error>
+   Invalid Filters :  Negative member ID
 
 
 Test Case 11 		<single>
-   Status :  Completed
-
-
-Test Case 12 		<error>
-   Status :  Invalid status
-
-
-Test Case 13 		<single>
-   Assigned Member :  Valid member ID
-
-
-Test Case 14 		<error>
-   Assigned Member :  Zero member ID
-
-
-Test Case 15 		<error>
-   Assigned Member :  Negative member ID
-
-
-Test Case 16 		<error>
-   Assigned Member :  Incorrect member type
-
-
-Test Case 17 		<single>
-   Deadline :  Valid deadline in DD/MM/YYYY format
-
-
-Test Case 18 		<error>
-   Deadline :  Invalid deadline format
-
-
-Test Case 19 		<single>
-   Sorting :  Sort by name
-
-
-Test Case 20 		<single>
-   Sorting :  Sort by priority
-
-
-Test Case 21 		<single>
-   Sorting :  Sort by status
-
-
-Test Case 22 		<single>
-   Sorting :  Sort by deadline in chronological order
-
-
-Test Case 23 		<single>
-   Sorting :  Sort by estimated hours
-
-
-Test Case 24 		<error>
-   Sorting :  Invalid sorting field
-
-
-Test Case 25 		<single>
-   Direction :  Descending
-
-
-Test Case 26 		<error>
-   Direction :  Incorrect direction type
-
-
-Test Case 27 		<single>
    Task List :  Empty task list
 
 
-Test Case 28 		<single>
-   Task List :  One task
-
-
-Test Case 29 		(Key = 1.1.1.1.1.1.1.1.)
-   Keyword         :  No Keyword
-   Priority        :  No priority filter
-   Status          :  No status filter
-   Assigned Member :  No member ID
-   Deadline        :  No deadline filter
+Test Case 12 		(Key = 1.1.1.1.)
+   Search Filters  :  No filters
    Sorting         :  No sorting
-   Direction       :  Ascending
-   Task List       :  Multiple tasks
-
-
-Test Case 30 		(Key = 2.1.1.1.1.1.1.1.)
-   Keyword         :  Matching keyword
-   Priority        :  No priority filter
-   Status          :  No status filter
-   Assigned Member :  No member ID
-   Deadline        :  No deadline filter
-   Sorting         :  No sorting
-   Direction       :  Ascending
+   Invalid Filters :  No invalid filters
    Task List       :  Multiple tasks
 

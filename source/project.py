@@ -16,18 +16,11 @@ class Project:
         # Validate project name
         if not isinstance(name, str):
             raise ValueError("Project name must be text.")
-
         name = name.strip()
-
         if len(name) < 3 or len(name) > 100:
-            raise ValueError(
-                "Project name must contain 3 to 100 characters."
-            )
-
+            raise ValueError("Project name has to be between 3 to 100 characters.")
         if not name[0].isalnum():
-            raise ValueError(
-                "Project name must begin with a letter or number."
-            )
+            raise ValueError("Project name  has to start with a letter or number.")
 
         # Check for duplicate projects
         for project in self.projects:
@@ -37,15 +30,10 @@ class Project:
         # Validate budget
         if isinstance(budget, bool):
             raise ValueError("Budget must be numeric.")
-
         if not isinstance(budget, (int, float)):
-            raise ValueError("Budget must be numeric.")
-
+            raise ValueError("Budget has to be numeric.")
         if budget < 0 or budget > 1000000:
-            raise ValueError(
-                "Budget must be between 0 and 1000000."
-            )
-
+            raise ValueError("Budget has to be between 0 and 1000000.")
         if not math.isfinite(budget):
             raise ValueError("Budget must be finite.")
 
@@ -54,22 +42,20 @@ class Project:
         try:
             start = datetime.strptime(start_date, date_format).date()
             end = datetime.strptime(end_date, date_format).date()
-
             if start.strftime(date_format) != start_date:
                 raise ValueError()
             if end.strftime(date_format) != end_date:
                 raise ValueError()
         except (ValueError, TypeError):
             raise ValueError("dates have to be in a dd/mm/yyyy format")
+
         #checking that the end date isn't before the start date
         if end < start:
             raise ValueError("the end date can't be before the start date")
 
         # Validate priority
         if priority not in ("Low", "Medium", "High"):
-            raise ValueError(
-                "Priority must be Low, Medium or High."
-            )
+            raise ValueError("Priority must be Low, Medium or High.")
 
         # Generate project ID
         project_id = max(
@@ -85,9 +71,7 @@ class Project:
             "priority": priority,
             "status": "Active"
         }
-
         self.projects.append(project)
-
         return project
 
     #US04: project management
@@ -95,7 +79,6 @@ class Project:
         #validating the project ID
         if isinstance(project_id, bool) or not isinstance(project_id, int):
             raise ValueError("Invalid project ID")
-
         if project_id <= 0:
             raise ValueError("Invalid project ID")
 
@@ -117,16 +100,12 @@ class Project:
         #keeping the details if there aren't any new changes
         if name is None:
             name = selected_project["name"]
-
         if budget is None:
             budget = selected_project["budget"]
-
         if start_date is None:
             start_date = selected_project["start_date"]
-
         if end_date is None:
             end_date = selected_project["end_date"]
-
         if priority is None:
             priority = selected_project["priority"]
 
@@ -136,7 +115,6 @@ class Project:
         name = name.strip()
         if len(name) < 3 or len(name) > 100:
             raise ValueError("Project name has to be between 3 to 100 characters")
-
         if not name[0].isalnum():
             raise ValueError("Project name has to start witha letter or number")
 
@@ -149,19 +127,15 @@ class Project:
         #validating the budgets
         if isinstance(budget, bool):
             raise ValueError("Budget has to be in a numeric format")
-
         if not isinstance(budget, (int, float)):
             raise ValueError("Budget has to be in a numeric format")
-
         if budget < 0 or budget > 1000000:
             raise ValueError("Budget has to be between 0 and 1000000")
-
         if not math.isfinite(budget):
             raise ValueError("Budget has to be finite")
 
         #validating the dates
         date_format = "%d/%m/%Y"
-
         try:
             start = datetime.strptime(start_date, date_format).date()
             end = datetime.strptime(end_date, date_format).date()
@@ -205,7 +179,6 @@ class Project:
         #validating the project ID
         if isinstance(project_id, bool) or not isinstance(project_id, int):
             raise ValueError("Invalid project ID")
-
         if project_id <= 0:
             raise ValueError("Invalid project ID")
 
@@ -264,5 +237,4 @@ class Project:
 
         #deleting a project
         self.projects.remove(selected_project)
-
         return selected_project

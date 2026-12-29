@@ -1,6 +1,4 @@
 import unittest
-from unittest import result
-
 from source.project import Project
 
 class TestUs03(unittest.TestCase):
@@ -84,13 +82,13 @@ class TestUs03(unittest.TestCase):
     def testNonCanonicalStartDate(self):
         project = Project()
         with self.assertRaises(ValueError):
-            project.create_project("Software Project", 5000, "20261207", "29/12/2026", "High")
+            project.create_project("Software Project", 5000, "7/12/2026", "29/12/2026", "High")
 
     #CT03-14: condition 12 true
     def testNonCanonicalEndDate(self):
         project = Project()
         with self.assertRaises(ValueError):
-            project.create_project("Software Project", 5000, "07/12/2026", "20261229", "High")
+            project.create_project("Software Project", 5000, "07/12/2026", "9/12/2026", "High")
 
     #CT03-15: condition 13 true
     def testEndBeforeStart(self):

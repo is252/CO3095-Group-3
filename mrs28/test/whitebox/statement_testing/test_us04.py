@@ -65,9 +65,9 @@ class TestUS04(unittest.TestCase):
         with self.assertRaises(ValueError):
             project.update_project(1, start_date = "2026-12-07")
         with self.assertRaises(ValueError):
-            project.update_project(1, start_date = "20261207")
+            project.update_project(1, start_date = "7/12/2026")
         with self.assertRaises(ValueError):
-            project.update_project(1, end_date = "20261229")
+            project.update_project(1, end_date = "9/12/2026")
 
     #ST-us04-08: checking that the reversed dates and invalid priorities are rejected
     def testUpdateInvalidDatesAndPriority(self):
@@ -164,6 +164,25 @@ class TestUS04(unittest.TestCase):
         result = project.delete_project(1)
         self.assertEqual(result["project_id"], 1)
         self.assertEqual(len(project.projects), 0)
+
+    #st-us04-16: checking that updated project dates include the milestone target dates
+    def testUpdateMilestoneOutsideDates(self):
+        milestones = [{"milestone_id": 1, "project_id": 1, "target_date": "20/12/2026", "status": "To Do"}]
+        project = Project(milestones = milestones)
+        project.create_project("Software Project", 5000, "07/12/2026", "29/12/2026", "High")
+        with self.assertRaises(ValueError):
+            project.update_project(1, end_date = "19/12/2026")
+        self.assertEqual(project.projects[0]["end_date"], "29/12/2026")
+
+    #st-us04-17: checking that a project with associated milestones can't be deleted
+    def testDeleteAssociatedMilestones(self):
+        milestones = [{"milestone_id": 1, "project_id": 1, "target_date": "20/12/2026", "status": "To Do"}]
+        project = Project(milestones = milestones)
+        project.create_project("Software Project", 5000, "07/12/2026", "29/12/2026", "High")
+        project.projects[0]["status"] = "Archived"
+        with self.assertRaises(ValueError):
+            project.delete_project(1)
+        self.assertEqual(len(project.projects), 1)
 
 if __name__ == "__main__":
     unittest.main()

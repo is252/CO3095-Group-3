@@ -89,7 +89,7 @@ class TestUS08(unittest.TestCase):
         task = Task(tasks = tasks, team_members = members)
         with self.assertRaises(ValueError):
             task.assign_task(1, 1)
-        self.assertIsNone(tasks[0]["assigned_member"])
+        self.assertEqual(tasks[0]["assigned_member"], None)
 
     #BT-us09-12: including an unfinished task in the members workload
     def testUnfinishedTaskWorkload(self):

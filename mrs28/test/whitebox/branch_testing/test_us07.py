@@ -134,7 +134,7 @@ class TestUS07(unittest.TestCase):
     def testInvalidDeadlineFormat(self):
         task = Task(projects = self.projects)
         with self.assertRaises(ValueError):
-            task.create_task(1, "Write Tests", "Test the application", "High", "20261225", 5, ["Python"], [])
+            task.create_task(1, "Write Tests", "Test the application", "High", "9/12/2026", 5, ["Python"], [])
 
     #BT07-14: take the branch where the deadline is too early
     def testDeadlineBeforeProject(self):
@@ -170,7 +170,7 @@ class TestUS07(unittest.TestCase):
     def testNonFiniteHours(self):
         task = Task(projects = self.projects)
         with self.assertRaises(ValueError):
-            task.create_task(1, "Write Tests", "Test the application", "High", "206-12-25", float("nan"), ["Python"], [])
+            task.create_task(1, "Write Tests", "Test the application", "High", "25/12/2026", float("nan"), ["Python"], [])
 
     #BT07-20: exercise the branch that rejects non list skills
     def testInvalidSkillsType(self):
@@ -216,13 +216,13 @@ class TestUS07(unittest.TestCase):
 
     #BT07-27: finding the dependency ID but reject its project
     def testDependencyDifferentProject(self):
-        task = Task(tasks = [self.existing_task.copy()], projects = self.projects)
+        task = Task(tasks = [self.other_task.copy()], projects = self.projects)
         with self.assertRaises(ValueError):
             task.create_task(1, "Write Tests", "Test the application", "High", "25/12/2026", 5, ["Python"], [2])
 
     #BT07-28: using unordered IDs to exercise both outcomes of the comparison used when generating a new task ID
     def testUnorderedTaskIDs(self):
-        task = Task(tasks = [self.other_task.copy(), self.existing_task.copy()], projects = self.projects)
+        task = Task(tasks = [self.other_task.copy(), self.existing_task.copy()],  projects = self.projects)
         result = task.create_task(1, "Write Tests", "Test the application", "High", "25/12/2026", 5, ["Python"], [])
         self.assertEqual(result["task_id"], 3)
 

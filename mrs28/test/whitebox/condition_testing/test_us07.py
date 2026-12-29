@@ -1,7 +1,4 @@
 import unittest
-
-from click import argument
-
 from source.task import Task
 
 class TestUS07(unittest.TestCase):

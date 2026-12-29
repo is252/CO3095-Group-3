@@ -1,0 +1,72 @@
+
+Test Case 1  		<error>
+   Project :  Invalid project ID
+
+
+Test Case 2  		<error>
+   Project :  Nonexistent project
+
+
+Test Case 3  		<error>
+   Project :  Archived project
+
+
+Test Case 4  		<error>
+   Milestone Name :  Milestone name below minimum length
+
+
+Test Case 5  		<error>
+   Milestone Name :  Duplicate milestone name
+
+
+Test Case 6  		<error>
+   Milestone Description :  Empty description
+
+
+Test Case 7  		<error>
+   Target Date :  Invalid target date format
+
+
+Test Case 8  		<error>
+   Target Date :  Target date before the project start
+
+
+Test Case 9  		<error>
+   Target Date :  Target date after the project end
+
+
+Test Case 10 		<single>
+   Milestone Creation :  Valid milestone creation
+
+
+Test Case 11 		<error>
+   Milestone Update :  Invalid milestone ID
+
+
+Test Case 12 		<error>
+   Milestone Update :  Nonexistent milestone ID
+
+
+Test Case 13 		<error>
+   Milestone Update :  Invalid status
+
+
+Test Case 14 		(Key = 1.1.1.1.1.1.1.)
+   Project               :  Valid active project
+   Milestone Name        :  Valid milestone name
+   Milestone Description :  Valid description
+   Target Date           :  Valid target date within the project timeframe
+   Milestone Creation    :  Not creating a milestone
+   Milestone Update      :  Existing milestone
+   Milestone Update      :  In Progress
+
+
+Test Case 15 		(Key = 1.1.1.1.1.1.2.)
+   Project               :  Valid active project
+   Milestone Name        :  Valid milestone name
+   Milestone Description :  Valid description
+   Target Date           :  Valid target date within the project timeframe
+   Milestone Creation    :  Not creating a milestone
+   Milestone Update      :  Existing milestone
+   Milestone Update      :  Completed
+

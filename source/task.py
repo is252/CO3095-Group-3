@@ -13,14 +13,12 @@ class Task:
         #validating the task ID
         if isinstance(task_id, bool) or not isinstance(task_id, int):
             raise ValueError("Invalid task ID")
-
         if task_id <= 0:
             raise ValueError("Invalid task ID")
 
         #validating the team member ID
         if isinstance(member_id, bool) or not isinstance(member_id, int):
             raise ValueError("Invalid task ID")
-
         if member_id <= 0:
             raise ValueError("Invalid member ID")
 
@@ -30,7 +28,6 @@ class Task:
             if task["task_id"] == task_id:
                 selected_task = task
                 break
-
         if selected_task is None:
             raise ValueError("Task doesn't exist")
 
@@ -80,7 +77,6 @@ class Task:
 
         #assigning the task
         selected_task["assigned_member"] = member_id
-
         return selected_task
 
     #US09: task status management
@@ -88,7 +84,6 @@ class Task:
         #validating the task ID
         if isinstance(task_id, bool) or not isinstance(task_id, int):
             raise ValueError("Ivalid task ID")
-
         if task_id <= 0:
             raise ValueError("Invalid task ID")
 
@@ -109,11 +104,7 @@ class Task:
         current_status = selected_task["status"]
 
         #checking valid status transitions
-        valid_transition = {
-            "To Do": ["In Progress"],
-            "In Progress": ["Completed"],
-            "Completed": []
-        }
+        valid_transition = {"To Do": ["In Progress"], "In Progress": ["Completed"], "Completed": []}
         if new_status not in valid_transition[current_status]:
             raise ValueError("Invalid status transition")
 
@@ -127,7 +118,6 @@ class Task:
 
             if dependency_task is None:
                 raise ValueError("Task doesn't exist")
-
             if dependency_task["status"] != "Completed":
                 raise ValueError("Task dependencies aren't finished")
 
@@ -138,7 +128,6 @@ class Task:
 
         #updating the task status
         selected_task["status"] = new_status
-
         return selected_task
 
 
@@ -188,8 +177,10 @@ class Task:
         #validating the sorting order
         if not isinstance(descending, bool):
             raise ValueError("the descending has to be boolean")
+
         #making a list to keep the search results in
         results = []
+
         #searching through the tasks
         for task in self.tasks:
             #checking the keyword
@@ -198,38 +189,46 @@ class Task:
                 description = task.get("description", "").casefold()
                 if keyword not in name and keyword not in description:
                     continue
+
             #checking the priority
             if priority is not None:
                 if task["priority"] != priority:
                     continue
+
             #checking the status
             if status is not None:
                 if task["status"] != status:
                     continue
+
             #checking the assigned member
             if assigned_member is not None:
                 if task["assigned_member"] != assigned_member:
                     continue
+
             #chexking the deadline
             if deadline is not None:
                 if task["deadline"] != deadline:
                     continue
+
             #adding the tasks to the results
             results.append(task)
+
         #sorting the results by its priotiry
         if sort_by == "priority":
             priority_order = {"Low": 1, "Medium": 2, "High": 3}
             results.sort(key = lambda task: priority_order[task["priority"]], reverse = descending)
+
         #sorting the results by name
         elif sort_by == "name":
             results.sort( key = lambda task: task["name"].casefold(), reverse = descending)
+
         #sorting the results by the deadline
         elif sort_by == "deadline":
             results.sort(key = lambda task: datetime.strptime(task["deadline"], date_format), reverse = descending)
+
         #sorting the results by other fields
         elif sort_by is not None:
             results.sort(key = lambda task: task[sort_by], reverse = descending)
-
         return results
 
     #US07: task creation
@@ -237,39 +236,41 @@ class Task:
         #validating the project ID
         if type(project_id) is not int or project_id <= 0:
             raise ValueError("Invalid project ID.")
+
         #findfing the project thats been chosen
         selected_project = None
-
         for project in self.projects:
             if project["project_id"] == project_id:
                 selected_project = project
                 break
+
         #checking the project actually exists
         if selected_project is None:
             raise ValueError("Project does not exist.")
+
         #checking if the project is active
         if selected_project["status"] != "Active":
             raise ValueError("Project is not active.")
+
         #validating the tasks name
         if not isinstance(name, str):
             raise ValueError("Task name must be text.")
-
         name = name.strip()
-
         if len(name) < 3 or len(name) > 100:
             raise ValueError("Task name must contain 3 to 100 characters.")
+
         #validating the task description
         if not isinstance(description, str):
             raise ValueError("Description must be text.")
-
         description = description.strip()
-
         if len(description) == 0 or len(description) > 500:
             raise ValueError("Description must contain 1 to 500 characters.")
+
         #checking for tasks with the same name
         for task in self.tasks:
             if (task["project_id"] == project_id and task["name"].casefold() == name.casefold()):
                 raise ValueError("Task name already exists.")
+
         #validating the task priority
         if priority not in ("Low", "Medium", "High"):
             raise ValueError("Invalid task priority.")
@@ -291,35 +292,30 @@ class Task:
         #checking that the deadline is in the project timeframe
         if task_deadline < project_start:
             raise ValueError("the deadline if before th estart date")
-
         if task_deadline > project_end:
             raise ValueError("the deadline is after the end date")
 
         #validating the extimated hours
         if isinstance(estimated_hours, bool):
             raise ValueError("Estimated hours must be numeric.")
-
         if not isinstance(estimated_hours, (int, float)):
             raise ValueError("Estimated hours must be numeric.")
-
         if estimated_hours <= 0 or estimated_hours > 1000:
             raise ValueError("Estimated hours must be greater than 0 ""and no more than 1000.")
-
         if not math.isfinite(estimated_hours):
             raise ValueError("Estimated hours must be finite.")
+
         #validating the required skills
         if not isinstance(required_skills, list):
             raise ValueError("Required skills must be a list.")
-
         for skill in required_skills:
             if not isinstance(skill, str) or not skill.strip():
                 raise ValueError("Invalid required skill.")
+
         #validating the dependencies
         if not isinstance(dependencies, list):
             raise ValueError("Dependencies must be a list.")
-
         checked_dependencies = []
-
         for dependency_id in dependencies:
             #making sure that the dependency ID is valid
             if type(dependency_id) is not int or dependency_id <= 0:
@@ -335,22 +331,21 @@ class Task:
                         and task["project_id"] == project_id):
                     dependency_found = True
                     break
-
             if not dependency_found:
                 raise ValueError("Dependency does not exist in this project.")
-
             checked_dependencies.append(dependency_id)
+
         #making a unique task ID
         task_id = 1
-
         for task in self.tasks:
             if task["task_id"] >= task_id:
                 task_id = task["task_id"] + 1
+
         #making a new task
         new_task = {"task_id": task_id, "project_id": project_id, "name": name, "description": description, "priority": priority, "deadline": deadline, "estimated_hours": estimated_hours, "required_skills": [skill.strip() for skill in required_skills], "dependencies": checked_dependencies, "status": "To Do", "assigned_member": None, "subtasks": []}
+
         #adding the new task to the task list
         self.tasks.append(new_task)
-
         return new_task
 
     #US12: overdue task detection
@@ -363,12 +358,10 @@ class Task:
         #checking each of the tasks
         for task in self.tasks:
             task_deadline = datetime.strptime(task["deadline"], date_format).date()
-
             #checking if the task is overdue and not finished
             if task_deadline < current_date and task["status"] != "Completed":
                 overdue_tasks.append(task)
                 print("task added to the overdue list")
-
         return overdue_tasks
 
     #US24: subtask creation
@@ -393,6 +386,9 @@ class Task:
 
         #validating thr subtask description
         if not isinstance(description, str):
+            raise ValueError("the description has to be in a text format")
+        description = description.strip()
+        if len(description) == 0 or len(description) > 500:
             raise ValueError("the description has to be between 1 to 500 characters")
 
         #creating a subtask list if there isnt one
@@ -415,7 +411,6 @@ class Task:
 
         #adding the subtask to the parent task
         parent_task["subtasks"].append(new_subtask)
-
         return new_subtask
 
     #US24: updating the subtask
@@ -454,7 +449,7 @@ class Task:
             status = selected_subtask["status"]
 
         #validating the subtask name
-        if not isinstance(status, str):
+        if not isinstance(name, str):
             raise ValueError("the name has to be in a text format")
         name = name.strip()
         if len(name) < 3 or len(name) > 100:
@@ -475,5 +470,4 @@ class Task:
         selected_subtask["name"] = name
         selected_subtask["description"] = description
         selected_subtask["status"] = status
-
         return selected_subtask

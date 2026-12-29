@@ -1,6 +1,4 @@
 import unittest
-from unittest import result
-
 from source.project import Project
 
 class TestUS03BVA(unittest.TestCase):

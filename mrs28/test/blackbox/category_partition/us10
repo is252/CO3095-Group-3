@@ -1,54 +1,24 @@
-# US10 - Task Search
-
-Keyword:
-    No Keyword.
-    Matching keyword.
-    Non-matching keyword. [single]
-    Empty keyword. [single]
-    Uppercase Keyword. [single]
-    Incorrect Keyword Type. [error]
-
-Priority:
-    No priority filter.
-    High priority. [single]
-    Medium priority. [single]
-    Low priority. [single]
-    Invalid priority. [error]
-
-Status:
-    No status filter.
-    To Do. [single]
-    In Progress. [single]
-    Completed. [single]
-    Invalid status. [error]
-
-Assigned Member:
-    No member ID.
-    Valid member ID. [single]
-    Zero member ID. [error]
-    Negative member ID. [error]
-    Incorrect member type. [error]
-
-Deadline:
-    No deadline filter.
-    Valid deadline in DD/MM/YYYY format. [single]
-    Invalid deadline format. [error]
-
+#us10: task search
+#search filters
+Search Filters:
+    No filters.
+    Matching keyword with high priority and To Do status. [single]
+    Matching keyword with medium priority and Completed status. [single]
+    Keyword and priority combination with no matching tasks. [single]
+    Valid member with priority and status filters. [single]
+    Valid deadline with priority and status filters. [single]
+#sorting
 Sorting:
     No sorting.
-    Sort by name. [single]
-    Sort by priority. [single]
-    Sort by status. [single]
-    Sort by deadline in chronological order. [single]
-    Sort by estimated hours. [single]
-    Invalid sorting field. [error]
-
-Direction:
-    Ascending.
-    Descending. [single]
-    Incorrect direction type. [error]
-
+    Matching keyword sorted by estimated hours ascending. [single]
+    Matching keyword sorted by estimated hours descending. [single]
+#invalid filters
+Invalid Filters:
+    No invalid filters.
+    Invalid priority. [error]
+    Invalid status. [error]
+    Negative member ID. [error]
+#task list
 Task List:
     Multiple tasks.
     Empty task list. [single]
-    One task. [single]

@@ -1,0 +1,27 @@
+#us24: subtask management
+#parent task
+Parent Task:
+    Valid parent task.
+    Invalid parent task ID type. [error]
+    Nonexistent parent task. [error]
+#subtask creation
+Subtask Creation:
+    Not creating a subtask.
+    Valid subtask creation. [single]
+    Parent task without a subtask list. [single]
+    Duplicate subtask name. [error]
+    Subtask name below minimum length. [error]
+    Invalid description type. [error]
+#subtask update
+Subtask Update:
+    Valid subtask update.
+    No changes provided. [single]
+    Negative subtask ID. [error]
+    Nonexistent subtask ID. [error]
+    Invalid updated name length. [error]
+    Empty updated description. [error]
+#subtask status
+Subtask Status:
+    In Progress.
+    Completed.
+    Invalid status. [error]

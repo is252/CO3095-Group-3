@@ -5,35 +5,30 @@ class TestUS03(unittest.TestCase):
     #EP03-01
     def testValidName(self):
         project = Project()
-
         result = project.create_project("Software Project", 5000, "07/12/2026", "29/12/2026", "High")
         self.assertEqual(result["name"], "Software Project")
 
     #EP03-02
     def testEmptyName(self):
         project = Project()
-
         with self.assertRaises(ValueError):
             project.create_project("", 5000, "07/12/2026", "29/12/2026", "High")
 
     #EP03-03
     def testShortName(self):
         project = Project()
-
         with self.assertRaises(ValueError):
             project.create_project("AB", 5000, "07/12/2026", "29/12/2026", "High")
 
     #EP03-04
     def testInvalidName(self):
         project = Project()
-
         with self.assertRaises(ValueError):
             project.create_project(123, 5000, "07/12/2026", "29/12/2026", "High")
 
     #EP03-05
     def testLongName(self):
         project = Project()
-
         with self.assertRaises(ValueError):
             project.create_project("A" * 101, 5000, "07/12/2026", "29/12/2026", "High")
 

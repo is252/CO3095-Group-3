@@ -1,17 +1,24 @@
-# Python environment
+# Virtual environments
 .venv/
+.venv313/
 
-# Python cache
+# Python generated files
 __pycache__/
 *.pyc
+.pytest_cache/
 
-# PyCharm settings
-.idea/
-
-# Coverage reports
+# Coverage generated files
 .coverage
 htmlcov/
 
-# Testing tools
+# Temporary testing logs
+*.log
+# PyCharm configuration
+.idea/
+
+# Local testing executable
 TSLgenerator-win8.exe
+
+# Generated Pynguin reports
 pynguin-report/
+pynguin-report-*/

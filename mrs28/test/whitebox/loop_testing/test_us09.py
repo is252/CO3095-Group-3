@@ -1,6 +1,4 @@
 import unittest
-from unittest import result
-
 from source.task import Task
 
 class TestUS09(unittest.TestCase):

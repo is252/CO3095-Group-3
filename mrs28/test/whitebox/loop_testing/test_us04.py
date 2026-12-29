@@ -6,7 +6,7 @@ class TestUS04(unittest.TestCase):
     #LT-us04-01: checking what happend when there aren't any projects
     def testUpdateEmptyProjectList(self):
         project = Project()
-        with self.assertRaises(Exception):
+        with self.assertRaises(ValueError):
             project.update_project(1)
 
     #LT-us04-02: update projects that don't have any tasks
@@ -49,7 +49,7 @@ class TestUS04(unittest.TestCase):
     #LT-us04-06: try to archive a project when the list is empty
     def testArchiveEmptyProjectList(self):
         project = Project()
-        with self.assertRaises(Exception):
+        with self.assertRaises(ValueError):
             project.archive_project(1)
 
     #LT-us04-07: archive the only project when it has no tasks
@@ -94,7 +94,7 @@ class TestUS04(unittest.TestCase):
     #LT-us04-11: try to delete a project when the list is empty
     def testDeleteEmptyProjectList(self):
         project = Project()
-        with self.assertRaises(Exception):
+        with self.assertRaises(ValueError):
             project.delete_project(1)
 
     #LT-us04-12: deleting the only archived project with no tasks

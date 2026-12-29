@@ -1,47 +1,39 @@
-# US07 - Task Creation
-
+# US07: task creation
 Project:
     Existing active project.
     Nonexistent project. [error]
     Invalid project ID. [error]
     Inactive project. [error]
-
 Task Name:
     Valid name.
     Invalid name length. [error]
     Duplicate name. [error]
     Incorrect name type. [error]
-
 Description:
     Valid description.
     Invalid description length. [error]
     Incorrect description type. [error]
-
 Priority:
     High.
     Medium. [single]
     Low. [single]
     Invalid priority. [error]
-
 Deadline:
     Within project dates in DD/MM/YYYY format.
     Equal to project start in DD/MM/YYYY format. [single]
     Equal to project end in DD/MM/YYYY format. [single]
     Outside project dates. [error]
     Invalid date format. [error]
-
 Estimated Hours:
     Valid hours.
     Outside permitted range. [error]
     Incorrect hours type. [error]
     Non-finite hours. [error]
-
 Required Skills:
     Valid skills.
     Empty skills. [single]
     Incorrect skills type. [error]
     Invalid skill. [error]
-
 Dependencies:
     No dependencies.
     One valid dependency. [single]

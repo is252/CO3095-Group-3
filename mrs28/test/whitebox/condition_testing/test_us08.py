@@ -12,7 +12,7 @@ class TestUS08(unittest.TestCase):
     def testInvalidTaskIDType(self):
         task = Task()
         with self.assertRaises(ValueError):
-            task.assign_task(-1, 1)
+            task.assign_task("1", 1)
 
     #CT08-us08-03: C1 false, C2 false, C3 false
     def testNegativeTaskID(self):
@@ -44,7 +44,7 @@ class TestUS08(unittest.TestCase):
         task = Task(tasks = tasks)
         with self.assertRaises(ValueError):
             task.assign_task(2, 1)
-        self.assertIsNone(tasks[0]["assigned_member"])
+        self.assertEqual(tasks[0]["assigned_member"], None)
 
     #CT-us08-08: C9 false, C10 true
     def testNonexistentMember(self):
@@ -53,7 +53,7 @@ class TestUS08(unittest.TestCase):
         task = Task(tasks = tasks, team_members = team_members)
         with self.assertRaises(ValueError):
             task.assign_task(1, 2)
-        self.assertIsNone(tasks[0]["assigned_member"])
+        self.assertEqual(tasks[0]["assigned_member"], None)
 
     #CT-us08-09: C11 true
     def testIncorrectProjectMembership(self):
@@ -62,7 +62,7 @@ class TestUS08(unittest.TestCase):
         task = Task(tasks = tasks, team_members = team_members)
         with self.assertRaises(ValueError):
             task.assign_task(1, 1)
-        self.assertIsNone(tasks[0]["assigned_member"])
+        self.assertEqual(tasks[0]["assigned_member"], None)
 
     #CT-us08-10: C12 true
     def testUnavailableMember(self):
@@ -71,7 +71,7 @@ class TestUS08(unittest.TestCase):
         task = Task(tasks = tasks, team_members = team_members)
         with self.assertRaises(ValueError):
             task.assign_task(1, 1)
-        self.assertIsNone(tasks[0]["assigned_member"])
+        self.assertEqual(tasks[0]["assigned_member"], None)
 
     #CT-us08-11: C13 true
     def testCompletedTask(self):
@@ -80,7 +80,7 @@ class TestUS08(unittest.TestCase):
         task = Task(tasks = tasks, team_members = team_members)
         with self.assertRaises(ValueError):
             task.assign_task(1, 1)
-        self.assertIsNone(tasks[0]["assigned_member"])
+        self.assertEqual(tasks[0]["assigned_member"], None)
 
     #CT-us08-12: C14 true
     def testAlreadyAssignedTask(self):
@@ -98,7 +98,7 @@ class TestUS08(unittest.TestCase):
         task = Task(tasks = tasks, team_members = team_members)
         with self.assertRaises(ValueError):
             task.assign_task(1, 1)
-        self.assertIsNone(tasks[0]["assigned_member"])
+        self.assertEqual(tasks[0]["assigned_member"], None)
 
     #CT-us08-14: C16 true, C17 true, C18 false
     def testExistingUnfinishedWorkload(self):
@@ -125,7 +125,7 @@ class TestUS08(unittest.TestCase):
         task = Task(tasks = tasks, team_members = team_members)
         with self.assertRaises(ValueError):
             task.assign_task(1, 1)
-        self.assertIsNone(tasks[0]["assigned_member"])
+        self.assertEqual(tasks[0]["assigned_member"], None)
         self.assertEqual(tasks[1]["assigned_member"], 1)
 
     #CT-us08-17: Valid assignment and remaining condition outcomes

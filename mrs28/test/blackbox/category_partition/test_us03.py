@@ -91,7 +91,7 @@ class TestUS03CategoryPartition(unittest.TestCase):
     def testInvalidEndDate(self):
         project = Project()
         with self.assertRaises(ValueError):
-            project.create_project("Software Project", 5000, "2026-12-07", "29/12/2026", "High")
+            project.create_project("Software Project", 5000, "07/12/2026", "2026-12-29", "High")
 
     #TSL test case 16: check that an unsupported priority is rejected
     def testInvalidPriority(self):
@@ -105,8 +105,8 @@ class TestUS03CategoryPartition(unittest.TestCase):
         result = project.create_project("Software Project", 5000, "07/12/2026", "29/12/2026", "Low")
         self.assertEqual(result["priority"], "Low")
         self.assertEqual(result["budget"],5000)
-        self.assertEqual(result["start_date"],"07/12/2026")
-        self.assertEqual(result["end_date"],"29/12/2026")
+        self.assertEqual(result["start_date"], "07/12/2026")
+        self.assertEqual(result["end_date"], "29/12/2026")
         self.assertEqual(result["name"],"Software Project")
         self.assertEqual(result["status"], "Active")
 
@@ -116,8 +116,8 @@ class TestUS03CategoryPartition(unittest.TestCase):
         result = project.create_project("Software Project", 5000, "07/12/2026", "29/12/2026", "Medium")
         self.assertEqual(result["priority"], "Medium")
         self.assertEqual(result["budget"],5000)
-        self.assertEqual(result["start_date"],"07/12/2026")
-        self.assertEqual(result["end_date"],"29/12/2026")
+        self.assertEqual(result["start_date"], "07/12/2026")
+        self.assertEqual(result["end_date"], "29/12/2026")
         self.assertEqual(result["name"],"Software Project")
         self.assertEqual(result["status"], "Active")
 
@@ -127,8 +127,8 @@ class TestUS03CategoryPartition(unittest.TestCase):
         result = project.create_project("Software Project", 5000, "07/12/2026", "29/12/2026", "High")
         self.assertEqual(result["priority"], "High")
         self.assertEqual(result["budget"],5000)
-        self.assertEqual(result["start_date"],"07/12/2026")
-        self.assertEqual(result["end_date"],"29/12/2026")
+        self.assertEqual(result["start_date"], "07/12/2026")
+        self.assertEqual(result["end_date"], "29/12/2026")
         self.assertEqual(result["name"],"Software Project")
         self.assertEqual(result["status"], "Active")
 
@@ -138,8 +138,8 @@ class TestUS03CategoryPartition(unittest.TestCase):
         result = project.create_project("Software Project", 5000, "07/12/2026", "07/12/2026", "Low")
         self.assertEqual(result["priority"], "Low")
         self.assertEqual(result["budget"],5000)
-        self.assertEqual(result["start_date"],"07/12/2026")
-        self.assertEqual(result["end_date"],"07/12/2026")
+        self.assertEqual(result["start_date"], "07/12/2026")
+        self.assertEqual(result["end_date"], "07/12/2026")
         self.assertEqual(result["name"],"Software Project")
         self.assertEqual(result["status"], "Active")
 
@@ -149,8 +149,8 @@ class TestUS03CategoryPartition(unittest.TestCase):
         result = project.create_project("Software Project", 5000, "07/12/2026", "07/12/2026", "Medium")
         self.assertEqual(result["priority"], "Medium")
         self.assertEqual(result["budget"],5000)
-        self.assertEqual(result["start_date"],"07/12/2026")
-        self.assertEqual(result["end_date"],"07/12/2026")
+        self.assertEqual(result["start_date"], "07/12/2026")
+        self.assertEqual(result["end_date"], "07/12/2026")
         self.assertEqual(result["name"],"Software Project")
         self.assertEqual(result["status"], "Active")
 
@@ -160,8 +160,8 @@ class TestUS03CategoryPartition(unittest.TestCase):
         result = project.create_project("Software Project", 5000, "07/12/2026", "07/12/2026", "High")
         self.assertEqual(result["priority"], "High")
         self.assertEqual(result["budget"],5000)
-        self.assertEqual(result["start_date"],"07/12/2026")
-        self.assertEqual(result["end_date"],"07/12/2026")
+        self.assertEqual(result["start_date"], "07/12/2026")
+        self.assertEqual(result["end_date"], "07/12/2026")
         self.assertEqual(result["name"],"Software Project")
         self.assertEqual(result["status"], "Active")
 

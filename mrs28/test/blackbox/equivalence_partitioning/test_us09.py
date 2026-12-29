@@ -1,6 +1,4 @@
 import unittest
-from unittest import result
-
 from source.task import Task
 
 class TestUS09(unittest.TestCase):
@@ -71,7 +69,7 @@ class TestUS09(unittest.TestCase):
         task = Task(tasks = tasks)
         with self.assertRaises(ValueError):
             task.update_task_status(1, "To Do")
-            self.assertEqual(tasks[0]["status"], "In Progress")
+        self.assertEqual(tasks[0]["status"], "In Progress")
 
     #EP-us09-11: changing a completed task
     def testCompletedTaskTransition(self):

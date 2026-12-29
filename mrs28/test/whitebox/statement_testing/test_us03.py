@@ -6,6 +6,7 @@ class TestUS03(unittest.TestCase):
     def testValidProject(self):
         project = Project()
         result = project.create_project("Software Project", 5000, "07/12/2026", "29/12/2026", "High")
+        self.assertIn(result, project.projects)
         self.assertEqual(result["project_id"], 1)
         self.assertEqual(result["name"], "Software Project")
         self.assertEqual(result["status"], "Active")
@@ -56,12 +57,12 @@ class TestUS03(unittest.TestCase):
     #ST03-10: check that the start date uses the YYYY-MM-DD format
     def testInvalidStartDate(self):
         with self.assertRaises(ValueError):
-            Project().create_project("Software Project", 5000, "20261207", "29/12/2026", "High")
+            Project().create_project("Software Project", 5000, "7/12/2026", "29/12/2026", "High")
 
     #ST03-11: check thtat the end date uses the YYYY-MM-DD format
     def testInvalidEndDate(self):
         with self.assertRaises(ValueError):
-            Project().create_project("Software Project", 5000, "07/12/2026", "20261229", "High")
+            Project().create_project("Software Project", 5000, "07/12/2026", "9/12/2026", "High")
 
     #ST03-12: checking that the end date is not before the start
     def testEndBeforeStart(self):

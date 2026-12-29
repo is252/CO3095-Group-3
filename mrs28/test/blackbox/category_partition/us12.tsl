@@ -1,0 +1,66 @@
+
+Test Case 1  		<single>
+   Task List :  Empty task list
+
+
+Test Case 2  		<single>
+   Task List :  Multiple tasks with mixed deadlines and statuses
+
+
+Test Case 3  		<error>
+   Task Deadline :  Invalid deadline format
+
+
+Test Case 4  		(Key = 1.1.1.)
+   Task List     :  Single task
+   Task Deadline :  Before current date
+   Task Status   :  To Do
+
+
+Test Case 5  		(Key = 1.1.2.)
+   Task List     :  Single task
+   Task Deadline :  Before current date
+   Task Status   :  In Progress
+
+
+Test Case 6  		(Key = 1.1.3.)
+   Task List     :  Single task
+   Task Deadline :  Before current date
+   Task Status   :  Completed
+
+
+Test Case 7  		(Key = 1.2.1.)
+   Task List     :  Single task
+   Task Deadline :  Equal to current date
+   Task Status   :  To Do
+
+
+Test Case 8  		(Key = 1.2.2.)
+   Task List     :  Single task
+   Task Deadline :  Equal to current date
+   Task Status   :  In Progress
+
+
+Test Case 9  		(Key = 1.2.3.)
+   Task List     :  Single task
+   Task Deadline :  Equal to current date
+   Task Status   :  Completed
+
+
+Test Case 10 		(Key = 1.3.1.)
+   Task List     :  Single task
+   Task Deadline :  After current date
+   Task Status   :  To Do
+
+
+Test Case 11 		(Key = 1.3.2.)
+   Task List     :  Single task
+   Task Deadline :  After current date
+   Task Status   :  In Progress
+
+
+Test Case 12 		(Key = 1.3.3.)
+   Task List     :  Single task
+   Task Deadline :  After current date
+   Task Status   :  Completed
+

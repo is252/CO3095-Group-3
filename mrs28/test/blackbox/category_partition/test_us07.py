@@ -211,7 +211,13 @@ class TestUS07CategoryPartition(unittest.TestCase):
         with self.assertRaises(ValueError):
             task.create_task(1, "Develop Login", "Implement authentication", "High", "20/12/2026", 8, ["Python"], "1")
 
-    #catpart-us07-28: a valid task creation
+    #catpart-us07-28: testing the dependency from another project
+    def testDependencyFromAnotherProject(self):
+        task = Task(projects = self.projects, tasks = self.existing_tasks.copy())
+        with self.assertRaises(ValueError):
+            task.create_task(1, "Develop Login", "Implement authentication", "High", "20/12/2026", 8, ["Python"], [3])
+
+    #catpart-us07-29: a valid task creation
     def testValidTaskCreation(self):
         task = Task(projects = self.projects)
         result = task.create_task(1, "Develop Login", "Implement authentication", "High", "20/12/2026", 8, ["Python"], [])

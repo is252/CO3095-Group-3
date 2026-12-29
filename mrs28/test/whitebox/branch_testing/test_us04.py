@@ -1,8 +1,4 @@
 import unittest
-from idlelib.debugger_r import restart_subprocess_debugger
-
-from black.brackets import Priority
-
 from source.project import  Project
 
 class TestUS04(unittest.TestCase):
@@ -78,9 +74,9 @@ class TestUS04(unittest.TestCase):
         with self.assertRaises(ValueError):
             project.update_project(1, start_date = "invalid")
         with self.assertRaises(ValueError):
-            project.update_project(1, start_date = "20261207")
+            project.update_project(1, start_date = "7/12/2026")
         with self.assertRaises(ValueError):
-            project.update_project(1, end_date = "20261229")
+            project.update_project(1, end_date = "9/12/2026")
         with self.assertRaises(ValueError):
             project.update_project(1, end_date = "06/12/2026")
 
@@ -104,7 +100,8 @@ class TestUS04(unittest.TestCase):
     #BT-us04-10: finding and updating the right project
     def testSuccessfulUpdate(self):
         tasks = [{"task_id": 1, "project_id": 1, "deadline": "20/12/2026", "status": "To Do"}, {"task_id": 2, "project_id": 2, "deadline": "20/12/2026", "status": "To Do"}]
-        project = Project()
+        milestones = [{"milestone_id": 1, "project_id": 1, "target_date": "20/12/2026"}, {"milestone_id": 2, "project_id": 2, "target_date": "20/12/2026"}]
+        project = Project(tasks = tasks, milestones = milestones)
         project.create_project("Software Project", 5000, "07/12/2026", "29/12/2026", "High")
         project.create_project("Website Project", 3000, "07/12/2026", "29/12/2026", "Medium")
         project.update_project(2, name = "Updated Website", budget = 4000, start_date = "10/12/2026", end_date = "25/12/2026", priority = "Low")
@@ -169,7 +166,8 @@ class TestUS04(unittest.TestCase):
     #BT-us04-15: deleting the right archived project
     def testSuccessfulDeletion(self):
         tasks = [{"task_id": 1, "project_id": 1, "deadline": "20/12/2026", "status": "To Do"}]
-        project = Project(tasks = tasks)
+        milestones = [{"milestone_id": 1, "project_id": 1, "target_date": "20/12/2026"}]
+        project = Project(tasks = tasks, milestones = milestones)
         project.create_project("Software Project", 5000, "07/12/2026", "29/12/2026", "High")
         project.create_project("Website Project", 3000, "07/12/2026", "29/12/2026", "Medium")
         project.projects[1]["status"] = "Archived"
@@ -177,6 +175,25 @@ class TestUS04(unittest.TestCase):
         self.assertEqual(result["project_id"], 2)
         self.assertEqual(len(project.projects), 1)
         self.assertEqual(project.projects[0]["project_id"], 1)
+
+    #bt-us04-16: testing the true branch of an invalid milestne date
+    def testInvalidMilestoneDate(self):
+        milestones = [{"milestone_id": 1, "project_id": 1, "target_date": "20/12/2026"}]
+        project = Project(milestones = milestones)
+        project.create_project("Software Project", 5000, "07/12/2026", "29/12/2026", "High")
+        with self.assertRaises(ValueError):
+            project.update_project(1, end_date = "19/12/2026")
+        self.assertEqual(project.projects[0]["end_date"], "29/12/2026")
+
+    #t-us04-17: testing the branch that rejectes deletion with milestones
+    def testDeleteAssociatedMilestones(self):
+        milestones = [{"milestone_id": 1, "project_id": 1, "target_date": "20/12/2026"}]
+        project = Project(milestones = milestones)
+        project.create_project("Software Project", 5000, "07/12/2026", "29/12/2026", "High")
+        project.projects[0]["status"] = "Archived"
+        with self.assertRaises(ValueError):
+            project.delete_project(1)
+        self.assertEqual(len(project.projects), 1)
 
 if __name__ == "__main__":
     unittest.main()
