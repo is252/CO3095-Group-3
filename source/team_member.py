@@ -114,3 +114,51 @@ class TeamMember:
         self.team_members.append(member)
 
         return member
+
+    # US06 - Project Team Assignment
+    def assign_member_to_project(self, member_id, project_id, projects):
+
+        # Validate member ID
+        if type(member_id) is not int or member_id <= 0:
+            raise ValueError("Invalid member ID.")
+
+        # Validate project ID
+        if type(project_id) is not int or project_id <= 0:
+            raise ValueError("Invalid project ID.")
+
+        # Find the team member
+        selected_member = None
+
+        for member in self.team_members:
+            if member["member_id"] == member_id:
+                selected_member = member
+                break
+
+        if selected_member is None:
+            raise ValueError("Team member does not exist.")
+
+        # Find the project
+        selected_project = None
+
+        for project in projects:
+            if project["project_id"] == project_id:
+                selected_project = project
+                break
+
+        if selected_project is None:
+            raise ValueError("Project does not exist.")
+
+        # Check project status
+        if selected_project["status"] != "Active":
+            raise ValueError("Project is not active.")
+
+        # Prevent duplicate assignments
+        if project_id in selected_member["project_ids"]:
+            raise ValueError(
+                "Team member is already assigned to this project."
+            )
+
+        # Assign the member to the project
+        selected_member["project_ids"].append(project_id)
+
+        return selected_member
