@@ -55,7 +55,7 @@ class TeamMember:
 
         # Check for duplicate members
         for member in self.team_members:
-            if member["username"].casefold() == username.casefold():
+            if member["username"].lower() == username.lower():
                 raise ValueError("Team member already exists.")
 
         # Validate role
