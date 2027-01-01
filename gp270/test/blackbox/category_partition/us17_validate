@@ -1,0 +1,64 @@
+Root and JSON representation:
+    Valid or not applicable.
+    non dict. [error]
+    missing projects. [error]
+    wrong tasks. [error]
+    wrong team members. [error]
+    non json. [error]
+    lossy json. [error]
+    nonfinite. [error]
+    recursive. [error]
+    plaintext. [error]
+
+Record structure and project data:
+    Valid or not applicable.
+    record not dict. [error]
+    missing field. [error]
+    bool id. [error]
+    negative id. [error]
+    duplicate id. [error]
+    short project name. [error]
+    duplicate project name. [error]
+    budget negative. [error]
+    project priority. [error]
+    invalid date. [error]
+    reversed date. [error]
+
+Member data and accounts:
+    Valid or not applicable.
+    member duplicate. [error]
+    member inconsistent. [error]
+    member duplicate skill. [error]
+    member unknown project. [error]
+    unknown account. [error]
+    username short. [error]
+    email no at. [error]
+    duplicate email. [error]
+    short salt. [error]
+    short hash. [error]
+
+Task data and relationships:
+    Valid or not applicable.
+    task project. [error]
+    task duplicate name. [error]
+    task status. [error]
+    archived unfinished. [error]
+    task zero hours. [error]
+    task deadline after. [error]
+    assigned not in project. [error]
+    completed unassigned. [error]
+    unknown dependency. [error]
+    duplicate dependency. [error]
+    cross dependency. [error]
+    mutual cycle. [error]
+    started unfinished. [error]
+    subtask parent. [error]
+
+Additional collections:
+    Valid or not applicable.
+    backlog type. [error]
+    backlog priority range. [error]
+    criteria non dict. [error]
+    milestone project. [error]
+    milestone duplicate. [error]
+    history type. [error]

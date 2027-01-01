@@ -1,0 +1,29 @@
+Observed in a temporary test copy after proposed fixes.
+$ python -m unittest -v gp270.test.whitebox.loop_testing.test_us17
+test_lt17_01_empty (gp270.test.whitebox.loop_testing.test_us17.TestUS17LT.test_lt17_01_empty) ... ok
+test_lt17_02_one_record_each (gp270.test.whitebox.loop_testing.test_us17.TestUS17LT.test_lt17_02_one_record_each) ... ok
+test_lt17_03_valid_full (gp270.test.whitebox.loop_testing.test_us17.TestUS17LT.test_lt17_03_valid_full) ... ok
+test_lt17_04_multiple_records (gp270.test.whitebox.loop_testing.test_us17.TestUS17LT.test_lt17_04_multiple_records) ... ok
+test_lt17_05_duplicate_id (gp270.test.whitebox.loop_testing.test_us17.TestUS17LT.test_lt17_05_duplicate_id) ... ok
+test_lt17_06_member_duplicate_project (gp270.test.whitebox.loop_testing.test_us17.TestUS17LT.test_lt17_06_member_duplicate_project) ... ok
+test_lt17_07_member_duplicate_skill (gp270.test.whitebox.loop_testing.test_us17.TestUS17LT.test_lt17_07_member_duplicate_skill) ... ok
+test_lt17_08_duplicate_dependency (gp270.test.whitebox.loop_testing.test_us17.TestUS17LT.test_lt17_08_duplicate_dependency) ... ok
+test_lt17_09_duplicate_email (gp270.test.whitebox.loop_testing.test_us17.TestUS17LT.test_lt17_09_duplicate_email) ... ok
+test_lt17_10_milestone_duplicate (gp270.test.whitebox.loop_testing.test_us17.TestUS17LT.test_lt17_10_milestone_duplicate) ... ok
+test_lt17_11_plaintext (gp270.test.whitebox.loop_testing.test_us17.TestUS17LT.test_lt17_11_plaintext) ... ok
+test_lt17_12_duplicate_json (gp270.test.whitebox.loop_testing.test_us17.TestUS17LT.test_lt17_12_duplicate_json) ... ok
+test_lt17_13_restore_success (gp270.test.whitebox.loop_testing.test_us17.TestUS17LT.test_lt17_13_restore_success) ... ok
+test_lt17_14_restore_empty (gp270.test.whitebox.loop_testing.test_us17.TestUS17LT.test_lt17_14_restore_empty) ... ok
+test_lt17_15_empty_optional_collections (gp270.test.whitebox.loop_testing.test_us17.TestUS17LT.test_lt17_15_empty_optional_collections) ... ok
+test_lt17_16_many_skills (gp270.test.whitebox.loop_testing.test_us17.TestUS17LT.test_lt17_16_many_skills) ... ok
+test_lt17_17_late_invalid_project (gp270.test.whitebox.loop_testing.test_us17.TestUS17LT.test_lt17_17_late_invalid_project) ... ok
+test_lt17_18_many_dependencies (gp270.test.whitebox.loop_testing.test_us17.TestUS17LT.test_lt17_18_many_dependencies) ... ok
+test_lt17_19_late_corrupt_subtask (gp270.test.whitebox.loop_testing.test_us17.TestUS17LT.test_lt17_19_late_corrupt_subtask) ... ok
+test_lt17_20_many_criteria (gp270.test.whitebox.loop_testing.test_us17.TestUS17LT.test_lt17_20_many_criteria) ... ok
+test_lt17_21_late_bad_criterion (gp270.test.whitebox.loop_testing.test_us17.TestUS17LT.test_lt17_21_late_bad_criterion) ... ok
+test_lt17_22_deep_unknown (gp270.test.whitebox.loop_testing.test_us17.TestUS17LT.test_lt17_22_deep_unknown) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.016s
+
+OK

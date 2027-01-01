@@ -1,0 +1,8 @@
+Load scenario:
+    valid full.
+    empty.
+    missing file. [error]
+    corrupt json. [error]
+    duplicate json. [error]
+    bad encoding. [error]
+    invalid loaded data. [error]

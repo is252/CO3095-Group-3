@@ -1,0 +1,9 @@
+Observed in a temporary test copy after proposed fixes.
+$ python -m unittest -v gp270.test.blackbox.random_testing.test_us17
+test_rt17_01_random_roundtrips (gp270.test.blackbox.random_testing.test_us17.TestUS17Random.test_rt17_01_random_roundtrips) ... ok
+test_rt17_02_random_invalid_save (gp270.test.blackbox.random_testing.test_us17.TestUS17Random.test_rt17_02_random_invalid_save) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.083s
+
+OK

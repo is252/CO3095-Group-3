@@ -1,0 +1,9 @@
+Restore scenario:
+    restore success.
+    restore empty.
+    restore invalid data. [error]
+    restore not dict. [error]
+    restore missing target. [error]
+    restore missing saved. [error]
+    restore type. [error]
+    restore alias. [error]

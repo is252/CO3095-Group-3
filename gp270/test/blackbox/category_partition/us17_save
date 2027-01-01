@@ -1,0 +1,7 @@
+Save scenario:
+    preserve unknown.
+    overwrite.
+    invalid save. [error]
+    replace failure. [error]
+    write failure. [error]
+    temp creation failure. [error]

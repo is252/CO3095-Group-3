@@ -1,0 +1,890 @@
+Observed on the uploaded branch before the proposed fix, in a temporary test copy.
+test_bva17_01_project_name_2 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_01_project_name_2) ... ok
+test_bva17_02_project_name_3 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_02_project_name_3) ... ok
+test_bva17_03_project_name_4 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_03_project_name_4) ... ok
+test_bva17_04_project_name_99 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_04_project_name_99) ... ok
+test_bva17_05_project_name_100 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_05_project_name_100) ... ok
+test_bva17_06_project_name_101 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_06_project_name_101) ... ok
+test_bva17_07_task_name_2 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_07_task_name_2) ... ok
+test_bva17_08_task_name_3 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_08_task_name_3) ... ok
+test_bva17_09_task_name_4 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_09_task_name_4) ... ok
+test_bva17_10_task_name_99 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_10_task_name_99) ... ok
+test_bva17_11_task_name_100 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_11_task_name_100) ... ok
+test_bva17_12_task_name_101 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_12_task_name_101) ... ok
+test_bva17_13_task_description_0 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_13_task_description_0) ... ok
+test_bva17_14_task_description_1 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_14_task_description_1) ... ok
+test_bva17_15_task_description_2 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_15_task_description_2) ... ok
+test_bva17_16_task_description_499 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_16_task_description_499) ... ok
+test_bva17_17_task_description_500 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_17_task_description_500) ... ok
+test_bva17_18_task_description_501 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_18_task_description_501) ... ok
+test_bva17_19_milestone_name_2 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_19_milestone_name_2) ... ok
+test_bva17_20_milestone_name_3 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_20_milestone_name_3) ... ok
+test_bva17_21_milestone_name_4 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_21_milestone_name_4) ... ok
+test_bva17_22_milestone_name_99 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_22_milestone_name_99) ... ok
+test_bva17_23_milestone_name_100 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_23_milestone_name_100) ... ok
+test_bva17_24_milestone_name_101 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_24_milestone_name_101) ... ok
+test_bva17_25_milestone_description_0 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_25_milestone_description_0) ... ok
+test_bva17_26_milestone_description_1 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_26_milestone_description_1) ... ok
+test_bva17_27_milestone_description_2 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_27_milestone_description_2) ... ok
+test_bva17_28_milestone_description_499 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_28_milestone_description_499) ... ok
+test_bva17_29_milestone_description_500 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_29_milestone_description_500) ... ok
+test_bva17_30_milestone_description_501 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_30_milestone_description_501) ... ok
+test_bva17_31_subtask_name_2 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_31_subtask_name_2) ... ok
+test_bva17_32_subtask_name_3 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_32_subtask_name_3) ... ok
+test_bva17_33_subtask_name_4 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_33_subtask_name_4) ... ok
+test_bva17_34_subtask_name_99 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_34_subtask_name_99) ... ok
+test_bva17_35_subtask_name_100 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_35_subtask_name_100) ... ok
+test_bva17_36_subtask_name_101 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_36_subtask_name_101) ... ok
+test_bva17_37_budget_minus0_01 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_37_budget_minus0_01) ... ok
+test_bva17_38_budget_0 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_38_budget_0) ... ok
+test_bva17_39_budget_0_01 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_39_budget_0_01) ... ok
+test_bva17_40_budget_999999_99 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_40_budget_999999_99) ... ok
+test_bva17_41_budget_1000000 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_41_budget_1000000) ... ok
+test_bva17_42_budget_1000000_01 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_42_budget_1000000_01) ... ok
+test_bva17_43_hours_minus0_01 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_43_hours_minus0_01) ... ok
+test_bva17_44_hours_0 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_44_hours_0) ... ok
+test_bva17_45_hours_0_01 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_45_hours_0_01) ... ok
+test_bva17_46_hours_999_99 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_46_hours_999_99) ... ok
+test_bva17_47_hours_1000 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_47_hours_1000) ... ok
+test_bva17_48_hours_1000_01 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_48_hours_1000_01) ... ok
+test_bva17_49_priority_0 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_49_priority_0) ... ok
+test_bva17_50_priority_1 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_50_priority_1) ... ok
+test_bva17_51_priority_2 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_51_priority_2) ... ok
+test_bva17_52_priority_3 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_52_priority_3) ... ok
+test_bva17_53_priority_4 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_53_priority_4) ... ok
+test_bva17_54_deadline_0 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_54_deadline_0) ... ok
+test_bva17_55_deadline_1 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_55_deadline_1) ... ok
+test_bva17_56_deadline_2 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_56_deadline_2) ... ok
+test_bva17_57_deadline_3 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_57_deadline_3) ... ok
+test_bva17_58_deadline_4 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_58_deadline_4) ... ok
+test_bva17_59_deadline_5 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_59_deadline_5) ... ok
+test_bva17_60_milestone_0 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_60_milestone_0) ... ok
+test_bva17_61_milestone_1 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_61_milestone_1) ... ok
+test_bva17_62_milestone_2 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_62_milestone_2) ... ok
+test_bva17_63_milestone_3 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_63_milestone_3) ... ok
+test_bva17_64_milestone_4 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_64_milestone_4) ... ok
+test_bva17_65_milestone_5 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_65_milestone_5) ... ok
+test_bva17_66_salt_31 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_66_salt_31) ... ok
+test_bva17_67_salt_32 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_67_salt_32) ... ok
+test_bva17_68_salt_33 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_68_salt_33) ... ok
+test_bva17_69_hash_63 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_69_hash_63) ... ok
+test_bva17_70_hash_64 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_70_hash_64) ... ok
+test_bva17_71_hash_65 (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_71_hash_65) ... ok
+test_bva17_72_negative_id (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_72_negative_id) ... ok
+test_bva17_73_bad_dependency (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_73_bad_dependency) ... ok
+test_bva17_74_member_negative_hours (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_74_member_negative_hours) ... ok
+test_bva17_75_member_zero (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_75_member_zero) ... ok
+test_bva17_76_member_positive_small (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_76_member_positive_small) ... ok
+test_bva17_77_username_short (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_77_username_short) ... ok
+test_bva17_78_username_min (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_78_username_min) ... ok
+test_bva17_79_username_above_min (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_79_username_above_min) ... ok
+test_bva17_80_empty (blackbox.boundary_value_analysis.test_us17.TestUS17BVA.test_bva17_80_empty) ... ok
+test_cp17_01_us17_validate_valid_core (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_01_us17_validate_valid_core) ... ok
+test_cp17_02_us17_validate_valid_full (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_02_us17_validate_valid_full) ... ok
+test_cp17_03_us17_validate_empty (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_03_us17_validate_empty) ... ok
+test_cp17_04_us17_validate_uk_date (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_04_us17_validate_uk_date) ... ok
+test_cp17_05_us17_validate_started_finished_dependency (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_05_us17_validate_started_finished_dependency) ... ok
+test_cp17_06_us17_validate_non_dict (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_06_us17_validate_non_dict) ... ok
+test_cp17_07_us17_validate_missing_projects (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_07_us17_validate_missing_projects) ... ok
+test_cp17_08_us17_validate_wrong_tasks (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_08_us17_validate_wrong_tasks) ... ok
+test_cp17_09_us17_validate_wrong_team_members (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_09_us17_validate_wrong_team_members) ... ok
+test_cp17_10_us17_validate_non_json (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_10_us17_validate_non_json) ... ok
+test_cp17_11_us17_validate_lossy_json (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_11_us17_validate_lossy_json) ... ok
+test_cp17_12_us17_validate_nonfinite (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_12_us17_validate_nonfinite) ... ok
+test_cp17_13_us17_validate_recursive (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_13_us17_validate_recursive) ... ok
+test_cp17_14_us17_validate_plaintext (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_14_us17_validate_plaintext) ... ok
+test_cp17_15_us17_validate_record_not_dict (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_15_us17_validate_record_not_dict) ... ok
+test_cp17_16_us17_validate_missing_field (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_16_us17_validate_missing_field) ... ok
+test_cp17_17_us17_validate_bool_id (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_17_us17_validate_bool_id) ... ok
+test_cp17_18_us17_validate_negative_id (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_18_us17_validate_negative_id) ... ok
+test_cp17_19_us17_validate_duplicate_id (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_19_us17_validate_duplicate_id) ... ok
+test_cp17_20_us17_validate_short_project_name (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_20_us17_validate_short_project_name) ... ok
+test_cp17_21_us17_validate_duplicate_project_name (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_21_us17_validate_duplicate_project_name) ... ok
+test_cp17_22_us17_validate_budget_negative (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_22_us17_validate_budget_negative) ... ok
+test_cp17_23_us17_validate_project_priority (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_23_us17_validate_project_priority) ... ok
+test_cp17_24_us17_validate_invalid_date (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_24_us17_validate_invalid_date) ... ok
+test_cp17_25_us17_validate_reversed_date (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_25_us17_validate_reversed_date) ... ok
+test_cp17_26_us17_validate_member_duplicate (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_26_us17_validate_member_duplicate) ... ok
+test_cp17_27_us17_validate_member_inconsistent (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_27_us17_validate_member_inconsistent) ... ok
+test_cp17_28_us17_validate_member_duplicate_skill (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_28_us17_validate_member_duplicate_skill) ... ok
+test_cp17_29_us17_validate_member_unknown_project (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_29_us17_validate_member_unknown_project) ... ok
+test_cp17_30_us17_validate_unknown_account (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_30_us17_validate_unknown_account) ... FAIL
+test_cp17_31_us17_validate_task_project (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_31_us17_validate_task_project) ... ok
+test_cp17_32_us17_validate_task_duplicate_name (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_32_us17_validate_task_duplicate_name) ... ok
+test_cp17_33_us17_validate_task_status (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_33_us17_validate_task_status) ... ok
+test_cp17_34_us17_validate_archived_unfinished (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_34_us17_validate_archived_unfinished) ... ok
+test_cp17_35_us17_validate_task_zero_hours (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_35_us17_validate_task_zero_hours) ... ok
+test_cp17_36_us17_validate_task_deadline_after (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_36_us17_validate_task_deadline_after) ... ok
+test_cp17_37_us17_validate_assigned_not_in_project (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_37_us17_validate_assigned_not_in_project) ... ok
+test_cp17_38_us17_validate_completed_unassigned (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_38_us17_validate_completed_unassigned) ... ok
+test_cp17_39_us17_validate_unknown_dependency (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_39_us17_validate_unknown_dependency) ... ok
+test_cp17_40_us17_validate_duplicate_dependency (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_40_us17_validate_duplicate_dependency) ... ok
+test_cp17_41_us17_validate_cross_dependency (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_41_us17_validate_cross_dependency) ... ok
+test_cp17_42_us17_validate_mutual_cycle (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_42_us17_validate_mutual_cycle) ... ok
+test_cp17_43_us17_validate_started_unfinished (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_43_us17_validate_started_unfinished) ... FAIL
+test_cp17_44_us17_validate_subtask_parent (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_44_us17_validate_subtask_parent) ... ok
+test_cp17_45_us17_validate_username_short (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_45_us17_validate_username_short) ... ok
+test_cp17_46_us17_validate_email_no_at (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_46_us17_validate_email_no_at) ... ok
+test_cp17_47_us17_validate_duplicate_email (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_47_us17_validate_duplicate_email) ... ok
+test_cp17_48_us17_validate_short_salt (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_48_us17_validate_short_salt) ... ok
+test_cp17_49_us17_validate_short_hash (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_49_us17_validate_short_hash) ... ok
+test_cp17_50_us17_validate_backlog_type (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_50_us17_validate_backlog_type) ... ok
+test_cp17_51_us17_validate_backlog_priority_range (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_51_us17_validate_backlog_priority_range) ... ok
+test_cp17_52_us17_validate_criteria_non_dict (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_52_us17_validate_criteria_non_dict) ... ok
+test_cp17_53_us17_validate_milestone_project (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_53_us17_validate_milestone_project) ... ok
+test_cp17_54_us17_validate_milestone_duplicate (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_54_us17_validate_milestone_duplicate) ... ok
+test_cp17_55_us17_validate_history_type (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_55_us17_validate_history_type) ... ok
+test_cp17_56_us17_save_preserve_unknown (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_56_us17_save_preserve_unknown) ... ok
+test_cp17_57_us17_save_overwrite (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_57_us17_save_overwrite) ... ok
+test_cp17_58_us17_save_invalid_save (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_58_us17_save_invalid_save) ... ok
+test_cp17_59_us17_save_replace_failure (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_59_us17_save_replace_failure) ... ok
+test_cp17_60_us17_save_write_failure (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_60_us17_save_write_failure) ... ok
+test_cp17_61_us17_save_temp_creation_failure (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_61_us17_save_temp_creation_failure) ... ok
+test_cp17_62_us17_load_valid_full (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_62_us17_load_valid_full) ... ok
+test_cp17_63_us17_load_empty (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_63_us17_load_empty) ... ok
+test_cp17_64_us17_load_missing_file (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_64_us17_load_missing_file) ... ok
+test_cp17_65_us17_load_corrupt_json (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_65_us17_load_corrupt_json) ... ok
+test_cp17_66_us17_load_duplicate_json (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_66_us17_load_duplicate_json) ... ok
+test_cp17_67_us17_load_bad_encoding (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_67_us17_load_bad_encoding) ... ok
+test_cp17_68_us17_load_invalid_loaded_data (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_68_us17_load_invalid_loaded_data) ... ok
+test_cp17_69_us17_restore_restore_success (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_69_us17_restore_restore_success) ... ok
+test_cp17_70_us17_restore_restore_empty (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_70_us17_restore_restore_empty) ... ok
+test_cp17_71_us17_restore_restore_invalid_data (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_71_us17_restore_restore_invalid_data) ... ok
+test_cp17_72_us17_restore_restore_not_dict (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_72_us17_restore_restore_not_dict) ... ok
+test_cp17_73_us17_restore_restore_missing_target (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_73_us17_restore_restore_missing_target) ... ok
+test_cp17_74_us17_restore_restore_missing_saved (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_74_us17_restore_restore_missing_saved) ... ok
+test_cp17_75_us17_restore_restore_type (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_75_us17_restore_restore_type) ... ok
+test_cp17_76_us17_restore_restore_alias (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_76_us17_restore_restore_alias) ... ok
+test_cp17_77_roundtrip_iso_empty_0 (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_77_roundtrip_iso_empty_0) ... ok
+test_cp17_78_roundtrip_iso_empty_1 (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_78_roundtrip_iso_empty_1) ... ok
+test_cp17_79_roundtrip_iso_core_0 (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_79_roundtrip_iso_core_0) ... ok
+test_cp17_80_roundtrip_iso_core_1 (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_80_roundtrip_iso_core_1) ... ok
+test_cp17_81_roundtrip_iso_optional_0 (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_81_roundtrip_iso_optional_0) ... ok
+test_cp17_82_roundtrip_iso_optional_1 (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_82_roundtrip_iso_optional_1) ... ok
+test_cp17_83_roundtrip_uk_empty_0 (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_83_roundtrip_uk_empty_0) ... ok
+test_cp17_84_roundtrip_uk_empty_1 (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_84_roundtrip_uk_empty_1) ... ok
+test_cp17_85_roundtrip_uk_core_0 (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_85_roundtrip_uk_core_0) ... ok
+test_cp17_86_roundtrip_uk_core_1 (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_86_roundtrip_uk_core_1) ... ok
+test_cp17_87_roundtrip_uk_optional_0 (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_87_roundtrip_uk_optional_0) ... ok
+test_cp17_88_roundtrip_uk_optional_1 (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_88_roundtrip_uk_optional_1) ... ok
+test_ep17_01_valid_core (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_01_valid_core) ... ok
+test_ep17_02_valid_full (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_02_valid_full) ... ok
+test_ep17_03_empty (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_03_empty) ... ok
+test_ep17_04_preserve_unknown (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_04_preserve_unknown) ... ok
+test_ep17_05_non_dict (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_05_non_dict) ... ok
+test_ep17_06_missing_projects (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_06_missing_projects) ... ok
+test_ep17_07_wrong_projects (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_07_wrong_projects) ... ok
+test_ep17_08_missing_tasks (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_08_missing_tasks) ... ok
+test_ep17_09_wrong_tasks (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_09_wrong_tasks) ... ok
+test_ep17_100_milestone_duplicate (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_100_milestone_duplicate) ... ok
+test_ep17_101_milestone_date (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_101_milestone_date) ... ok
+test_ep17_102_milestone_status (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_102_milestone_status) ... ok
+test_ep17_103_bookmarks_type (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_103_bookmarks_type) ... ok
+test_ep17_104_history_type (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_104_history_type) ... ok
+test_ep17_105_collect_copy (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_105_collect_copy) ... ok
+test_ep17_106_collect_invalid (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_106_collect_invalid) ... ok
+test_ep17_107_restore_success (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_107_restore_success) ... ok
+test_ep17_108_restore_empty (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_108_restore_empty) ... ok
+test_ep17_109_restore_invalid_data (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_109_restore_invalid_data) ... ok
+test_ep17_10_missing_team_members (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_10_missing_team_members) ... ok
+test_ep17_110_restore_not_dict (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_110_restore_not_dict) ... ok
+test_ep17_111_restore_missing_target (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_111_restore_missing_target) ... ok
+test_ep17_112_restore_missing_saved (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_112_restore_missing_saved) ... ok
+test_ep17_113_restore_type (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_113_restore_type) ... ok
+test_ep17_114_restore_alias (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_114_restore_alias) ... ok
+test_ep17_115_invalid_save (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_115_invalid_save) ... ok
+test_ep17_116_overwrite (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_116_overwrite) ... ok
+test_ep17_117_replace_failure (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_117_replace_failure) ... ok
+test_ep17_118_write_failure (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_118_write_failure) ... ok
+test_ep17_119_temp_creation_failure (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_119_temp_creation_failure) ... ok
+test_ep17_11_wrong_team_members (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_11_wrong_team_members) ... ok
+test_ep17_120_missing_file (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_120_missing_file) ... ok
+test_ep17_121_corrupt_json (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_121_corrupt_json) ... ok
+test_ep17_122_duplicate_json (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_122_duplicate_json) ... ok
+test_ep17_123_bad_encoding (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_123_bad_encoding) ... ok
+test_ep17_124_invalid_loaded_data (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_124_invalid_loaded_data) ... ok
+test_ep17_12_non_json (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_12_non_json) ... ok
+test_ep17_13_lossy_json (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_13_lossy_json) ... ok
+test_ep17_14_nonfinite (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_14_nonfinite) ... ok
+test_ep17_15_recursive (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_15_recursive) ... ok
+test_ep17_16_plaintext (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_16_plaintext) ... ok
+test_ep17_17_record_not_dict (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_17_record_not_dict) ... ok
+test_ep17_18_missing_field (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_18_missing_field) ... ok
+test_ep17_19_bool_id (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_19_bool_id) ... ok
+test_ep17_20_negative_id (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_20_negative_id) ... ok
+test_ep17_21_duplicate_id (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_21_duplicate_id) ... ok
+test_ep17_22_short_project_name (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_22_short_project_name) ... ok
+test_ep17_23_project_bad_start (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_23_project_bad_start) ... ok
+test_ep17_24_duplicate_project_name (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_24_duplicate_project_name) ... ok
+test_ep17_25_budget_negative (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_25_budget_negative) ... ok
+test_ep17_26_budget_large (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_26_budget_large) ... ok
+test_ep17_27_project_priority (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_27_project_priority) ... ok
+test_ep17_28_project_status (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_28_project_status) ... ok
+test_ep17_29_invalid_date (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_29_invalid_date) ... ok
+test_ep17_30_noncanonical_date (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_30_noncanonical_date) ... ok
+test_ep17_31_reversed_date (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_31_reversed_date) ... ok
+test_ep17_32_uk_date (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_32_uk_date) ... ok
+test_ep17_33_unsupported_format (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_33_unsupported_format) ... ok
+test_ep17_34_member_username (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_34_member_username) ... ok
+test_ep17_35_member_role (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_35_member_role) ... ok
+test_ep17_36_member_duplicate (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_36_member_duplicate) ... ok
+test_ep17_37_member_negative_hours (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_37_member_negative_hours) ... ok
+test_ep17_38_member_inconsistent (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_38_member_inconsistent) ... ok
+test_ep17_39_member_skill_type (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_39_member_skill_type) ... ok
+test_ep17_40_member_duplicate_skill (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_40_member_duplicate_skill) ... ok
+test_ep17_41_member_invalid_project (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_41_member_invalid_project) ... ok
+test_ep17_42_member_unknown_project (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_42_member_unknown_project) ... ok
+test_ep17_43_member_duplicate_project (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_43_member_duplicate_project) ... ok
+test_ep17_44_unicode_identity (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_44_unicode_identity) ... ERROR
+test_ep17_45_unknown_account (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_45_unknown_account) ... FAIL
+test_ep17_46_task_project (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_46_task_project) ... ok
+test_ep17_47_task_name (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_47_task_name) ... ok
+test_ep17_48_task_desc (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_48_task_desc) ... ok
+test_ep17_49_task_duplicate_name (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_49_task_duplicate_name) ... ok
+test_ep17_50_task_priority (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_50_task_priority) ... ok
+test_ep17_51_task_status (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_51_task_status) ... ok
+test_ep17_52_archived_unfinished (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_52_archived_unfinished) ... ok
+test_ep17_53_task_zero_hours (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_53_task_zero_hours) ... ok
+test_ep17_54_task_hours_large (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_54_task_hours_large) ... ok
+test_ep17_55_task_deadline_before (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_55_task_deadline_before) ... ok
+test_ep17_56_task_deadline_after (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_56_task_deadline_after) ... ok
+test_ep17_57_task_skill (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_57_task_skill) ... ok
+test_ep17_58_assigned_unknown (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_58_assigned_unknown) ... ok
+test_ep17_59_assigned_not_in_project (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_59_assigned_not_in_project) ... ok
+test_ep17_60_completed_unassigned (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_60_completed_unassigned) ... ok
+test_ep17_61_assigned_complete (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_61_assigned_complete) ... ok
+test_ep17_62_unknown_dependency (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_62_unknown_dependency) ... ok
+test_ep17_63_bad_dependency (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_63_bad_dependency) ... ok
+test_ep17_64_duplicate_dependency (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_64_duplicate_dependency) ... ok
+test_ep17_65_cross_dependency (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_65_cross_dependency) ... ok
+test_ep17_66_self_cycle (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_66_self_cycle) ... ok
+test_ep17_67_mutual_cycle (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_67_mutual_cycle) ... ok
+test_ep17_68_started_unfinished (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_68_started_unfinished) ... FAIL
+test_ep17_69_completed_unfinished (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_69_completed_unfinished) ... FAIL
+test_ep17_70_started_finished_dependency (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_70_started_finished_dependency) ... ok
+test_ep17_71_wrong_subtasks (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_71_wrong_subtasks) ... ok
+test_ep17_72_subtask_parent (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_72_subtask_parent) ... ok
+test_ep17_73_subtask_name (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_73_subtask_name) ... ok
+test_ep17_74_subtask_status (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_74_subtask_status) ... ok
+test_ep17_75_users_type (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_75_users_type) ... ok
+test_ep17_76_username_short (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_76_username_short) ... ok
+test_ep17_77_username_symbol (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_77_username_symbol) ... ok
+test_ep17_78_email_blank (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_78_email_blank) ... ok
+test_ep17_79_email_no_at (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_79_email_no_at) ... ok
+test_ep17_80_email_no_dot (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_80_email_no_dot) ... ok
+test_ep17_81_duplicate_username (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_81_duplicate_username) ... ok
+test_ep17_82_duplicate_email (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_82_duplicate_email) ... ok
+test_ep17_83_short_salt (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_83_short_salt) ... ok
+test_ep17_84_nonhex_salt (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_84_nonhex_salt) ... ok
+test_ep17_85_short_hash (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_85_short_hash) ... ok
+test_ep17_86_nonhex_hash (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_86_nonhex_hash) ... ok
+test_ep17_87_backlog_type (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_87_backlog_type) ... ok
+test_ep17_88_backlog_title (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_88_backlog_title) ... ok
+test_ep17_89_backlog_description (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_89_backlog_description) ... ok
+test_ep17_90_backlog_priority_wrong (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_90_backlog_priority_wrong) ... ok
+test_ep17_91_backlog_priority_range (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_91_backlog_priority_range) ... ok
+test_ep17_92_backlog_without_priority (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_92_backlog_without_priority) ... ok
+test_ep17_93_criteria_non_dict (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_93_criteria_non_dict) ... ok
+test_ep17_94_criteria_not_list (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_94_criteria_not_list) ... ok
+test_ep17_95_criteria_blank (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_95_criteria_blank) ... ok
+test_ep17_96_criteria_id (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_96_criteria_id) ... ok
+test_ep17_97_milestone_project (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_97_milestone_project) ... ok
+test_ep17_98_milestone_name (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_98_milestone_name) ... ok
+test_ep17_99_milestone_desc (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_99_milestone_desc) ... ok
+test_rt17_01_random_roundtrips (blackbox.random_testing.test_us17.TestUS17Random.test_rt17_01_random_roundtrips) ... ok
+test_rt17_02_random_invalid_save (blackbox.random_testing.test_us17.TestUS17Random.test_rt17_02_random_invalid_save) ... ok
+test_bt17_01_valid_core (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_01_valid_core) ... ok
+test_bt17_02_valid_full (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_02_valid_full) ... ok
+test_bt17_03_empty (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_03_empty) ... ok
+test_bt17_04_preserve_unknown (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_04_preserve_unknown) ... ok
+test_bt17_05_non_dict (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_05_non_dict) ... ok
+test_bt17_06_missing_projects (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_06_missing_projects) ... ok
+test_bt17_07_wrong_projects (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_07_wrong_projects) ... ok
+test_bt17_08_missing_tasks (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_08_missing_tasks) ... ok
+test_bt17_09_wrong_tasks (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_09_wrong_tasks) ... ok
+test_bt17_100_milestone_duplicate (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_100_milestone_duplicate) ... ok
+test_bt17_101_milestone_date (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_101_milestone_date) ... ok
+test_bt17_102_milestone_status (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_102_milestone_status) ... ok
+test_bt17_103_bookmarks_type (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_103_bookmarks_type) ... ok
+test_bt17_104_history_type (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_104_history_type) ... ok
+test_bt17_105_collect_copy (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_105_collect_copy) ... ok
+test_bt17_106_collect_invalid (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_106_collect_invalid) ... ok
+test_bt17_107_restore_success (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_107_restore_success) ... ok
+test_bt17_108_restore_empty (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_108_restore_empty) ... ok
+test_bt17_109_restore_invalid_data (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_109_restore_invalid_data) ... ok
+test_bt17_10_missing_team_members (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_10_missing_team_members) ... ok
+test_bt17_110_restore_not_dict (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_110_restore_not_dict) ... ok
+test_bt17_111_restore_missing_target (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_111_restore_missing_target) ... ok
+test_bt17_112_restore_missing_saved (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_112_restore_missing_saved) ... ok
+test_bt17_113_restore_type (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_113_restore_type) ... ok
+test_bt17_114_restore_alias (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_114_restore_alias) ... ok
+test_bt17_115_invalid_save (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_115_invalid_save) ... ok
+test_bt17_116_overwrite (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_116_overwrite) ... ok
+test_bt17_117_replace_failure (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_117_replace_failure) ... ok
+test_bt17_118_write_failure (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_118_write_failure) ... ok
+test_bt17_119_temp_creation_failure (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_119_temp_creation_failure) ... ok
+test_bt17_11_wrong_team_members (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_11_wrong_team_members) ... ok
+test_bt17_120_missing_file (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_120_missing_file) ... ok
+test_bt17_121_corrupt_json (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_121_corrupt_json) ... ok
+test_bt17_122_duplicate_json (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_122_duplicate_json) ... ok
+test_bt17_123_bad_encoding (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_123_bad_encoding) ... ok
+test_bt17_124_invalid_loaded_data (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_124_invalid_loaded_data) ... ok
+test_bt17_125_no_optional (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_125_no_optional) ... ok
+test_bt17_126_empty_optional (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_126_empty_optional) ... ok
+test_bt17_127_archived_completed (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_127_archived_completed) ... ok
+test_bt17_128_same_name_different_project (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_128_same_name_different_project) ... ok
+test_bt17_129_dict_restore (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_129_dict_restore) ... ok
+test_bt17_12_non_json (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_12_non_json) ... ok
+test_bt17_13_lossy_json (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_13_lossy_json) ... ok
+test_bt17_14_nonfinite (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_14_nonfinite) ... ok
+test_bt17_15_recursive (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_15_recursive) ... ok
+test_bt17_16_plaintext (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_16_plaintext) ... ok
+test_bt17_17_record_not_dict (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_17_record_not_dict) ... ok
+test_bt17_18_missing_field (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_18_missing_field) ... ok
+test_bt17_19_bool_id (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_19_bool_id) ... ok
+test_bt17_20_negative_id (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_20_negative_id) ... ok
+test_bt17_21_duplicate_id (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_21_duplicate_id) ... ok
+test_bt17_22_short_project_name (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_22_short_project_name) ... ok
+test_bt17_23_project_bad_start (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_23_project_bad_start) ... ok
+test_bt17_24_duplicate_project_name (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_24_duplicate_project_name) ... ok
+test_bt17_25_budget_negative (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_25_budget_negative) ... ok
+test_bt17_26_budget_large (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_26_budget_large) ... ok
+test_bt17_27_project_priority (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_27_project_priority) ... ok
+test_bt17_28_project_status (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_28_project_status) ... ok
+test_bt17_29_invalid_date (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_29_invalid_date) ... ok
+test_bt17_30_noncanonical_date (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_30_noncanonical_date) ... ok
+test_bt17_31_reversed_date (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_31_reversed_date) ... ok
+test_bt17_32_uk_date (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_32_uk_date) ... ok
+test_bt17_33_unsupported_format (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_33_unsupported_format) ... ok
+test_bt17_34_member_username (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_34_member_username) ... ok
+test_bt17_35_member_role (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_35_member_role) ... ok
+test_bt17_36_member_duplicate (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_36_member_duplicate) ... ok
+test_bt17_37_member_negative_hours (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_37_member_negative_hours) ... ok
+test_bt17_38_member_inconsistent (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_38_member_inconsistent) ... ok
+test_bt17_39_member_skill_type (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_39_member_skill_type) ... ok
+test_bt17_40_member_duplicate_skill (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_40_member_duplicate_skill) ... ok
+test_bt17_41_member_invalid_project (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_41_member_invalid_project) ... ok
+test_bt17_42_member_unknown_project (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_42_member_unknown_project) ... ok
+test_bt17_43_member_duplicate_project (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_43_member_duplicate_project) ... ok
+test_bt17_44_unicode_identity (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_44_unicode_identity) ... ERROR
+test_bt17_45_unknown_account (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_45_unknown_account) ... FAIL
+test_bt17_46_task_project (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_46_task_project) ... ok
+test_bt17_47_task_name (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_47_task_name) ... ok
+test_bt17_48_task_desc (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_48_task_desc) ... ok
+test_bt17_49_task_duplicate_name (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_49_task_duplicate_name) ... ok
+test_bt17_50_task_priority (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_50_task_priority) ... ok
+test_bt17_51_task_status (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_51_task_status) ... ok
+test_bt17_52_archived_unfinished (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_52_archived_unfinished) ... ok
+test_bt17_53_task_zero_hours (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_53_task_zero_hours) ... ok
+test_bt17_54_task_hours_large (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_54_task_hours_large) ... ok
+test_bt17_55_task_deadline_before (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_55_task_deadline_before) ... ok
+test_bt17_56_task_deadline_after (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_56_task_deadline_after) ... ok
+test_bt17_57_task_skill (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_57_task_skill) ... ok
+test_bt17_58_assigned_unknown (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_58_assigned_unknown) ... ok
+test_bt17_59_assigned_not_in_project (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_59_assigned_not_in_project) ... ok
+test_bt17_60_completed_unassigned (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_60_completed_unassigned) ... ok
+test_bt17_61_assigned_complete (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_61_assigned_complete) ... ok
+test_bt17_62_unknown_dependency (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_62_unknown_dependency) ... ok
+test_bt17_63_bad_dependency (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_63_bad_dependency) ... ok
+test_bt17_64_duplicate_dependency (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_64_duplicate_dependency) ... ok
+test_bt17_65_cross_dependency (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_65_cross_dependency) ... ok
+test_bt17_66_self_cycle (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_66_self_cycle) ... ok
+test_bt17_67_mutual_cycle (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_67_mutual_cycle) ... ok
+test_bt17_68_started_unfinished (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_68_started_unfinished) ... FAIL
+test_bt17_69_completed_unfinished (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_69_completed_unfinished) ... FAIL
+test_bt17_70_started_finished_dependency (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_70_started_finished_dependency) ... ok
+test_bt17_71_wrong_subtasks (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_71_wrong_subtasks) ... ok
+test_bt17_72_subtask_parent (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_72_subtask_parent) ... ok
+test_bt17_73_subtask_name (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_73_subtask_name) ... ok
+test_bt17_74_subtask_status (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_74_subtask_status) ... ok
+test_bt17_75_users_type (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_75_users_type) ... ok
+test_bt17_76_username_short (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_76_username_short) ... ok
+test_bt17_77_username_symbol (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_77_username_symbol) ... ok
+test_bt17_78_email_blank (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_78_email_blank) ... ok
+test_bt17_79_email_no_at (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_79_email_no_at) ... ok
+test_bt17_80_email_no_dot (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_80_email_no_dot) ... ok
+test_bt17_81_duplicate_username (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_81_duplicate_username) ... ok
+test_bt17_82_duplicate_email (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_82_duplicate_email) ... ok
+test_bt17_83_short_salt (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_83_short_salt) ... ok
+test_bt17_84_nonhex_salt (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_84_nonhex_salt) ... ok
+test_bt17_85_short_hash (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_85_short_hash) ... ok
+test_bt17_86_nonhex_hash (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_86_nonhex_hash) ... ok
+test_bt17_87_backlog_type (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_87_backlog_type) ... ok
+test_bt17_88_backlog_title (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_88_backlog_title) ... ok
+test_bt17_89_backlog_description (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_89_backlog_description) ... ok
+test_bt17_90_backlog_priority_wrong (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_90_backlog_priority_wrong) ... ok
+test_bt17_91_backlog_priority_range (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_91_backlog_priority_range) ... ok
+test_bt17_92_backlog_without_priority (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_92_backlog_without_priority) ... ok
+test_bt17_93_criteria_non_dict (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_93_criteria_non_dict) ... ok
+test_bt17_94_criteria_not_list (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_94_criteria_not_list) ... ok
+test_bt17_95_criteria_blank (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_95_criteria_blank) ... ok
+test_bt17_96_criteria_id (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_96_criteria_id) ... ok
+test_bt17_97_milestone_project (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_97_milestone_project) ... ok
+test_bt17_98_milestone_name (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_98_milestone_name) ... ok
+test_bt17_99_milestone_desc (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_99_milestone_desc) ... ok
+test_ct17_01_valid_full (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_01_valid_full) ... ok
+test_ct17_02_valid_core (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_02_valid_core) ... ok
+test_ct17_03_non_dict (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_03_non_dict) ... ok
+test_ct17_04_wrong_projects (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_04_wrong_projects) ... ok
+test_ct17_05_record_not_dict (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_05_record_not_dict) ... ok
+test_ct17_06_missing_field (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_06_missing_field) ... ok
+test_ct17_07_bool_id (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_07_bool_id) ... ok
+test_ct17_08_negative_id (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_08_negative_id) ... ok
+test_ct17_09_duplicate_id (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_09_duplicate_id) ... ok
+test_ct17_10_non_json (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_10_non_json) ... ok
+test_ct17_11_lossy_json (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_11_lossy_json) ... ok
+test_ct17_12_recursive (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_12_recursive) ... ok
+test_ct17_13_plaintext (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_13_plaintext) ... ok
+test_ct17_14_short_project_name (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_14_short_project_name) ... ok
+test_ct17_15_project_bad_start (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_15_project_bad_start) ... ok
+test_ct17_16_duplicate_project_name (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_16_duplicate_project_name) ... ok
+test_ct17_17_budget_negative (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_17_budget_negative) ... ok
+test_ct17_18_budget_large (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_18_budget_large) ... ok
+test_ct17_19_project_priority (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_19_project_priority) ... ok
+test_ct17_20_project_status (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_20_project_status) ... ok
+test_ct17_21_invalid_date (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_21_invalid_date) ... ok
+test_ct17_22_noncanonical_date (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_22_noncanonical_date) ... ok
+test_ct17_23_reversed_date (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_23_reversed_date) ... ok
+test_ct17_24_uk_date (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_24_uk_date) ... ok
+test_ct17_25_unsupported_format (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_25_unsupported_format) ... ok
+test_ct17_26_member_username (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_26_member_username) ... ok
+test_ct17_27_member_duplicate (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_27_member_duplicate) ... ok
+test_ct17_28_member_negative_hours (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_28_member_negative_hours) ... ok
+test_ct17_29_member_inconsistent (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_29_member_inconsistent) ... ok
+test_ct17_30_member_skill_type (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_30_member_skill_type) ... ok
+test_ct17_31_member_duplicate_skill (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_31_member_duplicate_skill) ... ok
+test_ct17_32_member_invalid_project (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_32_member_invalid_project) ... ok
+test_ct17_33_member_unknown_project (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_33_member_unknown_project) ... ok
+test_ct17_34_member_duplicate_project (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_34_member_duplicate_project) ... ok
+test_ct17_35_unknown_account (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_35_unknown_account) ... FAIL
+test_ct17_36_unicode_identity (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_36_unicode_identity) ... ERROR
+test_ct17_37_task_project (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_37_task_project) ... ok
+test_ct17_38_task_duplicate_name (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_38_task_duplicate_name) ... ok
+test_ct17_39_task_status (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_39_task_status) ... ok
+test_ct17_40_archived_unfinished (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_40_archived_unfinished) ... ok
+test_ct17_41_task_zero_hours (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_41_task_zero_hours) ... ok
+test_ct17_42_task_hours_large (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_42_task_hours_large) ... ok
+test_ct17_43_task_deadline_before (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_43_task_deadline_before) ... ok
+test_ct17_44_task_deadline_after (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_44_task_deadline_after) ... ok
+test_ct17_45_assigned_unknown (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_45_assigned_unknown) ... ok
+test_ct17_46_assigned_not_in_project (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_46_assigned_not_in_project) ... ok
+test_ct17_47_completed_unassigned (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_47_completed_unassigned) ... ok
+test_ct17_48_assigned_complete (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_48_assigned_complete) ... ok
+test_ct17_49_bad_dependency (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_49_bad_dependency) ... ok
+test_ct17_50_unknown_dependency (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_50_unknown_dependency) ... ok
+test_ct17_51_duplicate_dependency (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_51_duplicate_dependency) ... ok
+test_ct17_52_cross_dependency (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_52_cross_dependency) ... ok
+test_ct17_53_self_cycle (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_53_self_cycle) ... ok
+test_ct17_54_started_unfinished (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_54_started_unfinished) ... FAIL
+test_ct17_55_started_finished_dependency (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_55_started_finished_dependency) ... ok
+test_ct17_56_subtask_parent (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_56_subtask_parent) ... ok
+test_ct17_57_subtask_status (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_57_subtask_status) ... ok
+test_ct17_58_users_type (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_58_users_type) ... ok
+test_ct17_59_username_short (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_59_username_short) ... ok
+test_ct17_60_username_symbol (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_60_username_symbol) ... ok
+test_ct17_61_email_blank (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_61_email_blank) ... ok
+test_ct17_62_email_no_at (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_62_email_no_at) ... ok
+test_ct17_63_email_no_dot (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_63_email_no_dot) ... ok
+test_ct17_64_duplicate_username (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_64_duplicate_username) ... ok
+test_ct17_65_duplicate_email (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_65_duplicate_email) ... ok
+test_ct17_66_short_salt (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_66_short_salt) ... ok
+test_ct17_67_nonhex_salt (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_67_nonhex_salt) ... ok
+test_ct17_68_short_hash (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_68_short_hash) ... ok
+test_ct17_69_nonhex_hash (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_69_nonhex_hash) ... ok
+test_ct17_70_backlog_type (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_70_backlog_type) ... ok
+test_ct17_71_backlog_priority_wrong (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_71_backlog_priority_wrong) ... ok
+test_ct17_72_backlog_priority_range (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_72_backlog_priority_range) ... ok
+test_ct17_73_backlog_without_priority (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_73_backlog_without_priority) ... ok
+test_ct17_74_criteria_non_dict (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_74_criteria_non_dict) ... ok
+test_ct17_75_criteria_not_list (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_75_criteria_not_list) ... ok
+test_ct17_76_criteria_blank (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_76_criteria_blank) ... ok
+test_ct17_77_milestone_project (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_77_milestone_project) ... ok
+test_ct17_78_milestone_duplicate (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_78_milestone_duplicate) ... ok
+test_ct17_79_milestone_date (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_79_milestone_date) ... ok
+test_ct17_80_milestone_status (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_80_milestone_status) ... ok
+test_ct17_81_bookmarks_type (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_81_bookmarks_type) ... ok
+test_ct17_82_history_type (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_82_history_type) ... ok
+test_ct17_83_restore_not_dict (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_83_restore_not_dict) ... ok
+test_ct17_84_restore_missing_target (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_84_restore_missing_target) ... ok
+test_ct17_85_restore_missing_saved (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_85_restore_missing_saved) ... ok
+test_ct17_86_restore_type (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_86_restore_type) ... ok
+test_ct17_87_restore_alias (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_87_restore_alias) ... ok
+test_ct17_88_restore_success (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_88_restore_success) ... ok
+test_ct17_89_temp_creation_failure (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_89_temp_creation_failure) ... ok
+test_ct17_90_replace_failure (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_90_replace_failure) ... ok
+test_ct17_91_duplicate_json (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_91_duplicate_json) ... ok
+test_ct17_92_invalid_loaded_data (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_92_invalid_loaded_data) ... ok
+test_ct17_93_atomic_max_text (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_93_atomic_max_text) ... ok
+test_ct17_94_invalid_id_type (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_94_invalid_id_type) ... ok
+test_ct17_95_uk_noncanonical (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_95_uk_noncanonical) ... ok
+test_ct17_96_todo_unfinished (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_96_todo_unfinished) ... ok
+test_lt17_01_empty (whitebox.loop_testing.test_us17.TestUS17LT.test_lt17_01_empty) ... ok
+test_lt17_02_one_record_each (whitebox.loop_testing.test_us17.TestUS17LT.test_lt17_02_one_record_each) ... ok
+test_lt17_03_valid_full (whitebox.loop_testing.test_us17.TestUS17LT.test_lt17_03_valid_full) ... ok
+test_lt17_04_multiple_records (whitebox.loop_testing.test_us17.TestUS17LT.test_lt17_04_multiple_records) ... ok
+test_lt17_05_duplicate_id (whitebox.loop_testing.test_us17.TestUS17LT.test_lt17_05_duplicate_id) ... ok
+test_lt17_06_member_duplicate_project (whitebox.loop_testing.test_us17.TestUS17LT.test_lt17_06_member_duplicate_project) ... ok
+test_lt17_07_member_duplicate_skill (whitebox.loop_testing.test_us17.TestUS17LT.test_lt17_07_member_duplicate_skill) ... ok
+test_lt17_08_duplicate_dependency (whitebox.loop_testing.test_us17.TestUS17LT.test_lt17_08_duplicate_dependency) ... ok
+test_lt17_09_duplicate_email (whitebox.loop_testing.test_us17.TestUS17LT.test_lt17_09_duplicate_email) ... ok
+test_lt17_10_milestone_duplicate (whitebox.loop_testing.test_us17.TestUS17LT.test_lt17_10_milestone_duplicate) ... ok
+test_lt17_11_plaintext (whitebox.loop_testing.test_us17.TestUS17LT.test_lt17_11_plaintext) ... ok
+test_lt17_12_duplicate_json (whitebox.loop_testing.test_us17.TestUS17LT.test_lt17_12_duplicate_json) ... ok
+test_lt17_13_restore_success (whitebox.loop_testing.test_us17.TestUS17LT.test_lt17_13_restore_success) ... ok
+test_lt17_14_restore_empty (whitebox.loop_testing.test_us17.TestUS17LT.test_lt17_14_restore_empty) ... ok
+test_lt17_15_empty_optional_collections (whitebox.loop_testing.test_us17.TestUS17LT.test_lt17_15_empty_optional_collections) ... ok
+test_lt17_16_many_skills (whitebox.loop_testing.test_us17.TestUS17LT.test_lt17_16_many_skills) ... ok
+test_lt17_17_late_invalid_project (whitebox.loop_testing.test_us17.TestUS17LT.test_lt17_17_late_invalid_project) ... ok
+test_lt17_18_many_dependencies (whitebox.loop_testing.test_us17.TestUS17LT.test_lt17_18_many_dependencies) ... ok
+test_lt17_19_late_corrupt_subtask (whitebox.loop_testing.test_us17.TestUS17LT.test_lt17_19_late_corrupt_subtask) ... ok
+test_lt17_20_many_criteria (whitebox.loop_testing.test_us17.TestUS17LT.test_lt17_20_many_criteria) ... ok
+test_lt17_21_late_bad_criterion (whitebox.loop_testing.test_us17.TestUS17LT.test_lt17_21_late_bad_criterion) ... ok
+test_lt17_22_deep_unknown (whitebox.loop_testing.test_us17.TestUS17LT.test_lt17_22_deep_unknown) ... ok
+test_st17_01_valid_core (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_01_valid_core) ... ok
+test_st17_02_valid_full (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_02_valid_full) ... ok
+test_st17_03_empty (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_03_empty) ... ok
+test_st17_04_preserve_unknown (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_04_preserve_unknown) ... ok
+test_st17_05_non_dict (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_05_non_dict) ... ok
+test_st17_06_missing_projects (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_06_missing_projects) ... ok
+test_st17_07_wrong_projects (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_07_wrong_projects) ... ok
+test_st17_08_missing_tasks (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_08_missing_tasks) ... ok
+test_st17_09_wrong_tasks (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_09_wrong_tasks) ... ok
+test_st17_100_milestone_duplicate (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_100_milestone_duplicate) ... ok
+test_st17_101_milestone_date (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_101_milestone_date) ... ok
+test_st17_102_milestone_status (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_102_milestone_status) ... ok
+test_st17_103_bookmarks_type (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_103_bookmarks_type) ... ok
+test_st17_104_history_type (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_104_history_type) ... ok
+test_st17_105_collect_copy (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_105_collect_copy) ... ok
+test_st17_106_collect_invalid (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_106_collect_invalid) ... ok
+test_st17_107_restore_success (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_107_restore_success) ... ok
+test_st17_108_restore_empty (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_108_restore_empty) ... ok
+test_st17_109_restore_invalid_data (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_109_restore_invalid_data) ... ok
+test_st17_10_missing_team_members (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_10_missing_team_members) ... ok
+test_st17_110_restore_not_dict (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_110_restore_not_dict) ... ok
+test_st17_111_restore_missing_target (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_111_restore_missing_target) ... ok
+test_st17_112_restore_missing_saved (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_112_restore_missing_saved) ... ok
+test_st17_113_restore_type (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_113_restore_type) ... ok
+test_st17_114_restore_alias (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_114_restore_alias) ... ok
+test_st17_115_invalid_save (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_115_invalid_save) ... ok
+test_st17_116_overwrite (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_116_overwrite) ... ok
+test_st17_117_replace_failure (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_117_replace_failure) ... ok
+test_st17_118_write_failure (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_118_write_failure) ... ok
+test_st17_119_temp_creation_failure (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_119_temp_creation_failure) ... ok
+test_st17_11_wrong_team_members (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_11_wrong_team_members) ... ok
+test_st17_120_missing_file (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_120_missing_file) ... ok
+test_st17_121_corrupt_json (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_121_corrupt_json) ... ok
+test_st17_122_duplicate_json (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_122_duplicate_json) ... ok
+test_st17_123_bad_encoding (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_123_bad_encoding) ... ok
+test_st17_124_invalid_loaded_data (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_124_invalid_loaded_data) ... ok
+test_st17_12_non_json (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_12_non_json) ... ok
+test_st17_13_lossy_json (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_13_lossy_json) ... ok
+test_st17_14_nonfinite (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_14_nonfinite) ... ok
+test_st17_15_recursive (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_15_recursive) ... ok
+test_st17_16_plaintext (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_16_plaintext) ... ok
+test_st17_17_record_not_dict (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_17_record_not_dict) ... ok
+test_st17_18_missing_field (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_18_missing_field) ... ok
+test_st17_19_bool_id (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_19_bool_id) ... ok
+test_st17_20_negative_id (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_20_negative_id) ... ok
+test_st17_21_duplicate_id (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_21_duplicate_id) ... ok
+test_st17_22_short_project_name (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_22_short_project_name) ... ok
+test_st17_23_project_bad_start (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_23_project_bad_start) ... ok
+test_st17_24_duplicate_project_name (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_24_duplicate_project_name) ... ok
+test_st17_25_budget_negative (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_25_budget_negative) ... ok
+test_st17_26_budget_large (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_26_budget_large) ... ok
+test_st17_27_project_priority (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_27_project_priority) ... ok
+test_st17_28_project_status (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_28_project_status) ... ok
+test_st17_29_invalid_date (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_29_invalid_date) ... ok
+test_st17_30_noncanonical_date (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_30_noncanonical_date) ... ok
+test_st17_31_reversed_date (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_31_reversed_date) ... ok
+test_st17_32_uk_date (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_32_uk_date) ... ok
+test_st17_33_unsupported_format (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_33_unsupported_format) ... ok
+test_st17_34_member_username (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_34_member_username) ... ok
+test_st17_35_member_role (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_35_member_role) ... ok
+test_st17_36_member_duplicate (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_36_member_duplicate) ... ok
+test_st17_37_member_negative_hours (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_37_member_negative_hours) ... ok
+test_st17_38_member_inconsistent (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_38_member_inconsistent) ... ok
+test_st17_39_member_skill_type (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_39_member_skill_type) ... ok
+test_st17_40_member_duplicate_skill (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_40_member_duplicate_skill) ... ok
+test_st17_41_member_invalid_project (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_41_member_invalid_project) ... ok
+test_st17_42_member_unknown_project (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_42_member_unknown_project) ... ok
+test_st17_43_member_duplicate_project (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_43_member_duplicate_project) ... ok
+test_st17_44_unicode_identity (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_44_unicode_identity) ... ERROR
+test_st17_45_unknown_account (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_45_unknown_account) ... FAIL
+test_st17_46_task_project (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_46_task_project) ... ok
+test_st17_47_task_name (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_47_task_name) ... ok
+test_st17_48_task_desc (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_48_task_desc) ... ok
+test_st17_49_task_duplicate_name (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_49_task_duplicate_name) ... ok
+test_st17_50_task_priority (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_50_task_priority) ... ok
+test_st17_51_task_status (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_51_task_status) ... ok
+test_st17_52_archived_unfinished (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_52_archived_unfinished) ... ok
+test_st17_53_task_zero_hours (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_53_task_zero_hours) ... ok
+test_st17_54_task_hours_large (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_54_task_hours_large) ... ok
+test_st17_55_task_deadline_before (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_55_task_deadline_before) ... ok
+test_st17_56_task_deadline_after (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_56_task_deadline_after) ... ok
+test_st17_57_task_skill (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_57_task_skill) ... ok
+test_st17_58_assigned_unknown (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_58_assigned_unknown) ... ok
+test_st17_59_assigned_not_in_project (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_59_assigned_not_in_project) ... ok
+test_st17_60_completed_unassigned (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_60_completed_unassigned) ... ok
+test_st17_61_assigned_complete (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_61_assigned_complete) ... ok
+test_st17_62_unknown_dependency (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_62_unknown_dependency) ... ok
+test_st17_63_bad_dependency (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_63_bad_dependency) ... ok
+test_st17_64_duplicate_dependency (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_64_duplicate_dependency) ... ok
+test_st17_65_cross_dependency (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_65_cross_dependency) ... ok
+test_st17_66_self_cycle (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_66_self_cycle) ... ok
+test_st17_67_mutual_cycle (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_67_mutual_cycle) ... ok
+test_st17_68_started_unfinished (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_68_started_unfinished) ... FAIL
+test_st17_69_completed_unfinished (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_69_completed_unfinished) ... FAIL
+test_st17_70_started_finished_dependency (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_70_started_finished_dependency) ... ok
+test_st17_71_wrong_subtasks (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_71_wrong_subtasks) ... ok
+test_st17_72_subtask_parent (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_72_subtask_parent) ... ok
+test_st17_73_subtask_name (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_73_subtask_name) ... ok
+test_st17_74_subtask_status (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_74_subtask_status) ... ok
+test_st17_75_users_type (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_75_users_type) ... ok
+test_st17_76_username_short (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_76_username_short) ... ok
+test_st17_77_username_symbol (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_77_username_symbol) ... ok
+test_st17_78_email_blank (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_78_email_blank) ... ok
+test_st17_79_email_no_at (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_79_email_no_at) ... ok
+test_st17_80_email_no_dot (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_80_email_no_dot) ... ok
+test_st17_81_duplicate_username (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_81_duplicate_username) ... ok
+test_st17_82_duplicate_email (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_82_duplicate_email) ... ok
+test_st17_83_short_salt (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_83_short_salt) ... ok
+test_st17_84_nonhex_salt (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_84_nonhex_salt) ... ok
+test_st17_85_short_hash (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_85_short_hash) ... ok
+test_st17_86_nonhex_hash (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_86_nonhex_hash) ... ok
+test_st17_87_backlog_type (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_87_backlog_type) ... ok
+test_st17_88_backlog_title (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_88_backlog_title) ... ok
+test_st17_89_backlog_description (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_89_backlog_description) ... ok
+test_st17_90_backlog_priority_wrong (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_90_backlog_priority_wrong) ... ok
+test_st17_91_backlog_priority_range (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_91_backlog_priority_range) ... ok
+test_st17_92_backlog_without_priority (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_92_backlog_without_priority) ... ok
+test_st17_93_criteria_non_dict (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_93_criteria_non_dict) ... ok
+test_st17_94_criteria_not_list (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_94_criteria_not_list) ... ok
+test_st17_95_criteria_blank (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_95_criteria_blank) ... ok
+test_st17_96_criteria_id (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_96_criteria_id) ... ok
+test_st17_97_milestone_project (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_97_milestone_project) ... ok
+test_st17_98_milestone_name (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_98_milestone_name) ... ok
+test_st17_99_milestone_desc (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_99_milestone_desc) ... ok
+
+======================================================================
+ERROR: test_ep17_44_unicode_identity (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_44_unicode_identity)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "gp270/test/blackbox/equivalence_partitioning/test_us17.py", line 202, in test_ep17_44_unicode_identity
+    self.roundtrip(d)
+  File "gp270/test/us17_helpers.py", line 97, in roundtrip
+    self.dm.save_data(d)
+  File "source/data_manager.py", line 481, in save_data
+    snapshot = self.collect_data(data)
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "source/data_manager.py", line 431, in collect_data
+    self.validate_data(collections)
+  File "source/data_manager.py", line 412, in validate_data
+    self._validate_members(members, projects)
+  File "source/data_manager.py", line 290, in _validate_members
+    raise ValueError("Duplicate team member username.")
+ValueError: Duplicate team member username.
+
+======================================================================
+ERROR: test_bt17_44_unicode_identity (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_44_unicode_identity)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "gp270/test/whitebox/branch_testing/test_us17.py", line 202, in test_bt17_44_unicode_identity
+    self.roundtrip(d)
+  File "gp270/test/us17_helpers.py", line 97, in roundtrip
+    self.dm.save_data(d)
+  File "source/data_manager.py", line 481, in save_data
+    snapshot = self.collect_data(data)
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "source/data_manager.py", line 431, in collect_data
+    self.validate_data(collections)
+  File "source/data_manager.py", line 412, in validate_data
+    self._validate_members(members, projects)
+  File "source/data_manager.py", line 290, in _validate_members
+    raise ValueError("Duplicate team member username.")
+ValueError: Duplicate team member username.
+
+======================================================================
+ERROR: test_ct17_36_unicode_identity (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_36_unicode_identity)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "gp270/test/whitebox/condition_testing/test_us17.py", line 164, in test_ct17_36_unicode_identity
+    self.roundtrip(d)
+  File "gp270/test/us17_helpers.py", line 97, in roundtrip
+    self.dm.save_data(d)
+  File "source/data_manager.py", line 481, in save_data
+    snapshot = self.collect_data(data)
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "source/data_manager.py", line 431, in collect_data
+    self.validate_data(collections)
+  File "source/data_manager.py", line 412, in validate_data
+    self._validate_members(members, projects)
+  File "source/data_manager.py", line 290, in _validate_members
+    raise ValueError("Duplicate team member username.")
+ValueError: Duplicate team member username.
+
+======================================================================
+ERROR: test_st17_44_unicode_identity (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_44_unicode_identity)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "gp270/test/whitebox/statement_testing/test_us17.py", line 202, in test_st17_44_unicode_identity
+    self.roundtrip(d)
+  File "gp270/test/us17_helpers.py", line 97, in roundtrip
+    self.dm.save_data(d)
+  File "source/data_manager.py", line 481, in save_data
+    snapshot = self.collect_data(data)
+               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "source/data_manager.py", line 431, in collect_data
+    self.validate_data(collections)
+  File "source/data_manager.py", line 412, in validate_data
+    self._validate_members(members, projects)
+  File "source/data_manager.py", line 290, in _validate_members
+    raise ValueError("Duplicate team member username.")
+ValueError: Duplicate team member username.
+
+======================================================================
+FAIL: test_cp17_30_us17_validate_unknown_account (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_30_us17_validate_unknown_account)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "gp270/test/blackbox/category_partition/test_us17.py", line 140, in test_cp17_30_us17_validate_unknown_account
+    self.invalid(d, "Team member references an unknown user account.")
+  File "gp270/test/us17_helpers.py", line 92, in invalid
+    with self.assertRaisesRegex(ValueError, "^"+re.escape(message)+"$"):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_cp17_43_us17_validate_started_unfinished (blackbox.category_partition.test_us17.TestUS17CP.test_cp17_43_us17_validate_started_unfinished)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "gp270/test/blackbox/category_partition/test_us17.py", line 193, in test_cp17_43_us17_validate_started_unfinished
+    self.invalid(d, "Started task has an unfinished dependency.")
+  File "gp270/test/us17_helpers.py", line 92, in invalid
+    with self.assertRaisesRegex(ValueError, "^"+re.escape(message)+"$"):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_ep17_45_unknown_account (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_45_unknown_account)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "gp270/test/blackbox/equivalence_partitioning/test_us17.py", line 207, in test_ep17_45_unknown_account
+    self.invalid(d, "Team member references an unknown user account.")
+  File "gp270/test/us17_helpers.py", line 92, in invalid
+    with self.assertRaisesRegex(ValueError, "^"+re.escape(message)+"$"):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_ep17_68_started_unfinished (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_68_started_unfinished)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "gp270/test/blackbox/equivalence_partitioning/test_us17.py", line 301, in test_ep17_68_started_unfinished
+    self.invalid(d, "Started task has an unfinished dependency.")
+  File "gp270/test/us17_helpers.py", line 92, in invalid
+    with self.assertRaisesRegex(ValueError, "^"+re.escape(message)+"$"):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_ep17_69_completed_unfinished (blackbox.equivalence_partitioning.test_us17.TestUS17EP.test_ep17_69_completed_unfinished)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "gp270/test/blackbox/equivalence_partitioning/test_us17.py", line 306, in test_ep17_69_completed_unfinished
+    self.invalid(d, "Started task has an unfinished dependency.")
+  File "gp270/test/us17_helpers.py", line 92, in invalid
+    with self.assertRaisesRegex(ValueError, "^"+re.escape(message)+"$"):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_bt17_45_unknown_account (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_45_unknown_account)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "gp270/test/whitebox/branch_testing/test_us17.py", line 207, in test_bt17_45_unknown_account
+    self.invalid(d, "Team member references an unknown user account.")
+  File "gp270/test/us17_helpers.py", line 92, in invalid
+    with self.assertRaisesRegex(ValueError, "^"+re.escape(message)+"$"):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_bt17_68_started_unfinished (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_68_started_unfinished)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "gp270/test/whitebox/branch_testing/test_us17.py", line 301, in test_bt17_68_started_unfinished
+    self.invalid(d, "Started task has an unfinished dependency.")
+  File "gp270/test/us17_helpers.py", line 92, in invalid
+    with self.assertRaisesRegex(ValueError, "^"+re.escape(message)+"$"):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_bt17_69_completed_unfinished (whitebox.branch_testing.test_us17.TestUS17BT.test_bt17_69_completed_unfinished)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "gp270/test/whitebox/branch_testing/test_us17.py", line 306, in test_bt17_69_completed_unfinished
+    self.invalid(d, "Started task has an unfinished dependency.")
+  File "gp270/test/us17_helpers.py", line 92, in invalid
+    with self.assertRaisesRegex(ValueError, "^"+re.escape(message)+"$"):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_ct17_35_unknown_account (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_35_unknown_account)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "gp270/test/whitebox/condition_testing/test_us17.py", line 158, in test_ct17_35_unknown_account
+    self.invalid(d, "Team member references an unknown user account.")
+  File "gp270/test/us17_helpers.py", line 92, in invalid
+    with self.assertRaisesRegex(ValueError, "^"+re.escape(message)+"$"):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_ct17_54_started_unfinished (whitebox.condition_testing.test_us17.TestUS17CT.test_ct17_54_started_unfinished)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "gp270/test/whitebox/condition_testing/test_us17.py", line 238, in test_ct17_54_started_unfinished
+    self.invalid(d, "Started task has an unfinished dependency.")
+  File "gp270/test/us17_helpers.py", line 92, in invalid
+    with self.assertRaisesRegex(ValueError, "^"+re.escape(message)+"$"):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_st17_45_unknown_account (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_45_unknown_account)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "gp270/test/whitebox/statement_testing/test_us17.py", line 207, in test_st17_45_unknown_account
+    self.invalid(d, "Team member references an unknown user account.")
+  File "gp270/test/us17_helpers.py", line 92, in invalid
+    with self.assertRaisesRegex(ValueError, "^"+re.escape(message)+"$"):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_st17_68_started_unfinished (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_68_started_unfinished)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "gp270/test/whitebox/statement_testing/test_us17.py", line 301, in test_st17_68_started_unfinished
+    self.invalid(d, "Started task has an unfinished dependency.")
+  File "gp270/test/us17_helpers.py", line 92, in invalid
+    with self.assertRaisesRegex(ValueError, "^"+re.escape(message)+"$"):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_st17_69_completed_unfinished (whitebox.statement_testing.test_us17.TestUS17ST.test_st17_69_completed_unfinished)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "gp270/test/whitebox/statement_testing/test_us17.py", line 306, in test_st17_69_completed_unfinished
+    self.invalid(d, "Started task has an unfinished dependency.")
+  File "gp270/test/us17_helpers.py", line 92, in invalid
+    with self.assertRaisesRegex(ValueError, "^"+re.escape(message)+"$"):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 665 tests in 0.354s
+
+FAILED (failures=13, errors=4)
