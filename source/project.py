@@ -9,9 +9,54 @@ class Project:
         self.history = []
         self.tasks = tasks if tasks is not None else[]
 
+    def record_history(self, project_id, action, user="System"):
+        """Record a project modification in the history."""
+
+        if isinstance(project_id, bool) or not isinstance(project_id, int):
+            raise ValueError("Invalid project ID.")
+
+        if project_id <= 0:
+            raise ValueError("Invalid project ID.")
+
+        if not isinstance(action, str) or not action.strip():
+            raise ValueError("Action must be provided.")
+
+        if not isinstance(user, str) or not user.strip():
+            raise ValueError("Responsible user must be provided.")
+
+        history_entry = {
+            "project_id": project_id,
+            "action": action.strip(),
+            "date": date.today().isoformat(),
+            "user": user.strip()
+        }
+
+        self.history.append(history_entry)
+
+        return history_entry
+
+    def get_project_history(self, project_id):
+        """Retrieve project history in chronological order."""
+
+        if isinstance(project_id, bool) or not isinstance(project_id, int):
+            raise ValueError("Invalid project ID.")
+
+        if project_id <= 0:
+            raise ValueError("Invalid project ID.")
+
+        project_history = []
+
+        for entry in self.history:
+            if entry["project_id"] == project_id:
+                project_history.append(entry.copy())
+
+        project_history.sort(key=lambda entry: entry["date"])
+
+        return project_history
+
     #US03: Project Creation
     def create_project(self, name, budget,
-                       start_date, end_date, priority):
+                       start_date, end_date, priority,  user="System"):
 
         # Validate project name
         if not isinstance(name, str):
@@ -93,10 +138,16 @@ class Project:
 
         self.projects.append(project)
 
+        self.record_history(
+            project_id,
+            "Project created",
+            user
+        )
+
         return project
 
     #US04: project management
-    def update_project(self, project_id, name = None, budget = None, start_date = None, end_date = None, priority = None):
+    def update_project(self, project_id, name = None, budget = None, start_date = None, end_date = None, priority = None, user="System"):
         #validating the project ID
         if isinstance(project_id, bool) or not isinstance(project_id, int):
             raise ValueError("Invalid project ID")
@@ -197,7 +248,13 @@ class Project:
         selected_project["end_date"] = end_date
         selected_project["priority"] = priority
 
-    def archive_project(self, project_id):
+        self.record_history(
+            project_id,
+            "Project updated",
+            user
+        )
+
+    def archive_project(self, project_id, user="System"):
         #validating the project ID
         if isinstance(project_id, bool) or not isinstance(project_id, int):
             raise ValueError("Invalid project ID")
@@ -227,7 +284,13 @@ class Project:
         #archiving the project
         selected_project["status"] = "Archived"
 
-    def delete_project(self, project_id):
+        self.record_history(
+            project_id,
+            "Project archived",
+            user
+        )
+
+    def delete_project(self, project_id, user="System"):
         #validating the project ID
         if isinstance(project_id, bool) or not isinstance(project_id, int):
             raise ValueError("Invalid project ID")
@@ -253,7 +316,13 @@ class Project:
             if task["project_id"] == project_id:
                 raise ValueError("Project has associated tasks")
 
-        #deleting a project
+        # Record deletion before removing the project
+        self.record_history(
+            project_id,
+            "Project deleted",
+            user
+        )
+
         self.projects.remove(selected_project)
 
         return selected_project

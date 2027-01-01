@@ -18,7 +18,8 @@ def main_menu():
         print("4. Bug Reporting (US19)")
         print("5. Test Result Tracking (US25)")
         print("6. Bookmarks (US31)")
-        print("7. Exit")
+        print("7. Project History (US35)")
+        print("8. Exit")
 
         choice = input("\nSelect an option: ")
 
@@ -41,6 +42,9 @@ def main_menu():
             bookmarks_menu()
 
         elif choice == "7":
+            project_history_menu()
+
+        elif choice == "8":
             print("Exiting Project Management System.")
             break
 
@@ -343,6 +347,40 @@ def bookmarks_menu():
         else:
             print("Invalid choice. Please try again.")
 
+
+def project_history_menu():
+    while True:
+        print("\n--- Project History ---")
+        print("1. View project history")
+        print("2. Return to main menu")
+
+        choice = input("Enter your choice: ")
+
+        if choice == "1":
+            try:
+                project_id = int(input("Enter project ID: "))
+
+                history = project_manager.get_project_history(project_id)
+
+                if not history:
+                    print("No history found for this project.")
+                else:
+                    print(f"\nHistory for Project {project_id}:")
+
+                    for entry in history:
+                        print(f"Action: {entry['action']}")
+                        print(f"Date: {entry['date']}")
+                        print(f"Responsible user: {entry['user']}")
+                        print("--------------------")
+
+            except ValueError:
+                print("Please enter a valid project ID.")
+
+        elif choice == "2":
+            break
+
+        else:
+            print("Invalid choice. Please try again.")
 
 
 if __name__ == "__main__":
