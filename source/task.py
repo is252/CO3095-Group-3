@@ -338,6 +338,9 @@ class Task:
         if self._would_create_cycle(task_id, dependency_id):
             raise ValueError("Circular dependency detected.")
 
+        if task["status"] != "To Do" and dependency["status"] != "Completed":
+            raise ValueError("Started tasks require completed dependencies.")
+
         task["dependencies"].append(dependency_id)
 
         return task
