@@ -1,0 +1,6 @@
+
+[tool.mutmut]
+source_paths = ["source/"]
+pytest_add_cli_args_test_selection = ["rs868/test/"]
+also_copy = ["rs868/"]
+debug = true
