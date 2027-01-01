@@ -1,9 +1,11 @@
 from source import backlog
 from source.bug import Bug
 from source.test_result import TestResult
+from source.project import Project
 
 bug_manager = Bug()
 test_result_manager = TestResult()
+project_manager = Project()
 
 def main_menu():
     """Display the main project management menu."""
@@ -15,7 +17,8 @@ def main_menu():
         print("3. Acceptance Criteria (US23)")
         print("4. Bug Reporting (US19)")
         print("5. Test Result Tracking (US25)")
-        print("6. Exit")
+        print("6. Bookmarks (US31)")
+        print("7. Exit")
 
         choice = input("\nSelect an option: ")
 
@@ -35,6 +38,9 @@ def main_menu():
             test_result_menu()
 
         elif choice == "6":
+            bookmarks_menu()
+
+        elif choice == "7":
             print("Exiting Project Management System.")
             break
 
@@ -270,6 +276,72 @@ def test_result_menu():
         else:
             print("Invalid choice. Please try again.")
 
+
+def bookmarks_menu():
+    """Menu for US31 - Bookmarks."""
+
+    while True:
+        print("\n===== BOOKMARK MANAGEMENT =====")
+        print("1. Create a project")
+        print("2. Bookmark a project")
+        print("3. View bookmarked projects")
+        print("4. Remove a bookmark")
+        print("5. Return to main menu")
+
+        choice = input("\nSelect an option: ")
+
+        if choice == "1":
+            try:
+                name = input("Enter project name: ")
+                budget = float(input("Enter project budget: "))
+                start_date = input("Enter start date (YYYY-MM-DD): ")
+                end_date = input("Enter end date (YYYY-MM-DD): ")
+                priority = input("Enter priority (High, Medium, Low): ")
+
+                project = project_manager.create_project(
+                    name, budget, start_date, end_date, priority
+                )
+
+                print("Project created successfully!")
+                print(f"Project ID: {project['project_id']}")
+
+            except (ValueError, KeyError, TypeError) as error:
+                print(f"Error: {error}")
+
+        elif choice == "2":
+            try:
+                project_id = int(input("Enter project ID to bookmark: "))
+                project_manager.add_bookmark(project_id)
+                print("Project bookmarked successfully!")
+
+            except ValueError as error:
+                print(f"Error: {error}")
+
+        elif choice == "3":
+            bookmarks = project_manager.get_bookmarks()
+
+            if not bookmarks:
+                print("No bookmarked projects found.")
+
+            else:
+                for project in bookmarks:
+                    print(f"\nProject ID: {project['project_id']}")
+                    print(f"Name: {project['name']}")
+
+        elif choice == "4":
+            try:
+                project_id = int(input("Enter project ID to remove: "))
+                project_manager.remove_bookmark(project_id)
+                print("Bookmark removed successfully!")
+
+            except ValueError as error:
+                print(f"Error: {error}")
+
+        elif choice == "5":
+            break
+
+        else:
+            print("Invalid choice. Please try again.")
 
 
 
