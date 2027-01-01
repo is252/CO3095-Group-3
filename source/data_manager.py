@@ -285,7 +285,7 @@ class DataManager:
             self._validate_text(member["username"], "member username")
             self._validate_text(member["role"], "member role")
 
-            username = member["username"].strip().casefold()
+            username = member["username"].strip().lower()
             if username in usernames:
                 raise ValueError("Duplicate team member username.")
             usernames.add(username)
@@ -363,6 +363,10 @@ class DataManager:
                 if tasks[dependency_id]["project_id"] != project_id:
                     raise ValueError("Cross-project dependency detected.")
 
+                if (task["status"] != "To Do"
+                        and tasks[dependency_id]["status"] != "Completed"):
+                    raise ValueError("Started task has an unfinished dependency.")
+
             graph[task_id] = task["dependencies"]
 
             if "subtasks" in task:
@@ -414,6 +418,15 @@ class DataManager:
 
         if "users" in data:
             self._validate_users(data["users"])
+
+            registered_usernames = {
+                user["username"].lower()
+                for user in data["users"]
+            }
+
+            for member in members.values():
+                if member["username"].strip().lower() not in registered_usernames:
+                    raise ValueError("Team member references an unknown user account.")
 
         if "milestones" in data:
             self._validate_milestones(data["milestones"], project_periods)
