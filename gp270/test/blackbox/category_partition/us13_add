@@ -1,0 +1,22 @@
+Task ID:
+    Existing positive integer.
+    Wrong type. [error]
+    Nonpositive. [error]
+    Unknown positive integer. [error]
+
+Dependency ID:
+    Existing positive integer.
+    Wrong type. [error]
+    Nonpositive. [error]
+    Unknown positive integer. [error]
+
+Relationship:
+    Independent same project.
+    Acyclic chain.
+    Shared prerequisite.
+    Self. [error]
+    Cross project. [error]
+    Already present. [error]
+    Direct cycle. [error]
+    Indirect cycle. [error]
+    Started task unfinished prerequisite. [error]

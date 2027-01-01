@@ -1,0 +1,36 @@
+Observed in a temporary test copy after proposed fixes.
+$ python -m unittest -v gp270.test.blackbox.category_partition.test_us13
+test_cp13_01_add_add_first (gp270.test.blackbox.category_partition.test_us13.TestUS13CP.test_cp13_01_add_add_first) ... ok
+test_cp13_02_add_bad_task_type (gp270.test.blackbox.category_partition.test_us13.TestUS13CP.test_cp13_02_add_bad_task_type) ... ok
+test_cp13_03_add_bad_task_zero (gp270.test.blackbox.category_partition.test_us13.TestUS13CP.test_cp13_03_add_bad_task_zero) ... ok
+test_cp13_04_add_missing_task (gp270.test.blackbox.category_partition.test_us13.TestUS13CP.test_cp13_04_add_missing_task) ... ok
+test_cp13_05_add_bad_dependency_type (gp270.test.blackbox.category_partition.test_us13.TestUS13CP.test_cp13_05_add_bad_dependency_type) ... ok
+test_cp13_06_add_bad_dependency_zero (gp270.test.blackbox.category_partition.test_us13.TestUS13CP.test_cp13_06_add_bad_dependency_zero) ... ok
+test_cp13_07_add_missing_dependency (gp270.test.blackbox.category_partition.test_us13.TestUS13CP.test_cp13_07_add_missing_dependency) ... ok
+test_cp13_08_add_self (gp270.test.blackbox.category_partition.test_us13.TestUS13CP.test_cp13_08_add_self) ... ok
+test_cp13_09_add_cross_project (gp270.test.blackbox.category_partition.test_us13.TestUS13CP.test_cp13_09_add_cross_project) ... ok
+test_cp13_10_add_duplicate (gp270.test.blackbox.category_partition.test_us13.TestUS13CP.test_cp13_10_add_duplicate) ... ok
+test_cp13_11_add_direct_cycle (gp270.test.blackbox.category_partition.test_us13.TestUS13CP.test_cp13_11_add_direct_cycle) ... ok
+test_cp13_12_add_indirect_cycle (gp270.test.blackbox.category_partition.test_us13.TestUS13CP.test_cp13_12_add_indirect_cycle) ... ok
+test_cp13_13_add_acyclic_chain (gp270.test.blackbox.category_partition.test_us13.TestUS13CP.test_cp13_13_add_acyclic_chain) ... ok
+test_cp13_14_add_diamond (gp270.test.blackbox.category_partition.test_us13.TestUS13CP.test_cp13_14_add_diamond) ... ok
+test_cp13_15_add_started_unfinished (gp270.test.blackbox.category_partition.test_us13.TestUS13CP.test_cp13_15_add_started_unfinished) ... ok
+test_cp13_16_remove_remove_only (gp270.test.blackbox.category_partition.test_us13.TestUS13CP.test_cp13_16_remove_remove_only) ... ok
+test_cp13_17_remove_remove_middle (gp270.test.blackbox.category_partition.test_us13.TestUS13CP.test_cp13_17_remove_remove_middle) ... ok
+test_cp13_18_remove_remove_missing (gp270.test.blackbox.category_partition.test_us13.TestUS13CP.test_cp13_18_remove_remove_missing) ... ok
+test_cp13_19_remove_remove_invalid_id (gp270.test.blackbox.category_partition.test_us13.TestUS13CP.test_cp13_19_remove_remove_invalid_id) ... ok
+test_cp13_20_remove_remove_invalid_task (gp270.test.blackbox.category_partition.test_us13.TestUS13CP.test_cp13_20_remove_remove_invalid_task) ... ok
+test_cp13_21_remove_remove_unknown_task (gp270.test.blackbox.category_partition.test_us13.TestUS13CP.test_cp13_21_remove_remove_unknown_task) ... ok
+test_cp13_22_remove_task_zero (gp270.test.blackbox.category_partition.test_us13.TestUS13CP.test_cp13_22_remove_task_zero) ... ok
+test_cp13_23_remove_id_zero (gp270.test.blackbox.category_partition.test_us13.TestUS13CP.test_cp13_23_remove_id_zero) ... ok
+test_cp13_24_get_get_empty (gp270.test.blackbox.category_partition.test_us13.TestUS13CP.test_cp13_24_get_get_empty) ... ok
+test_cp13_25_get_get_multiple (gp270.test.blackbox.category_partition.test_us13.TestUS13CP.test_cp13_25_get_get_multiple) ... ok
+test_cp13_26_get_get_invalid (gp270.test.blackbox.category_partition.test_us13.TestUS13CP.test_cp13_26_get_get_invalid) ... ok
+test_cp13_27_get_get_unknown (gp270.test.blackbox.category_partition.test_us13.TestUS13CP.test_cp13_27_get_get_unknown) ... ok
+test_cp13_28_get_single (gp270.test.blackbox.category_partition.test_us13.TestUS13CP.test_cp13_28_get_single) ... ok
+test_cp13_29_get_zero_id (gp270.test.blackbox.category_partition.test_us13.TestUS13CP.test_cp13_29_get_zero_id) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 0.003s
+
+OK

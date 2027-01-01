@@ -1,0 +1,15 @@
+Task ID:
+    Existing positive integer.
+    Wrong type. [error]
+    Nonpositive. [error]
+    Unknown positive integer. [error]
+
+Dependency ID:
+    Positive integer.
+    Wrong type. [error]
+    Nonpositive. [error]
+
+Membership:
+    Sole dependency.
+    One of multiple dependencies.
+    Not recorded. [error]

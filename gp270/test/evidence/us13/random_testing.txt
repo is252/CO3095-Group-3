@@ -1,0 +1,9 @@
+Observed in a temporary test copy after proposed fixes.
+$ python -m unittest -v gp270.test.blackbox.random_testing.test_us13
+test_rt13_01_random_add (gp270.test.blackbox.random_testing.test_us13.TestUS13Random.test_rt13_01_random_add) ... ok
+test_rt13_02_random_remove_and_get (gp270.test.blackbox.random_testing.test_us13.TestUS13Random.test_rt13_02_random_remove_and_get) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.030s
+
+OK

@@ -1,0 +1,21 @@
+Observed in a temporary test copy after proposed fixes.
+$ python -m unittest -v gp270.test.whitebox.loop_testing.test_us13
+test_lt13_01_find_first (gp270.test.whitebox.loop_testing.test_us13.TestUS13LT.test_lt13_01_find_first) ... ok
+test_lt13_02_find_last (gp270.test.whitebox.loop_testing.test_us13.TestUS13LT.test_lt13_02_find_last) ... ok
+test_lt13_03_find_missing (gp270.test.whitebox.loop_testing.test_us13.TestUS13LT.test_lt13_03_find_missing) ... ok
+test_lt13_04_find_empty (gp270.test.whitebox.loop_testing.test_us13.TestUS13LT.test_lt13_04_find_empty) ... ok
+test_lt13_05_cycle_same (gp270.test.whitebox.loop_testing.test_us13.TestUS13LT.test_lt13_05_cycle_same) ... ok
+test_lt13_06_cycle_no_path (gp270.test.whitebox.loop_testing.test_us13.TestUS13LT.test_lt13_06_cycle_no_path) ... ok
+test_lt13_07_cycle_deep_path (gp270.test.whitebox.loop_testing.test_us13.TestUS13LT.test_lt13_07_cycle_deep_path) ... ok
+test_lt13_08_cycle_shared_node (gp270.test.whitebox.loop_testing.test_us13.TestUS13LT.test_lt13_08_cycle_shared_node) ... ok
+test_lt13_09_cycle_dangling_ref (gp270.test.whitebox.loop_testing.test_us13.TestUS13LT.test_lt13_09_cycle_dangling_ref) ... ok
+test_lt13_10_find_one (gp270.test.whitebox.loop_testing.test_us13.TestUS13LT.test_lt13_10_find_one) ... ok
+test_lt13_11_find_two (gp270.test.whitebox.loop_testing.test_us13.TestUS13LT.test_lt13_11_find_two) ... ok
+test_lt13_12_cycle_two (gp270.test.whitebox.loop_testing.test_us13.TestUS13LT.test_lt13_12_cycle_two) ... ok
+test_lt13_13_cycle_long (gp270.test.whitebox.loop_testing.test_us13.TestUS13LT.test_lt13_13_cycle_long) ... ok
+test_lt13_14_old_cycle_visited (gp270.test.whitebox.loop_testing.test_us13.TestUS13LT.test_lt13_14_old_cycle_visited) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.001s
+
+OK

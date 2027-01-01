@@ -1,0 +1,31 @@
+Observed in a temporary test copy after proposed fixes.
+$ python -m unittest -v gp270.test.blackbox.boundary_value_analysis.test_us13
+test_bva13_01_add_dependency_minus1 (gp270.test.blackbox.boundary_value_analysis.test_us13.TestUS13BVA.test_bva13_01_add_dependency_minus1) ... ok
+test_bva13_02_add_dependency_0 (gp270.test.blackbox.boundary_value_analysis.test_us13.TestUS13BVA.test_bva13_02_add_dependency_0) ... ok
+test_bva13_03_add_dependency_7 (gp270.test.blackbox.boundary_value_analysis.test_us13.TestUS13BVA.test_bva13_03_add_dependency_7) ... ok
+test_bva13_04_remove_dependency_minus1 (gp270.test.blackbox.boundary_value_analysis.test_us13.TestUS13BVA.test_bva13_04_remove_dependency_minus1) ... ok
+test_bva13_05_remove_dependency_0 (gp270.test.blackbox.boundary_value_analysis.test_us13.TestUS13BVA.test_bva13_05_remove_dependency_0) ... ok
+test_bva13_06_remove_dependency_7 (gp270.test.blackbox.boundary_value_analysis.test_us13.TestUS13BVA.test_bva13_06_remove_dependency_7) ... ok
+test_bva13_07_get_dependencies_minus1 (gp270.test.blackbox.boundary_value_analysis.test_us13.TestUS13BVA.test_bva13_07_get_dependencies_minus1) ... ok
+test_bva13_08_get_dependencies_0 (gp270.test.blackbox.boundary_value_analysis.test_us13.TestUS13BVA.test_bva13_08_get_dependencies_0) ... ok
+test_bva13_09_get_dependencies_7 (gp270.test.blackbox.boundary_value_analysis.test_us13.TestUS13BVA.test_bva13_09_get_dependencies_7) ... ok
+test_bva13_10_id_one (gp270.test.blackbox.boundary_value_analysis.test_us13.TestUS13BVA.test_bva13_10_id_one) ... ok
+test_bva13_11_id_two (gp270.test.blackbox.boundary_value_analysis.test_us13.TestUS13BVA.test_bva13_11_id_two) ... ok
+test_bva13_12_id_six (gp270.test.blackbox.boundary_value_analysis.test_us13.TestUS13BVA.test_bva13_12_id_six) ... ok
+test_bva13_13_dependency_zero (gp270.test.blackbox.boundary_value_analysis.test_us13.TestUS13BVA.test_bva13_13_dependency_zero) ... ok
+test_bva13_14_dependency_one (gp270.test.blackbox.boundary_value_analysis.test_us13.TestUS13BVA.test_bva13_14_dependency_one) ... ok
+test_bva13_15_dependency_two (gp270.test.blackbox.boundary_value_analysis.test_us13.TestUS13BVA.test_bva13_15_dependency_two) ... ok
+test_bva13_16_dependency_above_max_fixture (gp270.test.blackbox.boundary_value_analysis.test_us13.TestUS13BVA.test_bva13_16_dependency_above_max_fixture) ... ok
+test_bva13_17_remove_dependency_negative (gp270.test.blackbox.boundary_value_analysis.test_us13.TestUS13BVA.test_bva13_17_remove_dependency_negative) ... ok
+test_bva13_18_remove_dependency_zero (gp270.test.blackbox.boundary_value_analysis.test_us13.TestUS13BVA.test_bva13_18_remove_dependency_zero) ... ok
+test_bva13_19_remove_dependency_one (gp270.test.blackbox.boundary_value_analysis.test_us13.TestUS13BVA.test_bva13_19_remove_dependency_one) ... ok
+test_bva13_20_remove_dependency_two (gp270.test.blackbox.boundary_value_analysis.test_us13.TestUS13BVA.test_bva13_20_remove_dependency_two) ... ok
+test_bva13_21_empty_to_one (gp270.test.blackbox.boundary_value_analysis.test_us13.TestUS13BVA.test_bva13_21_empty_to_one) ... ok
+test_bva13_22_one_to_two (gp270.test.blackbox.boundary_value_analysis.test_us13.TestUS13BVA.test_bva13_22_one_to_two) ... ok
+test_bva13_23_one_to_zero (gp270.test.blackbox.boundary_value_analysis.test_us13.TestUS13BVA.test_bva13_23_one_to_zero) ... ok
+test_bva13_24_two_to_one (gp270.test.blackbox.boundary_value_analysis.test_us13.TestUS13BVA.test_bva13_24_two_to_one) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.002s
+
+OK

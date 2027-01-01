@@ -1,0 +1,10 @@
+Task ID:
+    Existing positive integer.
+    Wrong type. [error]
+    Nonpositive. [error]
+    Unknown positive integer. [error]
+
+Dependency count:
+    Zero.
+    One.
+    Multiple.

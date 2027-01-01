@@ -1,0 +1,38 @@
+Observed in a temporary test copy after proposed fixes.
+$ python -m unittest -v gp270.test.blackbox.equivalence_partitioning.test_us13
+test_ep13_01_add_first (gp270.test.blackbox.equivalence_partitioning.test_us13.TestUS13EP.test_ep13_01_add_first) ... ok
+test_ep13_02_add_multiple (gp270.test.blackbox.equivalence_partitioning.test_us13.TestUS13EP.test_ep13_02_add_multiple) ... ok
+test_ep13_03_bad_task_type (gp270.test.blackbox.equivalence_partitioning.test_us13.TestUS13EP.test_ep13_03_bad_task_type) ... ok
+test_ep13_04_bad_task_zero (gp270.test.blackbox.equivalence_partitioning.test_us13.TestUS13EP.test_ep13_04_bad_task_zero) ... ok
+test_ep13_05_missing_task (gp270.test.blackbox.equivalence_partitioning.test_us13.TestUS13EP.test_ep13_05_missing_task) ... ok
+test_ep13_06_bad_dependency_type (gp270.test.blackbox.equivalence_partitioning.test_us13.TestUS13EP.test_ep13_06_bad_dependency_type) ... ok
+test_ep13_07_bad_dependency_zero (gp270.test.blackbox.equivalence_partitioning.test_us13.TestUS13EP.test_ep13_07_bad_dependency_zero) ... ok
+test_ep13_08_missing_dependency (gp270.test.blackbox.equivalence_partitioning.test_us13.TestUS13EP.test_ep13_08_missing_dependency) ... ok
+test_ep13_09_self (gp270.test.blackbox.equivalence_partitioning.test_us13.TestUS13EP.test_ep13_09_self) ... ok
+test_ep13_10_cross_project (gp270.test.blackbox.equivalence_partitioning.test_us13.TestUS13EP.test_ep13_10_cross_project) ... ok
+test_ep13_11_duplicate (gp270.test.blackbox.equivalence_partitioning.test_us13.TestUS13EP.test_ep13_11_duplicate) ... ok
+test_ep13_12_direct_cycle (gp270.test.blackbox.equivalence_partitioning.test_us13.TestUS13EP.test_ep13_12_direct_cycle) ... ok
+test_ep13_13_indirect_cycle (gp270.test.blackbox.equivalence_partitioning.test_us13.TestUS13EP.test_ep13_13_indirect_cycle) ... ok
+test_ep13_14_acyclic_chain (gp270.test.blackbox.equivalence_partitioning.test_us13.TestUS13EP.test_ep13_14_acyclic_chain) ... ok
+test_ep13_15_diamond (gp270.test.blackbox.equivalence_partitioning.test_us13.TestUS13EP.test_ep13_15_diamond) ... ok
+test_ep13_16_remove_only (gp270.test.blackbox.equivalence_partitioning.test_us13.TestUS13EP.test_ep13_16_remove_only) ... ok
+test_ep13_17_remove_middle (gp270.test.blackbox.equivalence_partitioning.test_us13.TestUS13EP.test_ep13_17_remove_middle) ... ok
+test_ep13_18_remove_missing (gp270.test.blackbox.equivalence_partitioning.test_us13.TestUS13EP.test_ep13_18_remove_missing) ... ok
+test_ep13_19_remove_invalid_id (gp270.test.blackbox.equivalence_partitioning.test_us13.TestUS13EP.test_ep13_19_remove_invalid_id) ... ok
+test_ep13_20_remove_invalid_task (gp270.test.blackbox.equivalence_partitioning.test_us13.TestUS13EP.test_ep13_20_remove_invalid_task) ... ok
+test_ep13_21_remove_unknown_task (gp270.test.blackbox.equivalence_partitioning.test_us13.TestUS13EP.test_ep13_21_remove_unknown_task) ... ok
+test_ep13_22_get_empty (gp270.test.blackbox.equivalence_partitioning.test_us13.TestUS13EP.test_ep13_22_get_empty) ... ok
+test_ep13_23_get_multiple (gp270.test.blackbox.equivalence_partitioning.test_us13.TestUS13EP.test_ep13_23_get_multiple) ... ok
+test_ep13_24_get_invalid (gp270.test.blackbox.equivalence_partitioning.test_us13.TestUS13EP.test_ep13_24_get_invalid) ... ok
+test_ep13_25_get_unknown (gp270.test.blackbox.equivalence_partitioning.test_us13.TestUS13EP.test_ep13_25_get_unknown) ... ok
+test_ep13_26_empty_collection (gp270.test.blackbox.equivalence_partitioning.test_us13.TestUS13EP.test_ep13_26_empty_collection) ... ok
+test_ep13_27_remove_then_reverse (gp270.test.blackbox.equivalence_partitioning.test_us13.TestUS13EP.test_ep13_27_remove_then_reverse) ... ok
+test_ep13_28_started_unfinished (gp270.test.blackbox.equivalence_partitioning.test_us13.TestUS13EP.test_ep13_28_started_unfinished) ... ok
+test_ep13_29_completed_unfinished (gp270.test.blackbox.equivalence_partitioning.test_us13.TestUS13EP.test_ep13_29_completed_unfinished) ... ok
+test_ep13_30_started_completed_dependency (gp270.test.blackbox.equivalence_partitioning.test_us13.TestUS13EP.test_ep13_30_started_completed_dependency) ... ok
+test_ep13_31_completed_completed_dependency (gp270.test.blackbox.equivalence_partitioning.test_us13.TestUS13EP.test_ep13_31_completed_completed_dependency) ... ok
+
+----------------------------------------------------------------------
+Ran 31 tests in 0.006s
+
+OK

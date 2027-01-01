@@ -1,0 +1,30 @@
+Observed in a temporary test copy after proposed fixes.
+$ python -m unittest -v gp270.test.whitebox.branch_testing.test_us13
+test_bt13_01_find_first (gp270.test.whitebox.branch_testing.test_us13.TestUS13BT.test_bt13_01_find_first) ... ok
+test_bt13_02_find_last (gp270.test.whitebox.branch_testing.test_us13.TestUS13BT.test_bt13_02_find_last) ... ok
+test_bt13_03_find_missing (gp270.test.whitebox.branch_testing.test_us13.TestUS13BT.test_bt13_03_find_missing) ... ok
+test_bt13_04_find_empty (gp270.test.whitebox.branch_testing.test_us13.TestUS13BT.test_bt13_04_find_empty) ... ok
+test_bt13_05_find_wrong_type (gp270.test.whitebox.branch_testing.test_us13.TestUS13BT.test_bt13_05_find_wrong_type) ... ok
+test_bt13_06_find_nonpositive (gp270.test.whitebox.branch_testing.test_us13.TestUS13BT.test_bt13_06_find_nonpositive) ... ok
+test_bt13_07_cycle_same (gp270.test.whitebox.branch_testing.test_us13.TestUS13BT.test_bt13_07_cycle_same) ... ok
+test_bt13_08_cycle_no_path (gp270.test.whitebox.branch_testing.test_us13.TestUS13BT.test_bt13_08_cycle_no_path) ... ok
+test_bt13_09_cycle_deep_path (gp270.test.whitebox.branch_testing.test_us13.TestUS13BT.test_bt13_09_cycle_deep_path) ... ok
+test_bt13_10_cycle_shared_node (gp270.test.whitebox.branch_testing.test_us13.TestUS13BT.test_bt13_10_cycle_shared_node) ... ok
+test_bt13_11_cycle_dangling_ref (gp270.test.whitebox.branch_testing.test_us13.TestUS13BT.test_bt13_11_cycle_dangling_ref) ... ok
+test_bt13_12_add_first (gp270.test.whitebox.branch_testing.test_us13.TestUS13BT.test_bt13_12_add_first) ... ok
+test_bt13_13_self (gp270.test.whitebox.branch_testing.test_us13.TestUS13BT.test_bt13_13_self) ... ok
+test_bt13_14_cross_project (gp270.test.whitebox.branch_testing.test_us13.TestUS13BT.test_bt13_14_cross_project) ... ok
+test_bt13_15_duplicate (gp270.test.whitebox.branch_testing.test_us13.TestUS13BT.test_bt13_15_duplicate) ... ok
+test_bt13_16_direct_cycle (gp270.test.whitebox.branch_testing.test_us13.TestUS13BT.test_bt13_16_direct_cycle) ... ok
+test_bt13_17_diamond (gp270.test.whitebox.branch_testing.test_us13.TestUS13BT.test_bt13_17_diamond) ... ok
+test_bt13_18_remove_only (gp270.test.whitebox.branch_testing.test_us13.TestUS13BT.test_bt13_18_remove_only) ... ok
+test_bt13_19_remove_missing (gp270.test.whitebox.branch_testing.test_us13.TestUS13BT.test_bt13_19_remove_missing) ... ok
+test_bt13_20_remove_invalid_id (gp270.test.whitebox.branch_testing.test_us13.TestUS13BT.test_bt13_20_remove_invalid_id) ... ok
+test_bt13_21_get_empty (gp270.test.whitebox.branch_testing.test_us13.TestUS13BT.test_bt13_21_get_empty) ... ok
+test_bt13_22_started_unfinished (gp270.test.whitebox.branch_testing.test_us13.TestUS13BT.test_bt13_22_started_unfinished) ... ok
+test_bt13_23_started_completed_dependency (gp270.test.whitebox.branch_testing.test_us13.TestUS13BT.test_bt13_23_started_completed_dependency) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.002s
+
+OK

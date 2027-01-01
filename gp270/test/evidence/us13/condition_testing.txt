@@ -1,0 +1,32 @@
+Observed in a temporary test copy after proposed fixes.
+$ python -m unittest -v gp270.test.whitebox.condition_testing.test_us13
+test_ct13_01_find_first (gp270.test.whitebox.condition_testing.test_us13.TestUS13CT.test_ct13_01_find_first) ... ok
+test_ct13_02_find_last (gp270.test.whitebox.condition_testing.test_us13.TestUS13CT.test_ct13_02_find_last) ... ok
+test_ct13_03_find_missing (gp270.test.whitebox.condition_testing.test_us13.TestUS13CT.test_ct13_03_find_missing) ... ok
+test_ct13_04_find_empty (gp270.test.whitebox.condition_testing.test_us13.TestUS13CT.test_ct13_04_find_empty) ... ok
+test_ct13_05_find_wrong_type (gp270.test.whitebox.condition_testing.test_us13.TestUS13CT.test_ct13_05_find_wrong_type) ... ok
+test_ct13_06_find_nonpositive (gp270.test.whitebox.condition_testing.test_us13.TestUS13CT.test_ct13_06_find_nonpositive) ... ok
+test_ct13_07_cycle_same (gp270.test.whitebox.condition_testing.test_us13.TestUS13CT.test_ct13_07_cycle_same) ... ok
+test_ct13_08_cycle_no_path (gp270.test.whitebox.condition_testing.test_us13.TestUS13CT.test_ct13_08_cycle_no_path) ... ok
+test_ct13_09_cycle_deep_path (gp270.test.whitebox.condition_testing.test_us13.TestUS13CT.test_ct13_09_cycle_deep_path) ... ok
+test_ct13_10_cycle_shared_node (gp270.test.whitebox.condition_testing.test_us13.TestUS13CT.test_ct13_10_cycle_shared_node) ... ok
+test_ct13_11_cycle_dangling_ref (gp270.test.whitebox.condition_testing.test_us13.TestUS13CT.test_ct13_11_cycle_dangling_ref) ... ok
+test_ct13_12_add_first (gp270.test.whitebox.condition_testing.test_us13.TestUS13CT.test_ct13_12_add_first) ... ok
+test_ct13_13_self (gp270.test.whitebox.condition_testing.test_us13.TestUS13CT.test_ct13_13_self) ... ok
+test_ct13_14_cross_project (gp270.test.whitebox.condition_testing.test_us13.TestUS13CT.test_ct13_14_cross_project) ... ok
+test_ct13_15_duplicate (gp270.test.whitebox.condition_testing.test_us13.TestUS13CT.test_ct13_15_duplicate) ... ok
+test_ct13_16_indirect_cycle (gp270.test.whitebox.condition_testing.test_us13.TestUS13CT.test_ct13_16_indirect_cycle) ... ok
+test_ct13_17_remove_only (gp270.test.whitebox.condition_testing.test_us13.TestUS13CT.test_ct13_17_remove_only) ... ok
+test_ct13_18_remove_missing (gp270.test.whitebox.condition_testing.test_us13.TestUS13CT.test_ct13_18_remove_missing) ... ok
+test_ct13_19_remove_invalid_id (gp270.test.whitebox.condition_testing.test_us13.TestUS13CT.test_ct13_19_remove_invalid_id) ... ok
+test_ct13_20_started_unfinished (gp270.test.whitebox.condition_testing.test_us13.TestUS13CT.test_ct13_20_started_unfinished) ... ok
+test_ct13_21_started_completed_dependency (gp270.test.whitebox.condition_testing.test_us13.TestUS13CT.test_ct13_21_started_completed_dependency) ... ok
+test_ct13_22_remove_type_true (gp270.test.whitebox.condition_testing.test_us13.TestUS13CT.test_ct13_22_remove_type_true) ... ok
+test_ct13_23_remove_lte_true (gp270.test.whitebox.condition_testing.test_us13.TestUS13CT.test_ct13_23_remove_lte_true) ... ok
+test_ct13_24_todo_unfinished (gp270.test.whitebox.condition_testing.test_us13.TestUS13CT.test_ct13_24_todo_unfinished) ... ok
+test_ct13_25_in_progress_finished (gp270.test.whitebox.condition_testing.test_us13.TestUS13CT.test_ct13_25_in_progress_finished) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 0.003s
+
+OK
