@@ -1,18 +1,24 @@
+
 from source import backlog
 from source.bug import Bug
+from source.budget import Budget
+
 
 bug_manager = Bug()
+budget_manager = Budget()
+
 
 def main_menu():
     """Display the main project management menu."""
 
     while True:
         print("\n===== PROJECT MANAGEMENT SYSTEM =====")
-        print("1. Backlog Management (US21)")
-        print("2. Backlog Prioritisation (US22)")
-        print("3. Acceptance Criteria (US23)")
-        print("4. Bug Reporting (US19)")
-        print("5. Exit")
+        print("1. Backlog Management")
+        print("2. Backlog Prioritisation")
+        print("3. Acceptance Criteria")
+        print("4. Bug Reporting")
+        print("5. Budget Management")
+        print("6. Exit")
 
         choice = input("\nSelect an option: ")
 
@@ -29,11 +35,15 @@ def main_menu():
             bug_reporting_menu()
 
         elif choice == "5":
+            budget_menu()
+
+        elif choice == "6":
             print("Exiting Project Management System.")
             break
 
         else:
             print("Invalid choice. Please try again.")
+
 
 def backlog_menu():
     """Menu for US21 - Backlog Management."""
@@ -57,6 +67,7 @@ def backlog_menu():
 
         else:
             print("Invalid choice. Please try again.")
+
 
 def prioritisation_menu():
     """Menu for US22 - Backlog Prioritisation."""
@@ -85,6 +96,7 @@ def prioritisation_menu():
         else:
             print("Invalid choice. Please try again.")
 
+
 def acceptance_criteria_menu():
     """Menu for US23 - Acceptance Criteria."""
 
@@ -109,9 +121,8 @@ def acceptance_criteria_menu():
             print("Invalid choice. Please try again.")
 
 
-
 def bug_reporting_menu():
-    """Menu for US19 - Bug Reporting."""
+    """Menu for US19 and US20 - Bug Reporting and Severity."""
 
     while True:
         print("\n===== BUG REPORTING =====")
@@ -134,7 +145,9 @@ def bug_reporting_menu():
                     title, description, project_id
                 )
 
-                print(f"Bug reported successfully! Bug ID: {bug['bug_id']}")
+                print(
+                    f"Bug reported successfully! Bug ID: {bug['bug_id']}"
+                )
 
             except ValueError as error:
                 print(f"Error: {error}")
@@ -151,6 +164,7 @@ def bug_reporting_menu():
                     print(f"Title: {bug['title']}")
                     print(f"Description: {bug['description']}")
                     print(f"Project ID: {bug['project_id']}")
+                    print(f"Severity: {bug.get('severity', 'Not assigned')}")
 
         elif choice == "3":
             try:
@@ -161,6 +175,7 @@ def bug_reporting_menu():
                 print(f"Title: {bug['title']}")
                 print(f"Description: {bug['description']}")
                 print(f"Project ID: {bug['project_id']}")
+                print(f"Severity: {bug.get('severity', 'Not assigned')}")
 
             except ValueError as error:
                 print(f"Error: {error}")
@@ -189,7 +204,91 @@ def bug_reporting_menu():
             print("Invalid choice. Please try again.")
 
 
+def budget_menu():
+    """Menu for US15 - Budget Management."""
 
+    while True:
+        print("\n===== BUDGET MANAGEMENT =====")
+        print("1. Set or update project budget")
+        print("2. Record or update project expenditure")
+        print("3. View project budget information")
+        print("4. Return to main menu")
+
+        choice = input("\nSelect an option: ")
+
+        if choice == "1":
+            try:
+                project_id = int(input("Enter project ID: "))
+                amount = float(input("Enter allocated budget (£): "))
+
+                budget = budget_manager.set_budget(project_id, amount)
+
+                print("\nBudget successfully recorded!")
+                print(
+                    f"Project ID: {budget['project_id']}"
+                )
+                print(
+                    f"Allocated budget: £{budget['allocated_budget']:.2f}"
+                )
+
+            except ValueError as error:
+                print(f"Error: {error}")
+
+        elif choice == "2":
+            try:
+                project_id = int(input("Enter project ID: "))
+                amount = float(input("Enter project expenditure (£): "))
+
+                budget = budget_manager.set_expenditure(
+                    project_id, amount
+                )
+
+                print("\nExpenditure successfully recorded!")
+                print(
+                    f"Project ID: {budget['project_id']}"
+                )
+                print(
+                    f"Total expenditure: £{budget['expenditure']:.2f}"
+                )
+
+            except ValueError as error:
+                print(f"Error: {error}")
+
+        elif choice == "3":
+            try:
+                project_id = int(input("Enter project ID: "))
+
+                budget = budget_manager.get_budget(project_id)
+                remaining = budget_manager.get_remaining_budget(project_id)
+                over_budget = budget_manager.is_over_budget(project_id)
+
+                print("\n===== PROJECT BUDGET INFORMATION =====")
+                print(f"Project ID: {budget['project_id']}")
+                print(
+                    f"Allocated budget: "
+                    f"£{budget['allocated_budget']:.2f}"
+                )
+                print(
+                    f"Expenditure: £{budget['expenditure']:.2f}"
+                )
+                print(f"Remaining budget: £{remaining:.2f}")
+
+                if over_budget:
+                    print(
+                        f"WARNING: Project is over budget by "
+                        f"£{abs(remaining):.2f}!"
+                    )
+                else:
+                    print("Project is within its allocated budget.")
+
+            except ValueError as error:
+                print(f"Error: {error}")
+
+        elif choice == "4":
+            break
+
+        else:
+            print("Invalid choice. Please try again.")
 
 
 if __name__ == "__main__":
