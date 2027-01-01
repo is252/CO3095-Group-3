@@ -1,0 +1,32 @@
+FEATURE: US21 - Backlog Management
+
+PREDICATE: Item Type
+OPTIONS:
+    Feature Request
+    Bug
+    Invalid Type
+
+PREDICATE: Title
+OPTIONS:
+    Valid Title
+    Empty Title
+    Whitespace Title
+
+PREDICATE: Description
+OPTIONS:
+    Valid Description
+    Empty Description
+    Whitespace Description
+
+CONSTRAINTS:
+    Title and Description must not be empty or contain only whitespace.
+    Item Type must be either Feature Request or Bug.
+
+TEST COMBINATIONS:
+    1. Valid Feature Request, Valid Title, Valid Description
+    2. Valid Bug, Valid Title, Valid Description
+    3. Invalid Type, Valid Title, Valid Description
+    4. Valid Feature Request, Empty Title, Valid Description
+    5. Valid Feature Request, Valid Title, Empty Description
+    6. Valid Feature Request, Whitespace Title, Valid Description
+    7. Valid Feature Request, Valid Title, Whitespace Description
