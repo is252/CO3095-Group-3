@@ -1,0 +1,27 @@
+$ python -m unittest -v gp270.test.blackbox.boundary_value_analysis.test_us05
+test_bva05_01_username_zero_length (gp270.test.blackbox.boundary_value_analysis.test_us05.TestUS05BVA.test_bva05_01_username_zero_length) ... ok
+test_bva05_02_username_first_registered_length (gp270.test.blackbox.boundary_value_analysis.test_us05.TestUS05BVA.test_bva05_02_username_first_registered_length) ... ok
+test_bva05_03_username_below_us01_min (gp270.test.blackbox.boundary_value_analysis.test_us05.TestUS05BVA.test_bva05_03_username_below_us01_min) ... ok
+test_bva05_04_username_above_us01_min (gp270.test.blackbox.boundary_value_analysis.test_us05.TestUS05BVA.test_bva05_04_username_above_us01_min) ... ok
+test_bva05_05_role_zero_length (gp270.test.blackbox.boundary_value_analysis.test_us05.TestUS05BVA.test_bva05_05_role_zero_length) ... ok
+test_bva05_06_role_min_length (gp270.test.blackbox.boundary_value_analysis.test_us05.TestUS05BVA.test_bva05_06_role_min_length) ... ok
+test_bva05_07_role_above_min (gp270.test.blackbox.boundary_value_analysis.test_us05.TestUS05BVA.test_bva05_07_role_above_min) ... ok
+test_bva05_08_skills_zero (gp270.test.blackbox.boundary_value_analysis.test_us05.TestUS05BVA.test_bva05_08_skills_zero) ... ok
+test_bva05_09_skills_one (gp270.test.blackbox.boundary_value_analysis.test_us05.TestUS05BVA.test_bva05_09_skills_one) ... ok
+test_bva05_10_skills_two (gp270.test.blackbox.boundary_value_analysis.test_us05.TestUS05BVA.test_bva05_10_skills_two) ... ok
+test_bva05_11_skill_zero_length (gp270.test.blackbox.boundary_value_analysis.test_us05.TestUS05BVA.test_bva05_11_skill_zero_length) ... ok
+test_bva05_12_skill_min_length (gp270.test.blackbox.boundary_value_analysis.test_us05.TestUS05BVA.test_bva05_12_skill_min_length) ... ok
+test_bva05_13_skill_above_min (gp270.test.blackbox.boundary_value_analysis.test_us05.TestUS05BVA.test_bva05_13_skill_above_min) ... ok
+test_bva05_14_hours_below_zero (gp270.test.blackbox.boundary_value_analysis.test_us05.TestUS05BVA.test_bva05_14_hours_below_zero) ... ok
+test_bva05_15_hours_at_zero (gp270.test.blackbox.boundary_value_analysis.test_us05.TestUS05BVA.test_bva05_15_hours_at_zero) ... ok
+test_bva05_16_hours_above_zero (gp270.test.blackbox.boundary_value_analysis.test_us05.TestUS05BVA.test_bva05_16_hours_above_zero) ... ok
+test_bva05_17_hours_integer_below (gp270.test.blackbox.boundary_value_analysis.test_us05.TestUS05BVA.test_bva05_17_hours_integer_below) ... ok
+test_bva05_18_hours_integer_above (gp270.test.blackbox.boundary_value_analysis.test_us05.TestUS05BVA.test_bva05_18_hours_integer_above) ... ok
+test_bva05_19_large_finite_hours (gp270.test.blackbox.boundary_value_analysis.test_us05.TestUS05BVA.test_bva05_19_large_finite_hours) ... ok
+test_bva05_20_existing_members_zero (gp270.test.blackbox.boundary_value_analysis.test_us05.TestUS05BVA.test_bva05_20_existing_members_zero) ... ok
+test_bva05_21_existing_members_one (gp270.test.blackbox.boundary_value_analysis.test_us05.TestUS05BVA.test_bva05_21_existing_members_one) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.004s
+
+OK

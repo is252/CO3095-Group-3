@@ -1,0 +1,38 @@
+$ python -m unittest -v gp270.test.blackbox.equivalence_partitioning.test_us05
+test_ep05_01_valid (gp270.test.blackbox.equivalence_partitioning.test_us05.TestUS05EP.test_ep05_01_valid) ... ok
+test_ep05_02_missing_user (gp270.test.blackbox.equivalence_partitioning.test_us05.TestUS05EP.test_ep05_02_missing_user) ... ok
+test_ep05_03_empty_username (gp270.test.blackbox.equivalence_partitioning.test_us05.TestUS05EP.test_ep05_03_empty_username) ... ok
+test_ep05_04_nontext_username (gp270.test.blackbox.equivalence_partitioning.test_us05.TestUS05EP.test_ep05_04_nontext_username) ... ok
+test_ep05_05_whitespace_username (gp270.test.blackbox.equivalence_partitioning.test_us05.TestUS05EP.test_ep05_05_whitespace_username) ... ok
+test_ep05_06_case_insensitive (gp270.test.blackbox.equivalence_partitioning.test_us05.TestUS05EP.test_ep05_06_case_insensitive) ... ok
+test_ep05_07_duplicate_member (gp270.test.blackbox.equivalence_partitioning.test_us05.TestUS05EP.test_ep05_07_duplicate_member) ... ok
+test_ep05_08_valid_role (gp270.test.blackbox.equivalence_partitioning.test_us05.TestUS05EP.test_ep05_08_valid_role) ... ok
+test_ep05_09_empty_role (gp270.test.blackbox.equivalence_partitioning.test_us05.TestUS05EP.test_ep05_09_empty_role) ... ok
+test_ep05_10_nontext_role (gp270.test.blackbox.equivalence_partitioning.test_us05.TestUS05EP.test_ep05_10_nontext_role) ... ok
+test_ep05_11_empty_skills (gp270.test.blackbox.equivalence_partitioning.test_us05.TestUS05EP.test_ep05_11_empty_skills) ... ok
+test_ep05_12_multiple_skills (gp270.test.blackbox.equivalence_partitioning.test_us05.TestUS05EP.test_ep05_12_multiple_skills) ... ok
+test_ep05_13_invalid_skills_container (gp270.test.blackbox.equivalence_partitioning.test_us05.TestUS05EP.test_ep05_13_invalid_skills_container) ... ok
+test_ep05_14_blank_skill (gp270.test.blackbox.equivalence_partitioning.test_us05.TestUS05EP.test_ep05_14_blank_skill) ... ok
+test_ep05_15_nontext_skill (gp270.test.blackbox.equivalence_partitioning.test_us05.TestUS05EP.test_ep05_15_nontext_skill) ... ok
+test_ep05_16_duplicate_skill (gp270.test.blackbox.equivalence_partitioning.test_us05.TestUS05EP.test_ep05_16_duplicate_skill) ... ok
+test_ep05_17_zero_hours (gp270.test.blackbox.equivalence_partitioning.test_us05.TestUS05EP.test_ep05_17_zero_hours) ... ok
+test_ep05_18_fractional_hours (gp270.test.blackbox.equivalence_partitioning.test_us05.TestUS05EP.test_ep05_18_fractional_hours) ... ok
+test_ep05_19_negative_hours (gp270.test.blackbox.equivalence_partitioning.test_us05.TestUS05EP.test_ep05_19_negative_hours) ... ok
+test_ep05_20_boolean_hours (gp270.test.blackbox.equivalence_partitioning.test_us05.TestUS05EP.test_ep05_20_boolean_hours) ... ok
+test_ep05_21_non_numeric_hours (gp270.test.blackbox.equivalence_partitioning.test_us05.TestUS05EP.test_ep05_21_non_numeric_hours) ... ok
+test_ep05_22_nonfinite_hours (gp270.test.blackbox.equivalence_partitioning.test_us05.TestUS05EP.test_ep05_22_nonfinite_hours) ... ok
+test_ep05_23_no_registered_accounts (gp270.test.blackbox.equivalence_partitioning.test_us05.TestUS05EP.test_ep05_23_no_registered_accounts) ... ok
+test_ep05_24_account_loader_unconfigured (gp270.test.blackbox.equivalence_partitioning.test_us05.TestUS05EP.test_ep05_24_account_loader_unconfigured) ... ok
+test_ep05_25_storage_io_failure (gp270.test.blackbox.equivalence_partitioning.test_us05.TestUS05EP.test_ep05_25_storage_io_failure) ... ok
+test_ep05_26_storage_parse_failure (gp270.test.blackbox.equivalence_partitioning.test_us05.TestUS05EP.test_ep05_26_storage_parse_failure) ... ok
+test_ep05_27_storage_wrong_top_level (gp270.test.blackbox.equivalence_partitioning.test_us05.TestUS05EP.test_ep05_27_storage_wrong_top_level) ... ok
+test_ep05_28_storage_nonrecord (gp270.test.blackbox.equivalence_partitioning.test_us05.TestUS05EP.test_ep05_28_storage_nonrecord) ... ok
+test_ep05_29_storage_missing_username (gp270.test.blackbox.equivalence_partitioning.test_us05.TestUS05EP.test_ep05_29_storage_missing_username) ... ok
+test_ep05_30_storage_ambiguous_username (gp270.test.blackbox.equivalence_partitioning.test_us05.TestUS05EP.test_ep05_30_storage_ambiguous_username) ... ok
+test_ep05_31_new_account_visible (gp270.test.blackbox.equivalence_partitioning.test_us05.TestUS05EP.test_ep05_31_new_account_visible) ... ok
+test_ep05_32_distinct_unicode_accounts (gp270.test.blackbox.equivalence_partitioning.test_us05.TestUS05EP.test_ep05_32_distinct_unicode_accounts) ... ok
+
+----------------------------------------------------------------------
+Ran 32 tests in 0.009s
+
+OK

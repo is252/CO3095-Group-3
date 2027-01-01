@@ -1,0 +1,8 @@
+$ python -m unittest -v gp270.test.blackbox.random_testing.test_us05
+test_rt05_01_random_valid (gp270.test.blackbox.random_testing.test_us05.TestUS05Random.test_rt05_01_random_valid) ... ok
+test_rt05_02_random_invalid (gp270.test.blackbox.random_testing.test_us05.TestUS05Random.test_rt05_02_random_invalid) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.004s
+
+OK

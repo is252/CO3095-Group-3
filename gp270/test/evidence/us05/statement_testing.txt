@@ -1,0 +1,25 @@
+$ python -m unittest -v gp270.test.whitebox.statement_testing.test_us05
+test_st05_01_success (gp270.test.whitebox.statement_testing.test_us05.TestUS05ST.test_st05_01_success) ... ok
+test_st05_02_invalid_username (gp270.test.whitebox.statement_testing.test_us05.TestUS05ST.test_st05_02_invalid_username) ... ok
+test_st05_03_loader_missing (gp270.test.whitebox.statement_testing.test_us05.TestUS05ST.test_st05_03_loader_missing) ... ok
+test_st05_04_loader_raises (gp270.test.whitebox.statement_testing.test_us05.TestUS05ST.test_st05_04_loader_raises) ... ok
+test_st05_05_nonlist_users (gp270.test.whitebox.statement_testing.test_us05.TestUS05ST.test_st05_05_nonlist_users) ... ok
+test_st05_06_nondict_record (gp270.test.whitebox.statement_testing.test_us05.TestUS05ST.test_st05_06_nondict_record) ... ok
+test_st05_07_missing_record_name (gp270.test.whitebox.statement_testing.test_us05.TestUS05ST.test_st05_07_missing_record_name) ... ok
+test_st05_08_no_matches (gp270.test.whitebox.statement_testing.test_us05.TestUS05ST.test_st05_08_no_matches) ... ok
+test_st05_09_multiple_matches (gp270.test.whitebox.statement_testing.test_us05.TestUS05ST.test_st05_09_multiple_matches) ... ok
+test_st05_10_duplicate_member (gp270.test.whitebox.statement_testing.test_us05.TestUS05ST.test_st05_10_duplicate_member) ... ok
+test_st05_11_invalid_role (gp270.test.whitebox.statement_testing.test_us05.TestUS05ST.test_st05_11_invalid_role) ... ok
+test_st05_12_invalid_skills (gp270.test.whitebox.statement_testing.test_us05.TestUS05ST.test_st05_12_invalid_skills) ... ok
+test_st05_13_invalid_skill (gp270.test.whitebox.statement_testing.test_us05.TestUS05ST.test_st05_13_invalid_skill) ... ok
+test_st05_14_duplicate_skill (gp270.test.whitebox.statement_testing.test_us05.TestUS05ST.test_st05_14_duplicate_skill) ... ok
+test_st05_15_bool_hours (gp270.test.whitebox.statement_testing.test_us05.TestUS05ST.test_st05_15_bool_hours) ... ok
+test_st05_16_wrong_type_hours (gp270.test.whitebox.statement_testing.test_us05.TestUS05ST.test_st05_16_wrong_type_hours) ... ok
+test_st05_17_nonfinite (gp270.test.whitebox.statement_testing.test_us05.TestUS05ST.test_st05_17_nonfinite) ... ok
+test_st05_18_negative (gp270.test.whitebox.statement_testing.test_us05.TestUS05ST.test_st05_18_negative) ... ok
+test_st05_19_existing_members (gp270.test.whitebox.statement_testing.test_us05.TestUS05ST.test_st05_19_existing_members) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.005s
+
+OK

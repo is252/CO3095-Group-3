@@ -1,0 +1,49 @@
+$ python -m unittest -v gp270.test.blackbox.category_partition.test_us05
+test_cp05_error_01 (gp270.test.blackbox.category_partition.test_us05.TestUS05CP.test_cp05_error_01) ... ok
+test_cp05_error_02 (gp270.test.blackbox.category_partition.test_us05.TestUS05CP.test_cp05_error_02) ... ok
+test_cp05_error_03 (gp270.test.blackbox.category_partition.test_us05.TestUS05CP.test_cp05_error_03) ... ok
+test_cp05_error_04 (gp270.test.blackbox.category_partition.test_us05.TestUS05CP.test_cp05_error_04) ... ok
+test_cp05_error_05 (gp270.test.blackbox.category_partition.test_us05.TestUS05CP.test_cp05_error_05) ... ok
+test_cp05_error_06 (gp270.test.blackbox.category_partition.test_us05.TestUS05CP.test_cp05_error_06) ... ok
+test_cp05_error_07 (gp270.test.blackbox.category_partition.test_us05.TestUS05CP.test_cp05_error_07) ... ok
+test_cp05_error_08 (gp270.test.blackbox.category_partition.test_us05.TestUS05CP.test_cp05_error_08) ... ok
+test_cp05_error_09 (gp270.test.blackbox.category_partition.test_us05.TestUS05CP.test_cp05_error_09) ... ok
+test_cp05_error_10 (gp270.test.blackbox.category_partition.test_us05.TestUS05CP.test_cp05_error_10) ... ok
+test_cp05_error_11 (gp270.test.blackbox.category_partition.test_us05.TestUS05CP.test_cp05_error_11) ... ok
+test_cp05_error_12 (gp270.test.blackbox.category_partition.test_us05.TestUS05CP.test_cp05_error_12) ... ok
+test_cp05_error_13 (gp270.test.blackbox.category_partition.test_us05.TestUS05CP.test_cp05_error_13) ... ok
+test_cp05_error_14 (gp270.test.blackbox.category_partition.test_us05.TestUS05CP.test_cp05_error_14) ... ok
+test_cp05_error_15 (gp270.test.blackbox.category_partition.test_us05.TestUS05CP.test_cp05_error_15) ... ok
+test_cp05_error_16 (gp270.test.blackbox.category_partition.test_us05.TestUS05CP.test_cp05_error_16) ... ok
+test_cp05_error_17 (gp270.test.blackbox.category_partition.test_us05.TestUS05CP.test_cp05_error_17) ... ok
+test_cp05_error_18 (gp270.test.blackbox.category_partition.test_us05.TestUS05CP.test_cp05_error_18) ... ok
+test_cp05_error_19 (gp270.test.blackbox.category_partition.test_us05.TestUS05CP.test_cp05_error_19) ... ok
+test_cp05_valid_01 (gp270.test.blackbox.category_partition.test_us05.TestUS05CP.test_cp05_valid_01) ... ok
+test_cp05_valid_02 (gp270.test.blackbox.category_partition.test_us05.TestUS05CP.test_cp05_valid_02) ... ok
+test_cp05_valid_03 (gp270.test.blackbox.category_partition.test_us05.TestUS05CP.test_cp05_valid_03) ... ok
+test_cp05_valid_04 (gp270.test.blackbox.category_partition.test_us05.TestUS05CP.test_cp05_valid_04) ... ok
+test_cp05_valid_05 (gp270.test.blackbox.category_partition.test_us05.TestUS05CP.test_cp05_valid_05) ... ok
+test_cp05_valid_06 (gp270.test.blackbox.category_partition.test_us05.TestUS05CP.test_cp05_valid_06) ... ok
+test_cp05_valid_07 (gp270.test.blackbox.category_partition.test_us05.TestUS05CP.test_cp05_valid_07) ... ok
+test_cp05_valid_08 (gp270.test.blackbox.category_partition.test_us05.TestUS05CP.test_cp05_valid_08) ... ok
+test_cp05_valid_09 (gp270.test.blackbox.category_partition.test_us05.TestUS05CP.test_cp05_valid_09) ... ok
+test_cp05_valid_10 (gp270.test.blackbox.category_partition.test_us05.TestUS05CP.test_cp05_valid_10) ... ok
+test_cp05_valid_11 (gp270.test.blackbox.category_partition.test_us05.TestUS05CP.test_cp05_valid_11) ... ok
+test_cp05_valid_12 (gp270.test.blackbox.category_partition.test_us05.TestUS05CP.test_cp05_valid_12) ... ok
+test_cp05_valid_13 (gp270.test.blackbox.category_partition.test_us05.TestUS05CP.test_cp05_valid_13) ... ok
+test_cp05_valid_14 (gp270.test.blackbox.category_partition.test_us05.TestUS05CP.test_cp05_valid_14) ... ok
+test_cp05_valid_15 (gp270.test.blackbox.category_partition.test_us05.TestUS05CP.test_cp05_valid_15) ... ok
+test_cp05_valid_16 (gp270.test.blackbox.category_partition.test_us05.TestUS05CP.test_cp05_valid_16) ... ok
+test_cp05_valid_17 (gp270.test.blackbox.category_partition.test_us05.TestUS05CP.test_cp05_valid_17) ... ok
+test_cp05_valid_18 (gp270.test.blackbox.category_partition.test_us05.TestUS05CP.test_cp05_valid_18) ... ok
+test_cp05_valid_19 (gp270.test.blackbox.category_partition.test_us05.TestUS05CP.test_cp05_valid_19) ... ok
+test_cp05_valid_20 (gp270.test.blackbox.category_partition.test_us05.TestUS05CP.test_cp05_valid_20) ... ok
+test_cp05_valid_21 (gp270.test.blackbox.category_partition.test_us05.TestUS05CP.test_cp05_valid_21) ... ok
+test_cp05_valid_22 (gp270.test.blackbox.category_partition.test_us05.TestUS05CP.test_cp05_valid_22) ... ok
+test_cp05_valid_23 (gp270.test.blackbox.category_partition.test_us05.TestUS05CP.test_cp05_valid_23) ... ok
+test_cp05_valid_24 (gp270.test.blackbox.category_partition.test_us05.TestUS05CP.test_cp05_valid_24) ... ok
+
+----------------------------------------------------------------------
+Ran 43 tests in 0.004s
+
+OK

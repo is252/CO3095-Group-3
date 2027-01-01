@@ -1,0 +1,26 @@
+$ python -m unittest -v gp270.test.whitebox.branch_testing.test_us05
+test_bt05_01_normal_empty_members (gp270.test.whitebox.branch_testing.test_us05.TestUS05BT.test_bt05_01_normal_empty_members) ... ok
+test_bt05_02_normal_populated_members (gp270.test.whitebox.branch_testing.test_us05.TestUS05BT.test_bt05_02_normal_populated_members) ... ok
+test_bt05_03_guard (gp270.test.whitebox.branch_testing.test_us05.TestUS05BT.test_bt05_03_guard) ... ok
+test_bt05_04_guard (gp270.test.whitebox.branch_testing.test_us05.TestUS05BT.test_bt05_04_guard) ... ok
+test_bt05_05_guard (gp270.test.whitebox.branch_testing.test_us05.TestUS05BT.test_bt05_05_guard) ... ok
+test_bt05_06_guard (gp270.test.whitebox.branch_testing.test_us05.TestUS05BT.test_bt05_06_guard) ... ok
+test_bt05_07_guard (gp270.test.whitebox.branch_testing.test_us05.TestUS05BT.test_bt05_07_guard) ... ok
+test_bt05_08_guard (gp270.test.whitebox.branch_testing.test_us05.TestUS05BT.test_bt05_08_guard) ... ok
+test_bt05_09_guard (gp270.test.whitebox.branch_testing.test_us05.TestUS05BT.test_bt05_09_guard) ... ok
+test_bt05_10_guard (gp270.test.whitebox.branch_testing.test_us05.TestUS05BT.test_bt05_10_guard) ... ok
+test_bt05_11_guard (gp270.test.whitebox.branch_testing.test_us05.TestUS05BT.test_bt05_11_guard) ... ok
+test_bt05_12_guard (gp270.test.whitebox.branch_testing.test_us05.TestUS05BT.test_bt05_12_guard) ... ok
+test_bt05_13_guard (gp270.test.whitebox.branch_testing.test_us05.TestUS05BT.test_bt05_13_guard) ... ok
+test_bt05_14_guard (gp270.test.whitebox.branch_testing.test_us05.TestUS05BT.test_bt05_14_guard) ... ok
+test_bt05_15_guard (gp270.test.whitebox.branch_testing.test_us05.TestUS05BT.test_bt05_15_guard) ... ok
+test_bt05_16_guard (gp270.test.whitebox.branch_testing.test_us05.TestUS05BT.test_bt05_16_guard) ... ok
+test_bt05_17_guard (gp270.test.whitebox.branch_testing.test_us05.TestUS05BT.test_bt05_17_guard) ... ok
+test_bt05_18_guard (gp270.test.whitebox.branch_testing.test_us05.TestUS05BT.test_bt05_18_guard) ... ok
+test_bt05_19_guard (gp270.test.whitebox.branch_testing.test_us05.TestUS05BT.test_bt05_19_guard) ... ok
+test_bt05_20_zero_user_iterations (gp270.test.whitebox.branch_testing.test_us05.TestUS05BT.test_bt05_20_zero_user_iterations) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.003s
+
+OK

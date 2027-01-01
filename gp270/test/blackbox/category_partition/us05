@@ -1,0 +1,40 @@
+# US05 category-partition specification for TSLgenerator.
+
+Account storage:
+    Valid account records.
+    No matching account. [error]
+    Not configured. [error]
+    Unreadable storage. [error]
+    Malformed collection. [error]
+    Malformed record. [error]
+    Duplicate matching accounts. [error]
+
+Username:
+    Exact registered username.
+    Different case and surrounding spaces.
+    Blank username. [error]
+    Non-text username. [error]
+    Existing team member. [error]
+
+Role:
+    Non-empty role.
+    Surrounding spaces.
+    Blank role. [error]
+    Non-text role. [error]
+
+Skills:
+    Empty list.
+    One valid skill.
+    Multiple distinct skills.
+    Wrong container type. [error]
+    Blank skill. [error]
+    Non-text skill. [error]
+    Duplicate normalized skills. [error]
+
+Available hours:
+    Zero.
+    Positive finite.
+    Negative. [error]
+    Non-numeric. [error]
+    Boolean. [error]
+    Non-finite. [error]

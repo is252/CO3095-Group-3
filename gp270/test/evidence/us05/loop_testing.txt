@@ -1,0 +1,25 @@
+$ python -m unittest -v gp270.test.whitebox.loop_testing.test_us05
+test_lt05_01_user_loop_zero (gp270.test.whitebox.loop_testing.test_us05.TestUS05LT.test_lt05_01_user_loop_zero) ... ok
+test_lt05_02_user_loop_one (gp270.test.whitebox.loop_testing.test_us05.TestUS05LT.test_lt05_02_user_loop_one) ... ok
+test_lt05_03_user_loop_two (gp270.test.whitebox.loop_testing.test_us05.TestUS05LT.test_lt05_03_user_loop_two) ... ok
+test_lt05_04_user_loop_many (gp270.test.whitebox.loop_testing.test_us05.TestUS05LT.test_lt05_04_user_loop_many) ... ok
+test_lt05_05_user_invalid_first (gp270.test.whitebox.loop_testing.test_us05.TestUS05LT.test_lt05_05_user_invalid_first) ... ok
+test_lt05_06_user_invalid_last (gp270.test.whitebox.loop_testing.test_us05.TestUS05LT.test_lt05_06_user_invalid_last) ... ok
+test_lt05_07_member_loop_zero (gp270.test.whitebox.loop_testing.test_us05.TestUS05LT.test_lt05_07_member_loop_zero) ... ok
+test_lt05_08_member_loop_one (gp270.test.whitebox.loop_testing.test_us05.TestUS05LT.test_lt05_08_member_loop_one) ... ok
+test_lt05_09_member_loop_two (gp270.test.whitebox.loop_testing.test_us05.TestUS05LT.test_lt05_09_member_loop_two) ... ok
+test_lt05_10_member_loop_many (gp270.test.whitebox.loop_testing.test_us05.TestUS05LT.test_lt05_10_member_loop_many) ... ok
+test_lt05_11_duplicate_member_first (gp270.test.whitebox.loop_testing.test_us05.TestUS05LT.test_lt05_11_duplicate_member_first) ... ok
+test_lt05_12_duplicate_member_last (gp270.test.whitebox.loop_testing.test_us05.TestUS05LT.test_lt05_12_duplicate_member_last) ... ok
+test_lt05_13_skills_loop_zero (gp270.test.whitebox.loop_testing.test_us05.TestUS05LT.test_lt05_13_skills_loop_zero) ... ok
+test_lt05_14_skills_loop_one (gp270.test.whitebox.loop_testing.test_us05.TestUS05LT.test_lt05_14_skills_loop_one) ... ok
+test_lt05_15_skills_loop_two (gp270.test.whitebox.loop_testing.test_us05.TestUS05LT.test_lt05_15_skills_loop_two) ... ok
+test_lt05_16_skills_loop_many (gp270.test.whitebox.loop_testing.test_us05.TestUS05LT.test_lt05_16_skills_loop_many) ... ok
+test_lt05_17_invalid_skill_first (gp270.test.whitebox.loop_testing.test_us05.TestUS05LT.test_lt05_17_invalid_skill_first) ... ok
+test_lt05_18_invalid_skill_last (gp270.test.whitebox.loop_testing.test_us05.TestUS05LT.test_lt05_18_invalid_skill_last) ... ok
+test_lt05_19_duplicate_skill_last (gp270.test.whitebox.loop_testing.test_us05.TestUS05LT.test_lt05_19_duplicate_skill_last) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.003s
+
+OK

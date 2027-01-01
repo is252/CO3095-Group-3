@@ -1,0 +1,30 @@
+$ python -m unittest -v gp270.test.whitebox.condition_testing.test_us05
+test_ct05_01_normal (gp270.test.whitebox.condition_testing.test_us05.TestUS05CT.test_ct05_01_normal) ... ok
+test_ct05_02_username_type (gp270.test.whitebox.condition_testing.test_us05.TestUS05CT.test_ct05_02_username_type) ... ok
+test_ct05_03_username_blank (gp270.test.whitebox.condition_testing.test_us05.TestUS05CT.test_ct05_03_username_blank) ... ok
+test_ct05_04_storage_loader_none (gp270.test.whitebox.condition_testing.test_us05.TestUS05CT.test_ct05_04_storage_loader_none) ... ok
+test_ct05_05_storage_list_false (gp270.test.whitebox.condition_testing.test_us05.TestUS05CT.test_ct05_05_storage_list_false) ... ok
+test_ct05_06_record_not_dict (gp270.test.whitebox.condition_testing.test_us05.TestUS05CT.test_ct05_06_record_not_dict) ... ok
+test_ct05_07_stored_username_type (gp270.test.whitebox.condition_testing.test_us05.TestUS05CT.test_ct05_07_stored_username_type) ... ok
+test_ct05_08_stored_username_blank (gp270.test.whitebox.condition_testing.test_us05.TestUS05CT.test_ct05_08_stored_username_blank) ... ok
+test_ct05_09_matching_false (gp270.test.whitebox.condition_testing.test_us05.TestUS05CT.test_ct05_09_matching_false) ... ok
+test_ct05_10_matching_multiple (gp270.test.whitebox.condition_testing.test_us05.TestUS05CT.test_ct05_10_matching_multiple) ... ok
+test_ct05_11_member_duplicate (gp270.test.whitebox.condition_testing.test_us05.TestUS05CT.test_ct05_11_member_duplicate) ... ok
+test_ct05_12_member_distinct (gp270.test.whitebox.condition_testing.test_us05.TestUS05CT.test_ct05_12_member_distinct) ... ok
+test_ct05_13_role_type (gp270.test.whitebox.condition_testing.test_us05.TestUS05CT.test_ct05_13_role_type) ... ok
+test_ct05_14_role_blank (gp270.test.whitebox.condition_testing.test_us05.TestUS05CT.test_ct05_14_role_blank) ... ok
+test_ct05_15_skills_type (gp270.test.whitebox.condition_testing.test_us05.TestUS05CT.test_ct05_15_skills_type) ... ok
+test_ct05_16_skill_type (gp270.test.whitebox.condition_testing.test_us05.TestUS05CT.test_ct05_16_skill_type) ... ok
+test_ct05_17_skill_blank (gp270.test.whitebox.condition_testing.test_us05.TestUS05CT.test_ct05_17_skill_blank) ... ok
+test_ct05_18_skill_duplicate (gp270.test.whitebox.condition_testing.test_us05.TestUS05CT.test_ct05_18_skill_duplicate) ... ok
+test_ct05_19_hours_bool (gp270.test.whitebox.condition_testing.test_us05.TestUS05CT.test_ct05_19_hours_bool) ... ok
+test_ct05_20_hours_wrong_type (gp270.test.whitebox.condition_testing.test_us05.TestUS05CT.test_ct05_20_hours_wrong_type) ... ok
+test_ct05_21_hours_int (gp270.test.whitebox.condition_testing.test_us05.TestUS05CT.test_ct05_21_hours_int) ... ok
+test_ct05_22_hours_float_nonfinite (gp270.test.whitebox.condition_testing.test_us05.TestUS05CT.test_ct05_22_hours_float_nonfinite) ... ok
+test_ct05_23_hours_negative (gp270.test.whitebox.condition_testing.test_us05.TestUS05CT.test_ct05_23_hours_negative) ... ok
+test_ct05_24_loader_valueerror (gp270.test.whitebox.condition_testing.test_us05.TestUS05CT.test_ct05_24_loader_valueerror) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.006s
+
+OK
