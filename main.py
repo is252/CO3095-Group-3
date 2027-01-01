@@ -1,7 +1,9 @@
 from source import backlog
 from source.bug import Bug
+from source.test_result import TestResult
 
 bug_manager = Bug()
+test_result_manager = TestResult()
 
 def main_menu():
     """Display the main project management menu."""
@@ -12,7 +14,8 @@ def main_menu():
         print("2. Backlog Prioritisation (US22)")
         print("3. Acceptance Criteria (US23)")
         print("4. Bug Reporting (US19)")
-        print("5. Exit")
+        print("5. Test Result Tracking (US25)")
+        print("6. Exit")
 
         choice = input("\nSelect an option: ")
 
@@ -29,6 +32,9 @@ def main_menu():
             bug_reporting_menu()
 
         elif choice == "5":
+            test_result_menu()
+
+        elif choice == "6":
             print("Exiting Project Management System.")
             break
 
@@ -188,6 +194,81 @@ def bug_reporting_menu():
         else:
             print("Invalid choice. Please try again.")
 
+
+def test_result_menu():
+    """Menu for US25 - Test Result Tracking."""
+
+    while True:
+        print("\n===== TEST RESULT TRACKING =====")
+        print("1. Record a test result")
+        print("2. View all test results")
+        print("3. Find a test result by ID")
+        print("4. Update a test result")
+        print("5. Return to main menu")
+
+        choice = input("\nSelect an option: ")
+
+        if choice == "1":
+            try:
+                task_id = int(input("Enter task ID: "))
+                test_id = input("Enter test identifier: ")
+                outcome = input("Enter outcome (Passed, Failed, Skipped): ")
+
+                result = test_result_manager.record_result(
+                    task_id, test_id, outcome
+                )
+
+                print(f"Test result recorded! Result ID: {result['result_id']}")
+
+            except ValueError as error:
+                print(f"Error: {error}")
+
+        elif choice == "2":
+            results = test_result_manager.get_all_results()
+
+            if not results:
+                print("No test results have been recorded.")
+            else:
+                for result in results:
+                    print(f"\nResult ID: {result['result_id']}")
+                    print(f"Task ID: {result['task_id']}")
+                    print(f"Test ID: {result['test_id']}")
+                    print(f"Outcome: {result['outcome']}")
+
+        elif choice == "3":
+            try:
+                result_id = int(input("Enter result ID: "))
+                result = test_result_manager.get_result(result_id)
+
+                print(f"\nResult ID: {result['result_id']}")
+                print(f"Task ID: {result['task_id']}")
+                print(f"Test ID: {result['test_id']}")
+                print(f"Outcome: {result['outcome']}")
+
+            except ValueError as error:
+                print(f"Error: {error}")
+
+        elif choice == "4":
+            try:
+                result_id = int(input("Enter result ID to update: "))
+                task_id = int(input("Enter task ID: "))
+                test_id = input("Enter test identifier: ")
+                outcome = input("Enter outcome (Passed, Failed, Skipped): ")
+
+                result = test_result_manager.update_result(
+                    result_id, task_id, test_id, outcome
+                )
+
+                print(f"Test result {result_id} updated successfully!")
+
+            except ValueError as error:
+                print(f"Error: {error}")
+
+        elif choice == "5":
+            break
+
+        else:
+            print("Invalid choice. Please try again.")
 
 
 
