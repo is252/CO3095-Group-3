@@ -118,7 +118,8 @@ def bug_reporting_menu():
         print("1. Report a bug")
         print("2. View all reported bugs")
         print("3. Find a bug by ID")
-        print("4. Return to main menu")
+        print("4. Assign or update bug severity")
+        print("5. Return to main menu")
 
         choice = input("\nSelect an option: ")
 
@@ -165,6 +166,23 @@ def bug_reporting_menu():
                 print(f"Error: {error}")
 
         elif choice == "4":
+            try:
+                bug_id = int(input("Enter the bug ID: "))
+                severity = input(
+                    "Enter severity (Critical, High, Medium, Low): "
+                )
+
+                bug = bug_manager.set_severity(bug_id, severity)
+
+                print(
+                    f"Bug {bug_id} severity successfully set to "
+                    f"{bug['severity']}."
+                )
+
+            except ValueError as error:
+                print(f"Error: {error}")
+
+        elif choice == "5":
             break
 
         else:

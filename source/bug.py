@@ -8,6 +8,9 @@ BUG_FILE = "bugs.json"
 
 class Bug:
 
+    # US20 - Valid bug severity levels
+    SEVERITY_LEVELS = ["Critical", "High", "Medium", "Low"]
+
     # US19 - Initialise bug storage
     def __init__(self):
         self.bugs = self.load_bugs()
@@ -78,3 +81,27 @@ class Bug:
     # US19 - Retrieve all reported bugs
     def get_all_bugs(self):
         return self.bugs.copy()
+
+    # US20 - Assign or update bug severity
+    def set_severity(self, bug_id, severity):
+
+        if type(bug_id) is not int or bug_id <= 0:
+            raise ValueError("Invalid bug ID.")
+
+        if not isinstance(severity, str):
+            raise ValueError("Invalid severity level.")
+
+        severity = severity.strip().capitalize()
+
+        if severity not in self.SEVERITY_LEVELS:
+            raise ValueError(
+                "Severity must be Critical, High, Medium or Low."
+            )
+
+        bug = self.get_bug(bug_id)
+
+        bug["severity"] = severity
+
+        self.save_bugs()
+
+        return bug
