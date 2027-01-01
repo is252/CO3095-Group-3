@@ -1,4 +1,7 @@
 from source import backlog
+from source.bug import Bug
+
+bug_manager = Bug()
 
 def main_menu():
     """Display the main project management menu."""
@@ -8,7 +11,8 @@ def main_menu():
         print("1. Backlog Management (US21)")
         print("2. Backlog Prioritisation (US22)")
         print("3. Acceptance Criteria (US23)")
-        print("4. Exit")
+        print("4. Bug Reporting (US19)")
+        print("5. Exit")
 
         choice = input("\nSelect an option: ")
 
@@ -22,6 +26,9 @@ def main_menu():
             acceptance_criteria_menu()
 
         elif choice == "4":
+            bug_reporting_menu()
+
+        elif choice == "5":
             print("Exiting Project Management System.")
             break
 
@@ -103,7 +110,65 @@ def acceptance_criteria_menu():
 
 
 
+def bug_reporting_menu():
+    """Menu for US19 - Bug Reporting."""
 
+    while True:
+        print("\n===== BUG REPORTING =====")
+        print("1. Report a bug")
+        print("2. View all reported bugs")
+        print("3. Find a bug by ID")
+        print("4. Return to main menu")
+
+        choice = input("\nSelect an option: ")
+
+        if choice == "1":
+            title = input("Enter bug title: ")
+            description = input("Enter bug description: ")
+
+            try:
+                project_id = int(input("Enter project ID: "))
+
+                bug = bug_manager.report_bug(
+                    title, description, project_id
+                )
+
+                print(f"Bug reported successfully! Bug ID: {bug['bug_id']}")
+
+            except ValueError as error:
+                print(f"Error: {error}")
+
+        elif choice == "2":
+            bugs = bug_manager.get_all_bugs()
+
+            if not bugs:
+                print("No bugs have been reported.")
+
+            else:
+                for bug in bugs:
+                    print(f"\nBug ID: {bug['bug_id']}")
+                    print(f"Title: {bug['title']}")
+                    print(f"Description: {bug['description']}")
+                    print(f"Project ID: {bug['project_id']}")
+
+        elif choice == "3":
+            try:
+                bug_id = int(input("Enter bug ID: "))
+                bug = bug_manager.get_bug(bug_id)
+
+                print(f"\nBug ID: {bug['bug_id']}")
+                print(f"Title: {bug['title']}")
+                print(f"Description: {bug['description']}")
+                print(f"Project ID: {bug['project_id']}")
+
+            except ValueError as error:
+                print(f"Error: {error}")
+
+        elif choice == "4":
+            break
+
+        else:
+            print("Invalid choice. Please try again.")
 
 
 
